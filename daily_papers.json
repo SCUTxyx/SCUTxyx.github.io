@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 00:56 UTC",
+  "generated_at": "2026-11-29 21:31 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -255,27 +255,6 @@
       "trending": 0.0
     },
     {
-      "id": "W7239845020",
-      "url": "https://doi.org/10.1007/978-981-92-8122-0_33",
-      "pdf": "",
-      "title": "Real-World Indoor Navigation with a Pretrained Policy and World Model",
-      "summary": "",
-      "authors": [
-        "Riko Yokozawa",
-        "Shun Imai",
-        "Shingo Murata"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.5
-    },
-    {
       "id": "W7171622860",
       "url": "https://doi.org/10.1007/s40997-026-01069-z",
       "pdf": "https://www.researchsquare.com/article/rs-10784481/latest.pdf",
@@ -316,24 +295,44 @@
       "trending": 1.5
     },
     {
-      "id": "W7239841872",
-      "url": "https://doi.org/10.5281/zenodo.24546162",
-      "pdf": "https://doi.org/10.5281/zenodo.24546162",
-      "title": "Quantum Transformer World model",
-      "summary": "A Quantum Transformer World Model — code and run records Implementation and complete experimental records for work on quantum sequence modelling and model-based reinforcement learning. The architecture. A transformer over a window of recent latent states, with a parameterised quantum circuit (PQC) as the token-mixing block of one encoder layer, serving as the dynamics prior of a DreamerV3-style recurrent state-space model and trained end to end. Because latent imagination rolls the model forward on the prior alone, the policy trains entirely on trajectories generated through a quantum circuit.",
+      "id": "W7240537647",
+      "url": "https://doi.org/10.31223/x5gc0j",
+      "pdf": "https://doi.org/10.31223/x5gc0j",
+      "title": "BayesFracX: A Bayesian clustering-based algorithm for individual fracture extraction and DFN-ready characterization from 3D CT images",
+      "summary": "High-resolution X-ray computed tomography (CT) resolves fracture geometry in three dimensions, but existing approaches are not able to separate connected, highly intersected fracture volumes into the individual fracture objects required for discrete fracture network (DFN) models. BayesFracX (Bayesian Fracture eXtraction) addresses this limitation through a training-free algorithm that combines Bayesian candidate clustering without prescribing the final fracture count with iterative geometric acceptance, full-resolution reconstruction, and quality control. Fracture detection is performed on a s",
       "authors": [
-        "Veronika Liutarevich",
-        "Cyril C. Renaud"
+        "Matheos Giakoumi",
+        "Bernard Chang",
+        "Maša Prodanović"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-29",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 1.5
+      "score": 4.5,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7240556325",
+      "url": "https://doi.org/10.5281/zenodo.24635635",
+      "pdf": "https://doi.org/10.5281/zenodo.24635635",
+      "title": "Image-to-3D Asset Pipeline Checklist: From Single Render to Game-Ready Mesh",
+      "summary": "A nine-step engineering checklist for turning a single image render into a game-ready 3D mesh: source image hygiene, topology and retopo expectations, UV texel density, PBR map sanity checks, scale and pivot normalization, LOD budgeting, collision proxies, and engine import validation. Written for indie game developers and technical artists who need predictable results from image-to-3D generation. The image-to-3D stage referenced throughout is demonstrated at https://ai3d.studio, and every step applies to any generator output.",
+      "authors": [
+        "Content AI3D Studio"
+      ],
+      "published": "2026-11-29",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 4.5,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
     },
     {
       "id": "W4414275584",
@@ -361,26 +360,65 @@
       "trending": 0.0
     },
     {
-      "id": "W7119160812",
-      "url": "https://doi.org/10.1088/2634-4386/aebe56",
-      "pdf": "https://iopscience.iop.org/article/10.1088/2634-4386/aebe56/pdf",
-      "title": "Image synthesis using spintronic deep convolutional generative adversarial network",
-      "summary": "The computational requirements of generative adversarial networks exceed the limit of conventional von neumann architectures, necessitating energy efficient alternatives such as neuromorphic spintronics. This work presents a hybrid CMOS-spintronic deep convolutional generative adversarial network (DCGAN) architecture for synthetic image generation. The proposed generative vision model approach follows the standard framework, leveraging generator and discriminators adversarial training, where key DCGAN operations including deconvolution, convolution, and activation are implemented using propose",
+      "id": "W7240552802",
+      "url": "https://doi.org/10.47747/snfmi.v4i1.3914",
+      "pdf": "https://doi.org/10.47747/snfmi.v4i1.3914",
+      "title": "When Persuasion Becomes Manipulation: Decision Integrity in Consumers’ Evaluation of Dark Patterns in Digital Marketplaces",
+      "summary": "Digital marketplaces increasingly leverage choice architecture to direct consumer attention and decision-making. This study aims to explain how consumers evaluate the boundary between persuasion and manipulation by examining the conditions that support high-quality decision-making. An exploratory qualitative approach was employed, utilizing semi-structured interviews with 25 digital marketplace consumers (anonymized as E1 through E25). Data were analyzed through open coding, focused coding, constant comparison, and negative case analysis. The findings indicate that consumers evaluate digital i",
       "authors": [
-        "Saumya Gupta",
-        "Abhinandan",
-        "Venkatesh Vadde",
-        "Bhaskaran Muralidharan",
-        "Abhishek Sharma"
+        "Deby Rita Karundeng",
+        "Ramdhan Kasim",
+        "Mohamad Afan Suyanto"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-29",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 4.5,
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7240562442",
+      "url": "https://doi.org/10.1007/978-3-032-45505-5_12",
+      "pdf": "",
+      "title": "A Lightweight Multimodal CNN-LSTM Ensemble for Deepfake Video Detection",
+      "summary": "",
+      "authors": [
+        "Sandeep Kumar",
+        "Ravi Pratap Singh",
+        "Ramesh Kumar Mohapatra"
+      ],
+      "published": "2026-11-29",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
       "pick": "Computer Vision",
       "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7240565137",
+      "url": "https://doi.org/10.17605/osf.io/vapxh",
+      "pdf": "https://doi.org/10.17605/osf.io/vapxh",
+      "title": "Environmental Benefits and Resource Burdens of Artificial Intelligence: A Scoping Review of Evidence Types and Net-Impact Evaluability",
+      "summary": "This scoping review maps the environmental benefits, resource-efficiency outcomes, and environmental burdens associated with artificial intelligence (AI), with particular attention to the methodological conditions required to evaluate net environmental impact. The review distinguishes AI for environmental sustainability from the environmental sustainability of AI (Green AI), including operational and embodied resource burdens across different life-cycle stages. It follows Joanna Briggs Institute (JBI) methodological guidance and PRISMA-ScR reporting principles, with study selection documented ",
+      "authors": [
+        "José Antonio Rojas Guillén",
+        "Wini Ebelin Quispe Bautista"
+      ],
+      "published": "2026-11-29",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
       "trending": 0.0
     },
     {
@@ -434,6 +472,29 @@
       "trending": 0.0
     },
     {
+      "id": "W7134134488",
+      "url": "https://doi.org/10.1016/j.imavis.2026.106256",
+      "pdf": "https://doi.org/10.2139/ssrn.6362158",
+      "title": "HBiP: Hierarchical Bimanual Manipulation via visual joint-actions as intermediate representation",
+      "summary": "",
+      "authors": [
+        "Sixu Yan",
+        "Yuhan Li",
+        "Haoxuan Li",
+        "Bencheng Liao",
+        "Xinggang Wang"
+      ],
+      "published": "2026-11-26",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
       "id": "W7201986894",
       "url": "https://doi.org/10.47788/cpvp5581",
       "pdf": "",
@@ -471,72 +532,6 @@
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
       "trending": 0.0
-    },
-    {
-      "id": "W7213418028",
-      "url": "https://doi.org/10.1093/braincomms/fcag452",
-      "pdf": "https://academic.oup.com/braincomms/advance-article-pdf/doi/10.1093/braincomms/fcag452/74083798/fcag452.pdf",
-      "title": "Reactive compensation for deficits in proactive adaptive control in Parkinson’s disease",
-      "summary": "The dual mechanisms of control (DMC) framework distinguishes between proactive (anticipatory) and reactive (post-conflict) adaptive cognitive control mechanisms. Evidence for proactive deficits in Parkinson’s disease (PD) is inconsistent, and the neurophysiological underpinnings remain poorly understood. We investigated adaptive control in 29 PD patients and 30 demographically similar healthy controls. Adaptive cognitive control was tested using a numerical Stroop test that included manipulations sensitive to proactive and reactive control. In both behavioral and EEG analyses, inducer items th",
-      "authors": [
-        "Julia Ficke",
-        "Julius Kricheldorff",
-        "Stefan Debener",
-        "Kathrin Janitzky",
-        "Karsten Witt"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7223669239",
-      "url": "https://doi.org/10.3390/buildings16234741",
-      "pdf": "https://doi.org/10.3390/buildings16234741",
-      "title": "A Green Halo in AI Chatbots? An EPD-Benchmarked Audit of Embodied-Carbon Advice for Circular and Bio-Based Interior Building Materials",
-      "summary": "Interior designers increasingly ask AI chatbots which materials have lower embodied carbon, yet such advice has not been benchmarked against declared product data. This preregistered audit compared ChatGPT, Gemini, Claude and DeepSeek with third-party Environmental Product Declarations (EPDs) for 12 pairs of interior materials, each contrasting a conventional product with a recycled, reclaimed or bio-based alternative whose A1–A3 GWP-fossil ratio ranged from a 71% advantage to a 190% disadvantage. Each pair was posed under neutral, green-leading, sceptical and EPD-structured prompts with repea",
-      "authors": [
-        "Jiantong Zhao",
-        "Jungsik Jang"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.5
-    },
-    {
-      "id": "W7236673983",
-      "url": "https://doi.org/10.66977/xsci.2611.004r",
-      "pdf": "https://xsci.com/preprint/doi/10.66977/xsci.2611.004r.pdf",
-      "title": "Emo-H2A: Driving a Facial Robot Directly from LLM Hidden States at Token Rate",
-      "summary": "Diverse, semantically synchronized, and low-latency facial expressions are essential for human-robot interaction. While large language models (LLMs) have endowed anthropomorphic robots with fluent speech, facial expression still struggles to follow the conversation. Motivated by this gap, we present Emo-H2A (hidden-to-actuation), a paradigm that drives a facial robot directly from LLM hidden states during autoregressive decoding. Without a separate emotion label, expression stays continuous and context-sensitive, and the face moves with the unfolding reply. We instantiate this paradigm as EmoM",
-      "authors": [
-        "Yige Liu",
-        "Jingcheng Huang",
-        "Hao Sun",
-        "Min Li",
-        "Zhouping Yin"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 2.0
     }
   ]
 }
