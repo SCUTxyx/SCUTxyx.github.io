@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 21:31 UTC",
+  "generated_at": "2026-11-30 01:43 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -9,20 +9,107 @@
   "count": 24,
   "papers": [
     {
-      "id": "W4403364812",
-      "url": "https://doi.org/10.1038/s41467-026-79571-w",
-      "pdf": "https://doi.org/10.1038/s41467-026-79571-w",
-      "title": "Learning beyond rigid manipulation with hybrid soft-rigid robots",
-      "summary": "Rigid-soft robot hybrids promise to unite the precision and repeatability of rigid manipulators with the compliance and adaptability of soft structures. Yet, full-fledged rigid-soft manipulators remain largely unexplored, in part because the intelligence required to exploit this combination is still missing. Here, we introduce a hybrid robotic system obtained by the series interconnection of a rigid arm and a soft manipulator, and systematically examine its ability to perform both established and previously inaccessible manipulation tasks. We show that a tailored imitation learning algorithm–g",
+      "id": "W7236492518",
+      "url": "https://doi.org/10.1145/3829341.3850007",
+      "pdf": "https://doi.org/10.1145/3829341.3850007",
+      "title": "Beyond Rigid Bodies × Newton for Robotics: Open GPU Physics, Differentiable Simulation, and Multi-Solver Ecosystems for Physical AI and Embodied Robotics",
+      "summary": "How can physics developed for graphics become reliable infrastructure for robot learning? This full-day workshop follows one path from programmable physics to research questions, solver choices, and policy evaluation. An NVIDIA Warp introduction and interactive demonstration establish a shared contact-and-manipulation example. The Taiwan-led Beyond Rigid Bodies organizing team then leads research clinics and group exercises on non-rigid fidelity, differentiability, Real2Sim2Real, and world models, with contributions from four invited speakers. Participants turn those lessons into explicit mode",
       "authors": [
-        "Mariano Ramírez Montero",
-        "Ebrahim Shahabi",
-        "Giovanni Franzese",
-        "Jens Kober",
-        "Barbara Mazzolai",
-        "Cosimo Della Santina"
+        "Shih-Yu Lai",
+        "Johnny Nunez Cano",
+        "Zhaoyang Zeng",
+        "Lu Huan Shi",
+        "Peter Yichen Chen",
+        "Tiantian Liu",
+        "Yu-Lun Liu",
+        "Fan Shi",
+        "Bing‐Yu Chen",
+        "Asier Arranz",
+        "Taku Komura",
+        "Tao Du",
+        "Yunzhu Li",
+        "Srinath Sridhar"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 15.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7213510113",
+      "url": "https://doi.org/10.1145/3829340.3842336",
+      "pdf": "https://doi.org/10.1145/3829340.3842336",
+      "title": "InterMASH: A Unified Geometric Representation for Grasp Synthesis",
+      "summary": "Grasp synthesis aims to generate stable and physically plausible hand–object interactions, and has become a fundamental problem in both human hand modeling and robotic manipulation. However, a unified representation across human and robotic hands is still lacking, mainly due to differences in hand morphology and surface modeling. Prior methods typically rely on either contact maps or dense implicit descriptors to represent interaction, but these representations are often incomplete or computationally expensive and redundant. We propose InterMASH, a unified geometric representation that establi",
+      "authors": [
+        "Xuanze Yang",
+        "Yumeng Liu",
+        "Haiyang Xin",
+        "Changhao Li",
+        "Haowei Shen",
+        "Kai Xu",
+        "Ligang Liu",
+        "Ruizhen Hu"
+      ],
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 12.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7161243847",
+      "url": "https://doi.org/10.1145/3829340.3842368",
+      "pdf": "https://doi.org/10.1145/3829340.3842368",
+      "title": "DiffusionOPD: A Unified Perspective of On-Policy Distillation in Diffusion Models",
+      "summary": "Reinforcement learning has emerged as a powerful tool for improving diffusion-based text-to-image models, but existing methods are largely limited to single-task optimization. Extending RL to multiple tasks is challenging: joint optimization suffers from cross-task interference and imbalance, while cascade RL is cumbersome and prone to catastrophic forgetting. We propose DiffusionOPD, a new multi-task training paradigm for diffusion models based on Online Policy Distillation (OPD). DiffusionOPD first trains task-specific teachers independently, then distills their capabilities into a unified s",
+      "authors": [
+        "Quanhao Li",
+        "Junqiu Yu",
+        "Kaixun Jiang",
+        "Yujie Wei",
+        "Zhen Xing",
+        "Pandeng Li",
+        "Ruihang Chu",
+        "Shiwei Zhang",
+        "Yu Liu",
+        "Zuxuan Wu"
+      ],
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 10.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7129370055",
+      "url": "https://doi.org/10.1145/3829340.3842230",
+      "pdf": "https://doi.org/10.1145/3829340.3842230",
+      "title": "PAct: Part-Decomposed Single-View Articulated Object Generation",
+      "summary": "Articulated 3D assets are central to interactive 3D applications, including embodied AI, robotics, and VR/AR, where functional part decomposition and valid kinematic motion are essential. Yet producing high-fidelity articulated assets remains difficult to scale, as it requires reliable part decomposition and kinematic rigging. Existing approaches largely fall into two paradigms: optimization-based reconstruction or score-distillation methods, which can be accurate but often require tens of minutes to hours per instance, and feedforward methods that rely on template or part retrieval, producing",
+      "authors": [
+        "Qingming Liu",
+        "Xinyue Yao",
+        "Shuyuan Zhang",
+        "Yueci Deng",
+        "Guiliang Liu",
+        "Zhen Liu",
+        "Kui Jia"
+      ],
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -33,18 +120,140 @@
       "trending": 0.0
     },
     {
-      "id": "W4416018545",
-      "url": "https://doi.org/10.1038/s42256-026-01334-5",
-      "pdf": "https://www.nature.com/articles/s42256-026-01334-5.pdf",
-      "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
-      "summary": "Diffusion models promise to accelerate materials design by directly generating novel structures with desired properties, but existing approaches such as conditional generation typically require expensive and substantial labelled data (>10,000) and lack adaptability. Here we present MatInvent, a general and efficient reinforcement learning workflow that optimizes diffusion models for goal-directed crystal generation. By formulating equivariant denoising as a multistep decision-making problem, MatInvent leverages policy gradient with reward-weighted Kullback–Leibler regularization, including exp",
+      "id": "W7166687493",
+      "url": "https://doi.org/10.1145/3829340.3842350",
+      "pdf": "https://doi.org/10.1145/3829340.3842350",
+      "title": "DCGrasp: Distance-aware Controllable Grasp Generation",
+      "summary": "Generating 3D hand-object interactions is essential for applications in robotics, AR/VR, and synthetic data generation, where flexible controllability and strong generalization to diverse object geometries are required. However, existing methods rarely satisfy these requirements, limiting their practical applicability. We present DCGrasp, a multi-modal diffusion framework for distance-aware controllable grasp generation. DCGrasp is built on a novel grasp energy term that computes Distance Profile, a signed distance from each hand vertex to the nearest object point, coupled with distance-aware ",
       "authors": [
-        "Junwu Chen",
-        "Jeff Guo",
-        "Edvin Fako",
-        "Philippe Schwaller"
+        "Hiroyasu Akada",
+        "Jesús Pérez",
+        "Emre Aksan",
+        "Vasileios Choutas",
+        "Cristian Romero",
+        "Alberto Garcia-Garcia",
+        "Vladislav Golyanik",
+        "Christian Theobalt",
+        "Thabo Beeler"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7204530983",
+      "url": "https://doi.org/10.1145/3829340.3842158",
+      "pdf": "https://doi.org/10.1145/3829340.3842158",
+      "title": "SpatialCrafter: Single-Image World Modeling with Generative 3D Proxies",
+      "summary": "Explorable image-to-scene generation is essential for applications in gaming, robotics, and virtual reality. Existing methods based on video diffusion model (VDM) commonly rely on incomplete conditioning signals such as sparse point clouds or 2D panoramas, leading to stochastic hallucinations, long-term drifts and suboptimal 3D consistency. We present SpatialCrafter, a novel two-stage framework that addresses these issues by introducing a global 3D proxy for high-fidelity image-to-scene generation. Specifically, we decompose the generation process into global proxy generation and appearance re",
+      "authors": [
+        "Chuan Fang",
+        "Lingteng Qiu",
+        "Yixun Liang",
+        "Rui Chen",
+        "Kunming Luo",
+        "Zhaohua Zheng",
+        "Tongyuan Bai",
+        "Fengqing Tian",
+        "Zilong Dong",
+        "Zihan Zhou",
+        "Ping Tan"
+      ],
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7212031647",
+      "url": "https://doi.org/10.1145/3829340.3842182",
+      "pdf": "https://doi.org/10.1145/3829340.3842182",
+      "title": "CosmoH2G: A Hand-to-Gripper Transfer Dataset and Baseline Method for Object Manipulation with Complex Spatial Movements",
+      "summary": "Transferring human hand demonstrations to robotic grippers has recently emerged as a cost-effective solution for robot learning. However, existing methods are largely confined to simple, planar tasks and fail to handle complex spatial movements (e.g., intricate trajectories involving rotations or flips) that are essential for robot manipulation. Motivated by this gap, we adopt an implicit, data-driven approach guided by fine-grained hand-pose motions. To this end, we introduce a scalable acquisition pipeline to collect hand-gripper paired demonstrations, governed by a rigorous protocol that pr",
+      "authors": [
+        "Hongxiang Zhao",
+        "Mutian Xu",
+        "Zeyu Jin",
+        "Yiming Hao",
+        "Shuguang Cui",
+        "Xiaoguang Han"
+      ],
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7212066375",
+      "url": "https://doi.org/10.1145/3829340.3842357",
+      "pdf": "https://doi.org/10.1145/3829340.3842357",
+      "title": "Unifying Physics-Based Humanoid Interaction with a Context-Conditioned Interaction Prior",
+      "summary": "Developing unified physics-based humanoid controllers that can navigate complex 3D scenes and manipulate objects remains a longstanding challenge. Existing approaches are often specialized for either locomotion or object-centric manipulation, or rely on task-specific reward engineering that does not scale well across diverse behaviors. We present CHIP, a unified, physics-grounded framework for learning reusable humanoid interaction skills from heterogeneous motion data. Central to our approach is a conditional interaction prior that models a context-dependent distribution over these skills wit",
+      "authors": [
+        "Jianan Li",
+        "Xiao Chen",
+        "Tien-Tsin Wong"
+      ],
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7225823120",
+      "url": "https://doi.org/10.1145/3829249.3837803",
+      "pdf": "https://doi.org/10.1145/3829249.3837803",
+      "title": "From World Foundation Models to Real-world applications: An Introduction",
+      "summary": "This course introduces the emerging paradigm of world foundation models (WFMs) and their role in enabling real-world physical AI systems. Those WFMs learn structured, multimodal representations of physical environments, supporting perception, prediction, and decision-making from a shared representation that spans vision, language, and action. The course connects foundation model concepts to dynamic visual environments, simulation, synthetic data generation, robotics, and sim-to-real deployment.",
+      "authors": [
+        "Johan Barthélemy",
+        "Dikai Liu",
+        "Frank Yunqing Guan",
+        "Tomasz Piotr Bednarz"
+      ],
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 3.0
+    },
+    {
+      "id": "W7239423249",
+      "url": "https://doi.org/10.70003/160792642026112706005",
+      "pdf": "",
+      "title": "Enhanced Experience Replay Rate Dual-Policy Interactive Decision-Making",
+      "summary": "Reinforcement learning (RL) often encounters significant challenges in resource efficiency, particularly in complex environments with high-dimensional state spaces. These environments require substantial computational resources, including processor time and memory, due to the frequent interactions between the agent and the environment. A promising strategy to improve sample efficiency is to increase the replay rate—the number of parameter updates per environment interaction. However, this approach can introduce instability and lead to suboptimal learning outcomes. To address this issue, we pro",
+      "authors": [
+        "Yan Kong",
+        "Guoliang Che",
+        "Chih‐Hsien Hsia"
+      ],
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -55,18 +264,17 @@
       "trending": 0.0
     },
     {
-      "id": "W7124895558",
-      "url": "https://doi.org/10.1016/j.robot.2026.105864",
-      "pdf": "https://doi.org/10.1016/j.robot.2026.105864",
-      "title": "Facade semantic segmentation for curtain wall installation robotics: Markerless 3D position estimation",
-      "summary": "Accurate target-slot localization and position estimation are essential for robot-assisted installation of curtain wall modules (CWMs), where current practice still depends heavily on manual alignment, verbal coordination, and work at elevation, making the process labor-intensive and potentially unsafe. This paper presents a markerless, modular hybrid perception pipeline for estimating the 3D position of the target installation slot from a single RGB-D camera. The proposed approach combines semantic segmentation with geometric reasoning: a mask-classification network, FacNet, first segments fa",
+      "id": "W7125503074",
+      "url": "https://doi.org/10.1145/3829339.3847851",
+      "pdf": "https://doi.org/10.1145/3829339.3847851",
+      "title": "SplatBus: A Gaussian Splatting Viewer Framework via GPU Interprocess Communication",
+      "summary": "Radiance field-based rendering methods have attracted significant interest from the computer vision and computer graphics communities. They enable high-fidelity reconstruction with complex real-world lighting effects, but at the cost of high rendering time. 3D Gaussian Splatting solves this issue with a rasterization-based approach for real-time rendering, enabling applications such as autonomous driving, robotics, virtual reality, and extended reality. However, due to the lack of format and rendering standardization, the ecosystem is fragmented into specific viewers. This makes it difficult t",
       "authors": [
-        "Ahmed Yimam Hassen",
-        "Brandon Johns",
-        "Mehrdad Arashpour",
-        "Elahe Abdi"
+        "Yinghan Xu",
+        "Théo Morales",
+        "John Dingliana"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -77,16 +285,44 @@
       "trending": 0.0
     },
     {
-      "id": "W7199512170",
-      "url": "https://doi.org/10.5281/zenodo.24557077",
-      "pdf": "https://doi.org/10.5281/zenodo.24557077",
-      "title": "Design of an embedded solution for the visual relative localization system in UAV swarms",
-      "summary": "This bachelor thesis focused on designing a complete embedded hardware and software solution for the UVDAR visual relative localization system used in multi-UAV swarms. The work included the selection of a suitable high-performance computing module with a MIPI CSI interface, integration of an IMU, design of a custom PCB exposing relevant communication interfaces, and development of embedded software verifying the correct operation ofall components. The final system enables real-time detection of ultravioletLED markers fit for reliable mutual localization in aerial robotic formations.",
+      "id": "W7162333581",
+      "url": "https://doi.org/10.1145/3829340.3842344",
+      "pdf": "https://doi.org/10.1145/3829340.3842344",
+      "title": "SCRIPT: Scalable Diffusion Policy with Multi-stage Training for Language-driven Physics-Based Humanoid Control",
+      "summary": "Controlling physics-based humanoids from natural-language instructions is a critical step toward general-purpose embodied agents. However, existing methods remain constrained by a tension between semantic expressiveness and physical feasibility, often failing to jointly achieve faithful instruction following, high-quality motion, and stable long-horizon control. We propose SCRIPT, a scalable diffusion policy with a multi-stage training framework for language-driven physics-based humanoid control. The core of SCRIPT is a Joint Action-State-Text Diffusion Transformer (JAST-DiT), which represents",
       "authors": [
-        "Czech Technical University in Prague",
-        "Manas Nain"
+        "Jingyan Zhang",
+        "Han Liang",
+        "Ruichi Zhang",
+        "Bin Li",
+        "Juze Zhang",
+        "Xin Chen",
+        "Jingya Wang",
+        "Lan Xu",
+        "Jingyi Yu"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 3.0
+    },
+    {
+      "id": "W7212325920",
+      "url": "https://doi.org/10.1145/3829340.3842170",
+      "pdf": "https://doi.org/10.1145/3829340.3842170",
+      "title": "InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds",
+      "summary": "Physics-based character control is a long-standing challenge in computer graphics and robotics, requiring policies that satisfy complex dynamics while producing realistic motion. Recent Deep RL approaches, particularly imitation learning methods such as DeepMimic, have had broad impact beyond animation, influencing robotics by enabling agile and expressive behaviors. While these approaches achieve impressive results, they remain computationally inefficient to train in practice. Despite GPU-accelerated simulation, we find that end-to-end pipelines often underutilize hardware due to overheads ou",
+      "authors": [
+        "Ikjun Choi",
+        "Geonho Leem",
+        "Jungdam Won"
+      ],
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -97,17 +333,18 @@
       "trending": 0.0
     },
     {
-      "id": "W7220856704",
-      "url": "https://doi.org/10.1115/1.4072752",
-      "pdf": "https://doi.org/10.1115/1.4072752",
-      "title": "Inferring Object Weight From Human Handover Kinematics: Insights for Adaptive Human–Robot Handovers",
-      "summary": "Object handovers are a fundamental component of both human–human and human–robot interactions, where motion is continuously adapted based on object properties such as weight, size, shape, and fragility. Understanding these motion patterns is critical for designing adaptive and intuitive robotic systems. In this work, we investigate the problem of classifying object weight from kinematic features extracted from the YCB (Yale-Carnegie Mellon University (CMU)-Berkeley) handovers dataset, which contains 2771 segmented handover instances spanning 27 objects with masses from 8 g to 2171 g. We evalua",
+      "id": "W7225986394",
+      "url": "https://doi.org/10.1145/3829215.3843690",
+      "pdf": "https://doi.org/10.1145/3829215.3843690",
+      "title": "Comb Machine: Mediated Intimacy in Telerobotics",
+      "summary": "Comb Machine: Almost Intimate (2025) is a teleoperated robotic installation in which a human comber remotely combs participants’ hair through a robot arm. Through delayed disclosure, participants first encounter the robot as seemingly autonomous and later discover the human labor behind the gesture. This mechanism changes the perceived agency and meaning of the experienced touch while heightening attention to hidden human labor behind automation. Through hair combing as an intimate, culturally charged form of bodily contact, the work explores how intimacy is reconfigured when a social gesture ",
       "authors": [
-        "Kayala Tarun",
-        "Yuvraj Gupta",
-        "Parag Khanna"
+        "Zoe Qi-Jing Li",
+        "Yifan Liu",
+        "Fangzheng Yan",
+        "Clea T. Waite"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -118,15 +355,16 @@
       "trending": 0.0
     },
     {
-      "id": "W7225980159",
-      "url": "https://openalex.org/W7225980159",
-      "pdf": "",
-      "title": "From Point Clouds to 3D Global Path Planning: Robot-Tailored Traversability Voxel Maps for Autonomous Ground Robot Navigation in Multi-Floor Environments",
-      "summary": "Autonomous navigation of ground robots in complex, non-planar, multi-floor environments requires spatial representations and path planners that capture full three-dimensional terrain geometry, respect the physical characteristics of the platform, and remain computationally tractable for repeated planning queries. Two-dimensional and so-called 2.5D representations are inherently unable to encode the vertical structure of such environments, making them unsuitable for this class of problems. Full three-dimensional volumetric structures either evaluate traversability on demand during search, incre",
+      "id": "W7226022073",
+      "url": "https://doi.org/10.1145/3829215.3843686",
+      "pdf": "https://doi.org/10.1145/3829215.3843686",
+      "title": "‘Photoshopping’ Robotic Movement for Human-Machine Creativity",
+      "summary": "This paper explores manipulating images through robotic motion rather than pixels. We used a motion capture system to record the trajectory of a calligraphy brush as an artist painted the classical Chinese orchid subject matter. We used this recording to recreate the painting with a robotic arm fitted with the same brush, then parametrically transformed the data to create new variations and experiments. This paper explores the creative agency of the artist, the motion editor, the robot and the physical materials, and how we might think of robotics as a domain for digital image editing.",
       "authors": [
-        "Riccardo Parosi"
+        "Peter Nelson",
+        "Wai Bong Koon"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -137,20 +375,41 @@
       "trending": 0.0
     },
     {
-      "id": "W7237202672",
-      "url": "https://doi.org/10.1039/d6mh02296k",
-      "pdf": "",
-      "title": "Scalable roller-printed graphite/Ecoflex microstructured arrays toward submillimeter spatial resolution tactile sensing with deep-learning-assisted pattern recognition",
-      "summary": "Flexible tactile sensors constitute core building blocks for electronic skin, intelligent robotics, and human-machine interfaces. Nevertheless, concurrently achieving high sensitivity and submillimeter spatial resolution remains a persistent bottleneck for high-fidelity tactile perception. Inspired by the microarchitecture of human fingertip skin, we report microstructured graphite/Ecoflex (MGE) composite tactile sensor arrays fabricated via scalable roller printing combined with laser micro/nanoprocessing. The optimized piezoresistive sensors deliver a sensitivity of 7.87 kPa-1, a rapid respo",
+      "id": "W7226031156",
+      "url": "https://doi.org/10.1145/3829215.3843684",
+      "pdf": "https://doi.org/10.1145/3829215.3843684",
+      "title": "Reflecting on Future Human-AI Society through Along the River During the Qingming Festival",
+      "summary": "How can a historical city image help us reflect on possible futures of human-AI society? This project proposes a creative process that uses historical imagery as a starting point for translating interpretations of past social life into AI-related visual refigurations. Based on this process, we developed an AI-assisted interactive system using Along the River During the Qingming Festival. The system guides users from observing details in the scroll to constructing AI-related visual speculations. Through historical interpretation, visual rhetoric, and image and video generation, scenes of river ",
       "authors": [
-        "Wei-Bin Chen",
-        "Qijun Sun",
-        "Wentao Guo",
-        "Xin-Gui Tang",
-        "Vellaisamy A. L. Roy",
-        "Ye Zhou"
+        "Lingyu Peng",
+        "LC Ray",
+        "Yuhao He",
+        "Qingchuan Li"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7235129627",
+      "url": "https://doi.org/10.1145/3829340.3842268",
+      "pdf": "https://doi.org/10.1145/3829340.3842268",
+      "title": "Assembly-aware Tiling for Standing Polyominoes",
+      "summary": "We introduce a novel assembly-aware framework for designing standing polyominoes, a class of 2D equilibrium puzzles that serves as a testbed for robotic assembly. Unlike standard tiling problems that focus solely on geometric coverage, standing polyominoes must admit physically feasible bimanual assembly sequences, in which one robotic arm provides temporary support while the other places a new part. The key challenge lies in incorporating assembly constraints into the tiling process, which necessitates a fast and generalizable sequencing policy. However, this leads to a “chicken-and-egg” prob",
+      "authors": [
+        "Haonan Zhang",
+        "Wenjun Liu",
+        "Xingxin He",
+        "Jun Han",
+        "Ziqi Wang"
+      ],
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -161,21 +420,49 @@
       "trending": 0.0
     },
     {
-      "id": "W7239726487",
-      "url": "https://doi.org/10.1007/978-981-92-8125-1_35",
-      "pdf": "",
-      "title": "A MeanFlow-Based Geometry-Aware Model for Fast and Reliable Dexterous Grasp Generation in Cluttered Scenes",
-      "summary": "",
+      "id": "W7203612375",
+      "url": "https://doi.org/10.1145/3829340.3842238",
+      "pdf": "https://doi.org/10.1145/3829340.3842238",
+      "title": "CRAFT: Constrained Reward via Attention Fine-Tuning for Subject Personalization without Composed Targets",
+      "summary": "Subject-driven image personalization—generating new images that preserve the identity of one or several reference subjects in novel scenes—is a foundational capability for modern visual content creation. It is currently dominated by generalized methods that fine-tune a pretrained multimodal diffusion transformer (MMDiT) on hundreds of thousands to millions of paired (reference, composed-target) examples, where each composed target is a synthesized image of the subject in a novel scene. Producing such targets demands a costly multi-stage curation pipeline—LLM-based prompt generation, T2I-based ",
       "authors": [
-        "Yaxuan Xu",
-        "Weishang Wu",
-        "Xinjun Pei",
-        "Xiaofan Deng",
-        "Qimeng Yang",
-        "Jinmiao Song",
-        "Hui Ma"
+        "Jihun Park",
+        "Kyoungmin Lee",
+        "Jongmin Gim",
+        "Hyeonseo Jo",
+        "Jaeyeul Kim",
+        "Han Zou",
+        "Zhao‐Wen Zhan",
+        "Yan Zhang",
+        "Sunghoon Im"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7235691093",
+      "url": "https://doi.org/10.1145/3829340.3842161",
+      "pdf": "https://doi.org/10.1145/3829340.3842161",
+      "title": "Plane-based Potential Contact Model for Robot Control on GPU",
+      "summary": "Rigid body simulation is a foundational component of modern computer graphics and robotics, supporting key applications such as policy learning for virtual characters, behavior cloning from motion capture data, and model-predictive control. These applications often require the simultaneous generation of tens of thousands of simulation trajectories, demanding simulators that are both highly efficient and reliable. However, current rigid body simulation architectures rely on heterogeneous computational steps to robustly handle collisions and contacts, limiting efficient parallelization. In this ",
+      "authors": [
+        "Chun Yuan",
+        "Dewen Guo",
+        "Xiaohan Ye",
+        "Xifeng Gao",
+        "Taku Komura",
+        "Zherong Pan",
+        "Yin Yang",
+        "Kui Wu"
+      ],
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -183,354 +470,149 @@
       "score": 6.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W4405355506",
+      "url": "https://doi.org/10.1145/3829339.3847850",
+      "pdf": "https://doi.org/10.1145/3829339.3847850",
+      "title": "Illusion3D: 3D Multiview Illusion with 2D Diffusion Priors",
+      "summary": "Multiview illusions, where a single 3D object reveals distinct interpretations from different viewing angles, require intentionally conflicting multiview constraints, opposing the view-consistency objective of text-to-3D generation. Traditional methods (shadow art, wire art) produce only simple figure-ground or line-drawing outputs; 2D diffusion approaches lack 3D geometric reasoning; text-to-3D pipelines enforce consistency and fail under conflicting constraints. We present a fully automated framework, demonstrated across arbitrary mesh geometries, multiple reflective objects, and image-guide",
+      "authors": [
+        "Yue Feng",
+        "Vaibhav Sanjay",
+        "Spencer James Lutz",
+        "Yi-Ting Chen",
+        "H Liu",
+        "Songwei Ge",
+        "Badour AlBahar",
+        "Jia‐Bin Huang"
+      ],
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W4416949833",
+      "url": "https://doi.org/10.1145/3829339.3847836",
+      "pdf": "https://doi.org/10.1145/3829339.3847836",
+      "title": "BIFE: Better Interaction, Fewer Errors for Minute-Long Video Generation",
+      "summary": "Long video generation is a critical step toward building realistic world models, requiring both high visual fidelity and long-range interaction consistency. Recent autoregressive diffusion models enable long-horizon generation via KV cache reuse, yet suffer from two fundamental challenges: failure to preserve long-range interactions caused by sliding-window KV cache and error accumulation that progressively degrades generation quality over time. To address these issues, we propose BIFE, a framework that introduces a semantic sparse KV cache for retrieval-based long-range conditioning and a Blo",
+      "authors": [
+        "Zeyu Zhang",
+        "Jinyuan Mao",
+        "Shuning Chang",
+        "Yuanyu He",
+        "Yizeng Han",
+        "Jiasheng Tang",
+        "Fan Wang",
+        "Bohan Zhuang"
+      ],
+      "published": "2026-11-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
       "trending": 1.5
     },
     {
-      "id": "W7239756835",
-      "url": "https://doi.org/10.21203/rs.3.rs-11749929/v1",
-      "pdf": "https://www.researchsquare.com/article/rs-11749929/latest.pdf",
-      "title": "Quality, guideline concordance, and readability of large language model responses to patient questions on robotic surgery in gynecology and gynecologic oncology: a bilingual Turkish–English cross-sectional study",
-      "summary": "Background: How well chatbots answer surgical questions outside English is unclear. We compared the quality, guideline concordance and readability of Turkish and English answers to patient questions about robot-assisted gynecologic surgery. Methods: In this preregistered cross-sectional study, we submitted 42 benign and oncologic questions in each language to the free versions of ChatGPT, Gemini and Claude (252 responses). Two chatbot-blinded clinicians independently scored each response with the Quality Analysis of Medical Artificial Intelligence (QAMAI) tool (range 6–30) and rated potential ",
+      "id": "W4417531487",
+      "url": "https://doi.org/10.1145/3829340.3842302",
+      "pdf": "https://doi.org/10.1145/3829340.3842302",
+      "title": "The World is Your Canvas: Painting Promptable Events with Reference Images, Trajectories, and Text",
+      "summary": "We present WorldCanvas, an Image-to-Video (I2V) synthesis framework designed to support the generation of promptable events. Unlike text-only approaches and existing trajectory-controlled methods that merely support basic motion control, WorldCanvas achieves comprehensive control over the who, when, where, and what of an event. Our approach combines trajectories—encoding motion, timing, and visibility—with natural language for semantic intent and reference images for visual grounding of object identity. This synergistic control enables the generation of complex events, including multi-agent in",
       "authors": [
-        "Zınar Serhanoğlu",
-        "Sema Karakaş",
-        "Burcu Akay Serhanoğlu",
-        "Fulya G. Sagir",
-        "Özgür Aslan",
-        "Basri Çakıroğlu"
+        "Hanlin Wang",
+        "Hao Ouyang",
+        "Qiuyu Wang",
+        "Yue Yu",
+        "Yihao Meng",
+        "Wen Wang",
+        "Ka Leong Cheng",
+        "Shuailei Ma",
+        "Qingyan Bai",
+        "Yixuan Li",
+        "Cheng Chen",
+        "Yanhong Zeng",
+        "Xing Zhu",
+        "Yujun Shen",
+        "Qifeng Chen"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
       "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
       "trending": 0.0
     },
     {
-      "id": "W7239773735",
-      "url": "https://doi.org/10.1016/j.arcontrol.2026.101087",
-      "pdf": "https://doi.org/10.1016/j.arcontrol.2026.101087",
-      "title": "Hybrid physics–artificial intelligence (AI) design and characterization of nonlinear dynamical systems: methods, validation, and engineering applications",
-      "summary": "Nonlinear dynamical systems underpin a wide range of engineering applications, from flexible structures and aerospace components to robotic platforms and smart materials, where strong nonlinearities, multiscale interactions, and uncertainty challenge conventional modeling and design. This article presents a design-oriented structured critical review of 147 peer-reviewed and foundational sources. To avoid overstating exhaustiveness, the review is explicitly scoped to engineering systems governed by nonlinear ordinary differential equations (ODEs) or partial differential equations (PDEs) and rep",
+      "id": "W7154502205",
+      "url": "https://doi.org/10.1145/3829340.3842309",
+      "pdf": "https://doi.org/10.1145/3829340.3842309",
+      "title": "Lyra 2.0: Explorable Generative 3D Worlds",
+      "summary": "We present a new method for generating consistent large-scale 3D scenes using video models, alternating between camera-controlled generation of walkthrough videos and lifting the results to 3D. This paradigm promises to leverage the visual fidelity and creative capacity of video models, but is challenging due to spatial forgetting as previously observed regions leave the model’s context, and temporal drifting as small errors accumulate over time to distort both appearance and geometry. We propose Lyra 2, which addresses both of these issues to generate persistent, explorable 3D worlds at scale",
       "authors": [
-        "Hamidreza Namazi",
-        "Sunny Arora",
-        "Radim Lenort",
-        "Ondřej Krejcar"
+        "Tianchang Shen",
+        "Sherwin Bahmani",
+        "Kai He",
+        "Sangeetha Grama Srinivasan",
+        "Tianshi Cao",
+        "Jiawei Ren",
+        "Ruilong Li",
+        "Zian Wang",
+        "Nicholas Sharp",
+        "Žan Gojčič",
+        "Sanja Fidler",
+        "Jiahui Huang",
+        "Huan Ling",
+        "Jun Gao",
+        "Xuanchi Ren"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
       "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
       "trending": 0.0
     },
     {
-      "id": "W7239790289",
-      "url": "https://doi.org/10.1007/978-981-92-8119-0_30",
-      "pdf": "",
-      "title": "Collaborative Robotic Arm Positioning and Assembly Control Based on YOLO26-Circle and Geometric Constraints",
-      "summary": "",
+      "id": "W7162522063",
+      "url": "https://doi.org/10.1145/3829340.3842270",
+      "pdf": "https://doi.org/10.1145/3829340.3842270",
+      "title": "Feedforward 3D Editing Learns from Semantic-Part Transformation",
+      "summary": "3D editing is a fundamental capability for scalable 3D content creation. While image editing has rapidly evolved toward large-scale feedforward generative paradigms, 3D AI generation remains dominated by training-free editing pipelines. A central challenge of feedforward 3D editing lies in the lack of high-quality paired supervision. Editable 3D assets require simultaneous preservation of geometry, multi-view consistency, structural coherence, and localized edit controllability. Existing 3D editing datasets often rely on independently generated assets, image-mediated reconstruction or narrow e",
       "authors": [
-        "Tiantian Sun",
-        "Chunhua Deng",
-        "Haoyu Yin",
-        "Tian Qi",
-        "Xing Xu"
+        "Jiawei Weng",
+        "Saining Zhang",
+        "Zhenxin Diao",
+        "Peishuo Li",
+        "Henghaofan Zhang",
+        "Junhao Chen",
+        "Hao Zhao"
       ],
-      "published": "2026-11-26",
+      "published": "2026-11-30",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
       "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7171622860",
-      "url": "https://doi.org/10.1007/s40997-026-01069-z",
-      "pdf": "https://www.researchsquare.com/article/rs-10784481/latest.pdf",
-      "title": "A New Weighted Multi-Objective Optimization of Regenerative Clausius Rankine Cycle with Two Feedwater Heaters",
-      "summary": "This paper presents a novel intelligent framework for autonomous operational adaptation in power plants, leveraging advanced deep reinforcement learning (DRL) techniques. Specifically, a multi-objective optimization approach is developed to analyze and enhance the performance of a regenerative Rankine cycle equipped with two feedwater heaters. The framework employs a soft actor-critic (SAC) algorithm that simultaneously targets the maximization of specific work output, thermal efficiency, and exergy efficiency. These objectives are dynamically optimized with minimal sensitivity to environmenta",
-      "authors": [
-        "Amir Basiri Parsa",
-        "Faraji",
-        "Alireza Kokabi"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7239718163",
-      "url": "https://doi.org/10.5281/zenodo.24545852",
-      "pdf": "https://doi.org/10.5281/zenodo.24545852",
-      "title": "When Imagination Lies: Frozen World Models Overrate the Policies They Train",
-      "summary": "A policy trained inside a learned world model is graded by the model it is optimized against. We measure what that does to the grade. Actor-critic agents train inside frozen TD-MPC2 models on three DeepMind Control tasks, and every checkpoint is scored in paired imagined and real episodes. We pre-registered a rise-then-fall curve for real return; it did not hold (the primary and two of three secondary hypotheses failed). The registered fallback did: the imagined-minus-real gap grows with training in every task (pooled exponent 0.268, 95% CI [0.238, 0.312]), from near zero to about 700–800 poin",
-      "authors": [
-        "Atmik Shetty"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 1.5
-    },
-    {
-      "id": "W7240537647",
-      "url": "https://doi.org/10.31223/x5gc0j",
-      "pdf": "https://doi.org/10.31223/x5gc0j",
-      "title": "BayesFracX: A Bayesian clustering-based algorithm for individual fracture extraction and DFN-ready characterization from 3D CT images",
-      "summary": "High-resolution X-ray computed tomography (CT) resolves fracture geometry in three dimensions, but existing approaches are not able to separate connected, highly intersected fracture volumes into the individual fracture objects required for discrete fracture network (DFN) models. BayesFracX (Bayesian Fracture eXtraction) addresses this limitation through a training-free algorithm that combines Bayesian candidate clustering without prescribing the final fracture count with iterative geometric acceptance, full-resolution reconstruction, and quality control. Fracture detection is performed on a s",
-      "authors": [
-        "Matheos Giakoumi",
-        "Bernard Chang",
-        "Maša Prodanović"
-      ],
-      "published": "2026-11-29",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 4.5,
       "pick": "Computer Vision",
       "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7240556325",
-      "url": "https://doi.org/10.5281/zenodo.24635635",
-      "pdf": "https://doi.org/10.5281/zenodo.24635635",
-      "title": "Image-to-3D Asset Pipeline Checklist: From Single Render to Game-Ready Mesh",
-      "summary": "A nine-step engineering checklist for turning a single image render into a game-ready 3D mesh: source image hygiene, topology and retopo expectations, UV texel density, PBR map sanity checks, scale and pivot normalization, LOD budgeting, collision proxies, and engine import validation. Written for indie game developers and technical artists who need predictable results from image-to-3D generation. The image-to-3D stage referenced throughout is demonstrated at https://ai3d.studio, and every step applies to any generator output.",
-      "authors": [
-        "Content AI3D Studio"
-      ],
-      "published": "2026-11-29",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W4414275584",
-      "url": "https://doi.org/10.1002/ppj2.70117",
-      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ppj2.70117",
-      "title": "Botanic spectrum analyser: A deep learning GUI for plant image segmentation in hyperspectral and RGB phenotyping",
-      "summary": "High‐throughput plant phenotyping generates image volumes that require accurate segmentation, yet many workflows demand programming expertise or specialized computing equipment. We developed the Botanic Spectrum Analyser (BSA), an open‐source graphical application that integrates a lightweight modified U‐Net with RGB (red, green, blue), visible near‐infrared, and short‐wave infrared (SWIR) analysis. Its 3.34‐million‐parameter network segments three‐channel 2D representations, linking plant detection to spectral and vegetation‐index analysis while avoiding full‐cube segmentation. Using source‐i",
-      "authors": [
-        "Jason Walsh",
-        "Levent Görgü",
-        "Emilie Jacob",
-        "Victoria Poulain",
-        "Laurent Gutierrez",
-        "Eleni Mangina",
-        "Sónia Negrão"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7240552802",
-      "url": "https://doi.org/10.47747/snfmi.v4i1.3914",
-      "pdf": "https://doi.org/10.47747/snfmi.v4i1.3914",
-      "title": "When Persuasion Becomes Manipulation: Decision Integrity in Consumers’ Evaluation of Dark Patterns in Digital Marketplaces",
-      "summary": "Digital marketplaces increasingly leverage choice architecture to direct consumer attention and decision-making. This study aims to explain how consumers evaluate the boundary between persuasion and manipulation by examining the conditions that support high-quality decision-making. An exploratory qualitative approach was employed, utilizing semi-structured interviews with 25 digital marketplace consumers (anonymized as E1 through E25). Data were analyzed through open coding, focused coding, constant comparison, and negative case analysis. The findings indicate that consumers evaluate digital i",
-      "authors": [
-        "Deby Rita Karundeng",
-        "Ramdhan Kasim",
-        "Mohamad Afan Suyanto"
-      ],
-      "published": "2026-11-29",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7240562442",
-      "url": "https://doi.org/10.1007/978-3-032-45505-5_12",
-      "pdf": "",
-      "title": "A Lightweight Multimodal CNN-LSTM Ensemble for Deepfake Video Detection",
-      "summary": "",
-      "authors": [
-        "Sandeep Kumar",
-        "Ravi Pratap Singh",
-        "Ramesh Kumar Mohapatra"
-      ],
-      "published": "2026-11-29",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7240565137",
-      "url": "https://doi.org/10.17605/osf.io/vapxh",
-      "pdf": "https://doi.org/10.17605/osf.io/vapxh",
-      "title": "Environmental Benefits and Resource Burdens of Artificial Intelligence: A Scoping Review of Evidence Types and Net-Impact Evaluability",
-      "summary": "This scoping review maps the environmental benefits, resource-efficiency outcomes, and environmental burdens associated with artificial intelligence (AI), with particular attention to the methodological conditions required to evaluate net environmental impact. The review distinguishes AI for environmental sustainability from the environmental sustainability of AI (Green AI), including operational and embodied resource burdens across different life-cycle stages. It follows Joanna Briggs Institute (JBI) methodological guidance and PRISMA-ScR reporting principles, with study selection documented ",
-      "authors": [
-        "José Antonio Rojas Guillén",
-        "Wini Ebelin Quispe Bautista"
-      ],
-      "published": "2026-11-29",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W4416982499",
-      "url": "https://doi.org/10.1145/3871067",
-      "pdf": "https://arxiv.org/pdf/2512.00262",
-      "title": "“Why the face?”: Exploring Robot Error Detection Using Instrumented Observer Reactions",
-      "summary": "How do humans recognize and rectify social missteps? We achieve social competence by looking around at our peers, decoding subtle cues from others around us — a raised eyebrow, a laugh — to evaluate the environment and our actions. Robots, however, struggle to perceive and make use of these nuanced reactions. By employing a novel neck-mounted device that records facial expressions from the chin region, we explore the potential of previously untapped data to capture and interpret human responses to robot error. First, we develop NeckNet-18, a 3D facial reconstruction model to map the reactions ",
-      "authors": [
-        "Maria Teresa Parreira",
-        "Ruidong Zhang",
-        "Sukruth Gowdru Lingaraju",
-        "Alexandra W.D. Bremers",
-        "Xuanyu Fang",
-        "Adolfo G. Ramirez-Aristizabal",
-        "Manaswi Saha",
-        "Michael Kuniavsky",
-        "Cheng Zhang",
-        "Wendy G. Ju"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W54016879",
-      "url": "https://doi.org/10.56093/ijas.v79i10.2518",
-      "pdf": "https://epubs.icar.org.in/index.php/IJAgS/article/download/2518/650",
-      "title": "Influence of varieties and cutting schedules of perennial pasture grasses on soil fertility, nutrients content and uptake, productivity and economics in hot arid conditions of Rajasthan",
-      "summary": "A field experiment was conducted during 2000–04 on coarse sandy soil having low fertility status to study the manipulation of soil fertility with leys, enhancing fodder productivity with improved varieties, cutting schedules and economics of fodder production. The study showed that soil organic carbon, pH, electrical conductivity and available NPK were not affected significantly either by perennial pastures [Cenchrus (Cenchrus ciliaris L.) or sewan (Lasiurus sindicus Henrard]. Different cutting schedules or their varieties, were improved noticeably over the years compared to their initial leve",
-      "authors": [
-        "Subhash Chander",
-        "Kalpana Sharma",
-        "Hemraj Jat",
-        "Raj Pal Meena"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7134134488",
-      "url": "https://doi.org/10.1016/j.imavis.2026.106256",
-      "pdf": "https://doi.org/10.2139/ssrn.6362158",
-      "title": "HBiP: Hierarchical Bimanual Manipulation via visual joint-actions as intermediate representation",
-      "summary": "",
-      "authors": [
-        "Sixu Yan",
-        "Yuhan Li",
-        "Haoxuan Li",
-        "Bencheng Liao",
-        "Xinggang Wang"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7201986894",
-      "url": "https://doi.org/10.47788/cpvp5581",
-      "pdf": "",
-      "title": "3. Unbounded Visual Narratives as a Medium to Invite Viewers to Cultivate Embodied, Affective Responses to Fire",
-      "summary": "This urgent book foregrounds the role of the senses in understanding the more-than-human. It explicates the aesthetics of the more-than-human, emphasizing the critical situation it faces today through multiple environmental crises, including pollution, climate change, and species extinction. Drawing on perspectives fr",
-      "authors": [
-        "Megan Lolley"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7206187194",
-      "url": "https://doi.org/10.20944/preprints202611.2693.v1",
-      "pdf": "https://doi.org/10.20944/preprints202611.2693.v1",
-      "title": "Don’t Train From Scratch: Persistent Gains from Pruning-Initialised Distillation for Edge Language Models",
-      "summary": "Mobile robots and autonomous vehicles increasingly use language models for reasoning. On such platforms the embedded accelerator can fix the model's architecture, vocabulary and weight footprint before accuracy is considered. How should such a small model be obtained? We compare three ~360M-parameter student language models. All three learn from one 4.2B-parameter teacher on the same corpus and token budget; they differ in where training starts. Model A, the proposed model, is the teacher's 752M-parameter sibling pruned to the hardware-required size and structure. Model B, a baseline, is an ex",
-      "authors": [
-        "Cong Xu",
-        "Ravi T. Sankar"
-      ],
-      "published": "2026-11-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
       "trending": 0.0
     }
   ]
