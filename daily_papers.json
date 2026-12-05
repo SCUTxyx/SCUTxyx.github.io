@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 02:11 UTC",
+  "generated_at": "2026-12-05 21:38 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -8,6 +8,55 @@
   ],
   "count": 24,
   "papers": [
+    {
+      "id": "W7242569418",
+      "url": "https://doi.org/10.1117/12.3121925",
+      "pdf": "",
+      "title": "Target-distance measurement for humanoid soccer robots in dynamic scenarios",
+      "summary": "Stable, real-time target-distance measurement is an important basis for target perception, path planning, and behaviour decision-making as humanoid soccer robots move faster and require more autonomous decisions in competition scenarios. The conventional fixed-ground assumption cannot accommodate body-attitude changes and head-pitch disturbances during locomotion. Direct depth-map ranging is also sensitive to ground-depth noise, target occlusion, and locally invalid depth, which can make the estimate jitter. This paper studies a dynamic ground-plane visual distance-measurement method based on ",
+      "authors": [
+        "王人雙",
+        "Jun Wang",
+        "Bixi Yan",
+        "Peng Sun",
+        "Weijun Zhong",
+        "Tingzhu Gu",
+        "Zirun Wang"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7242611611",
+      "url": "https://doi.org/10.1117/12.3117083",
+      "pdf": "",
+      "title": "Adaptive edge-guided event stream denoising with RGB structural prior",
+      "summary": "Event cameras offer microsecond-level temporal resolution, high dynamic range, and low latency, making them attractive for high-speed perception, robotic navigation, autonomous driving, and vision under challenging illumination. However, real event streams are often contaminated by background activity noise and isolated spurious events, which degrade downstream tracking, reconstruction, and detection performance. Existing denoising methods mainly rely on fixed spatiotemporal thresholds or local event statistics, and often struggle to jointly maintain noise suppression, structural preservation,",
+      "authors": [
+        "Baokang You",
+        "Ting Sun",
+        "Ye Tian",
+        "Haonan Liu",
+        "Qianyu Chen",
+        "Wenya Wang"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
     {
       "id": "W7165649106",
       "url": "https://doi.org/10.1186/s40648-026-00363-4",
@@ -33,47 +82,136 @@
       "trending": 0.0
     },
     {
-      "id": "W7214527067",
-      "url": "https://doi.org/10.1016/j.mechatronics.2026.103637",
-      "pdf": "https://www.sciencedirect.com/science/article/pii/S0957415826001856/pdf",
-      "title": "A tendon-actuated endoscopic robot with joint torque amplification for inspection in confined spaces: Design and characterization",
-      "summary": "This article proposes a novel robotic manipulator that is specifically designed for automated inspections within confined spaces, e.g. industrial endoscopic maintenance tasks like safety inspection for aircraft structures or gas storage tanks. The robot manipulator design is merged from design concepts of surgical robots and humanoid robot hands. After introducing the design decisions, the implementation is described. Within the evaluation, the performance regarding joint torque, repeatability and the workspace of the robot is analyzed. As a key contribution, a novel space saving tendon joint ",
+      "id": "W7242571205",
+      "url": "https://doi.org/10.1117/12.3119028",
+      "pdf": "",
+      "title": "An adaptive weight-tuning method for gait control of humanoid robots over complex terrain",
+      "summary": "To address the problem that the control parameters of model predictive control (MPC) for humanoid soccer robots on complex terrain are largely determined by manual tuning and cannot be adjusted adaptively in response to disturbances, this paper proposes a reinforcement learning and extended state observer integrated adaptive weight-tuning method for gait control, termed RL-ESO-MPC. The proposed method takes ESO-MPC as the underlying control framework and, without altering the original dynamic control structure, introduces a proximal policy optimization algorithm based on the Actor–Critic archi",
       "authors": [
-        "Florian Heilemann",
-        "Johannes Halbe",
-        "Oliver Mümken",
-        "Marc Bestmann",
-        "Rebecca Rodeck",
-        "Gerko Wende"
+        "Guangtai Song",
+        "Jun Wang",
+        "Bixi Yan",
+        "Peng Sun",
+        "Weijun Zhong",
+        "Tingzhu Gu"
       ],
-      "published": "2026-12-02",
+      "published": "2026-12-05",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 9.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 7.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 1.5
     },
     {
-      "id": "W7220689696",
-      "url": "https://doi.org/10.1145/3856812",
-      "pdf": "https://doi.org/10.1145/3856812",
-      "title": "Humanoid AI with Humanity Modeling: Bridging Humans and Virtual–Physical Humanoids",
-      "summary": "The 70-year AI is now entering another major resurgence, the era of Generative AI (GenAI), characterized by the rapid advancement of large multimodal models (LMMs). GenAI and LMMs are fundamentally transforming 60-decade-old humanoid robots, advancing them from human-looking and humanlike embodiments toward human-level AI and robotics, and inspiring a new era of AI-robotics symbiosis: humanoid AI. Humanoid AI develops humane AI-driven humanoids (AI humanoids) that go beyond traditional human-looking robots, which typically exhibit little or no humanity and intelligence due to their dedication ",
+      "id": "W7242568970",
+      "url": "https://doi.org/10.1117/12.3121772",
+      "pdf": "",
+      "title": "FGANet: frequency-guided attention network for lightweight stereo matching",
+      "summary": "Stereo matching is essential for many vision and robotics applications, but achieving accurate and efficient disparity estimation remains challenging in textureless regions and around sharp object boundaries. In this paper, we propose FGANet, a lightweight stereo matching network that balances real-time performance, competitive accuracy, and strong generalization ability. The core of FGANet consists of a Scale-Adaptive Fusion (SAF) module and a Frequency-Aware Attention (FAA) module. SAF adaptively assigns weights to multi-scale features and fuses them into a unified frequency-aware representa",
       "authors": [
-        "Longbing Cao"
+        "Beier He",
+        "Heng Wang",
+        "付乐兵",
+        "Shicong Du",
+        "Ting Sun"
       ],
-      "published": "2026-12-02",
+      "published": "2026-12-05",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 9.0,
+      "score": 6.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
-      "trending": 1.5
+      "trending": 0.0
+    },
+    {
+      "id": "W7242609920",
+      "url": "https://doi.org/10.1007/978-3-032-46380-7_13",
+      "pdf": "",
+      "title": "How Much Density Does Collective Perception Need? An Evolutionary Robotics Study",
+      "summary": "",
+      "authors": [
+        "Ahmed Almansoori",
+        "Dari Trendafilov"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242623438",
+      "url": "https://doi.org/10.1007/978-981-92-8667-6_46",
+      "pdf": "",
+      "title": "DiffuMARL-BSTO: A Hierarchical Diffusion-MARL Framework for Robotic Beam Selection and Trajectory Optimization",
+      "summary": "",
+      "authors": [
+        "Dongzhao Wang",
+        "Kang Wang",
+        "Yang Li",
+        "Ruijie Yang",
+        "Zhenning Zhang",
+        "Changjing Zhuge"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242628038",
+      "url": "https://doi.org/10.1007/978-3-031-49620-2_133-1",
+      "pdf": "",
+      "title": "Evolution of Robotic Prostatectomy",
+      "summary": "",
+      "authors": [
+        "Erena Pradhan",
+        "Vinayak Gorakhnath Wagaskar",
+        "Ashutosh Kumar Tewari"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242628621",
+      "url": "https://doi.org/10.67914/edi1book012027/",
+      "pdf": "",
+      "title": "AI and Innovations in Home Science: Trends and Transformations for the 21st Century",
+      "summary": "Artificial intelligence (AI) and emerging digital technologies are transforming the way individuals, families, communities, and professionals address contemporary challenges in Home Science. This book explores the growing integration of AI, machine learning, Internet of Things (IoT), robotics, virtual and augmented reality, blockchain, nanotechnology, and other smart technologies across diverse domains of Home Science. It examines applications in nutrition and diet personalization, functional foods, smart kitchens, sustainable food systems, food traceability, wearable health technologies, earl",
+      "authors": [
+        "Latika Yadav",
+        "Neetu Yadav"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
     },
     {
       "id": "W7165532478",
@@ -166,102 +304,6 @@
       "trending": 0.0
     },
     {
-      "id": "W7213546524",
-      "url": "https://doi.org/10.63580/iti.fi.45792",
-      "pdf": "",
-      "title": "Ask the Experts: Robots in Implant Dentistry: Will They Replace Us?",
-      "summary": "Robotic technologies are rapidly making their way into implant dentistry, offering new levels of precision, consistency and automation. Yet one key question remains: could robots ever replace the human clinician? In this edition of “Ask the Experts”, Stephen Chen, James Chow, Yulan Wang and Hans-Peter Weber share their perspectives on the current capabilities and limitations of robotic systems – and why the future may be one of collaboration rather than replacement.",
-      "authors": [
-        "Stephen Chen",
-        "James Chow",
-        "Yulan Wang",
-        "Hans-Peter Weber"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7224857587",
-      "url": "https://doi.org/10.31635/ccschem.026.202608751",
-      "pdf": "https://doi.org/10.31635/ccschem.026.202608751",
-      "title": "Acid-Gated Photoactuation in Twisted Artificial Muscle Fibers via Azo-Hydrazone Tautomerism",
-      "summary": "Bio-inspired intelligent actuators with integrated gating functions are highly promising for the development of soft robotics and the Internet of Things (IoT). However, translating molecular-level gating into macroscopic mechanical motion remains a significant challenge. Herein, we report acid-gated photoactuating twisted artificial muscle fibers (TAMFs) incorporating ortho -hydroxyazobenzene (HAZB) molecular switches. The macroscopic performance is governed by the synergy of two distinct molecular mechanisms: photo-driven torsional actuation triggered by the trans-to-cis isomerization of the ",
-      "authors": [
-        "Wang Chang",
-        "Sitong Li",
-        "少立 房",
-        "Xiao Liu",
-        "Li Song",
-        "Weiqiang Zhao",
-        "Wenjin Guo",
-        "Pingchuan Sun",
-        "Hai Qian",
-        "Xiang Zhou",
-        "Zunfeng Liu"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7225140448",
-      "url": "https://doi.org/10.3390/diagnostics16234072",
-      "pdf": "https://www.mdpi.com/2075-4418/16/23/4072/pdf",
-      "title": "Beyond the Dedicated Suite: A Practical Review of Shared Imaging Platforms for Precision Interventional Pulmonology",
-      "summary": "Advanced interventional pulmonology (IP) increasingly depends on cone-beam computed tomography (CBCT) and hybrid imaging workflows for the diagnosis and management of intrapulmonary lesions. However, globally, many IP teams still lack a dedicated pulmonology procedure suite in their institution and instead perform cases in rooms originally designed for cardiovascular, neurovascular, interventional radiology, or surgical use. This review evaluates ceiling-mounted single-plane systems, floor-mounted systems, older and newer biplane angiography suites, robotic/multi-axis C-arm CBCT systems in hyb",
-      "authors": [
-        "Olivia Dominique Payawal",
-        "Ling‐Kai Chang",
-        "Lun-Che Chen",
-        "Po-Keng Su",
-        "Shwetambara Malwade",
-        "Shun‐Mao Yang"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7236359289",
-      "url": "https://doi.org/10.1177/02783649261508865",
-      "pdf": "https://arxiv.org/pdf/2611.22654",
-      "title": "Risk density RRT*: Planning in the space of probability",
-      "summary": "Planning under uncertainty is a fundamental problem in robotics. While much of the literature seeks minimum-cost paths subject to probabilistic constraints, this paper instead considers collision probability, or risk classically defined as probability times severity, directly as the planning objective. We propose Risk Density RRT* (RD-RRT*), an extension of RRT* for high-level planning in environments with deterministic and uncertain obstacles. RD-RRT* builds on Risk Density, a functional that evaluates a continuous path as a whole and provides a tractable approximation of its collision probab",
-      "authors": [
-        "Lorenzo Paiola",
-        "Giorgio Grioli",
-        "Antonio Bicchi"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
       "id": "W7236201442",
       "url": "https://doi.org/10.1145/3828643.3858234",
       "pdf": "https://doi.org/10.1145/3828643.3858234",
@@ -303,15 +345,37 @@
       "trending": 0.0
     },
     {
-      "id": "W7241972935",
-      "url": "https://doi.org/10.5281/zenodo.24734183",
-      "pdf": "https://zenodo.org/records/24734184/files/an-explained-transition-is-not-a-verified-action.pdf",
-      "title": "An Explained Transition Is Not a Verified Action: What an Inverse-Dynamics Consistency Reward Checks in a VLM Agent, Why a One-Step Backward Model Sees Less of the World Than a Forward One, and the Controls That Would Credit a Gain to Retrospection",
-      "summary": "(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research World modeling for language and vision-language agents has so far meant prospection: the agent describes its state, imagines the next one, and acts. A 2026 study proposes adding retrospection, in which the same policy scores which of its actions best explains the transition it has just seen and is rewarded when the action it actually took wins that score by a margin; it reports a rise in average success from 0.71 to 0.81 over a prospective-only baseline on four visual agent tasks. In this analysis the author reviews and sy",
+      "id": "W7242573384",
+      "url": "https://doi.org/10.1117/12.3121763",
+      "pdf": "",
+      "title": "Physics-guided neural thermal-radiance-field reconstruction for sparse-view infrared optoelectronic imaging",
+      "summary": "Thermal infrared electro-optical imaging holds substantial value for night vision, thermal anomaly detection, and condition monitoring. However, sparse viewpoints, weak scene textures, and pervasive image noise collectively complicate 3D scene reconstruction, thereby compromising the intensity fidelity and structural consistency of rendered novel views. To address these challenges, this paper introduces a filtering-domain edge consistency regularization into a thermal IR rendering framework, investigating 3D thermal radiance field reconstruction under sparse, noisy conditions. Taking multi-vie",
+      "authors": [
+        "ChengHua Yao",
+        "Yuxia Zhao",
+        "Yanlin Zhu",
+        "Lei Deng"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242642702",
+      "url": "https://doi.org/10.5281/zenodo.24849472",
+      "pdf": "https://doi.org/10.5281/zenodo.24849472",
+      "title": "A Correct Ranking Is Not a Safe Reward: What Optimising a Learned Visual Reward Amplifies in a Robot Policy, Why the Answer Turns on Score Levels Under the Current Policy Rather Than on Any Ranking Metric, and the Policy-Indexed Audit That Would Catch a Growing Near-Miss",
+      "summary": "(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research General-purpose visual reward models for robots are certified mainly by how well they order trajectories. A recent study shows that optimising a diffusion policy against one such model raised task success and, at the same time, raised executions that act on the wrong object, while a simulator reward under the same optimiser did not; on the executions of a warm-started policy, the reward model told successes from failures apart well in aggregate, yet gave wrong-object failures a slightly higher score than successes. In this",
       "authors": [
         "Pranay M. Mahendrakar"
       ],
-      "published": "2026-12-02",
+      "published": "2026-12-05",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -320,6 +384,49 @@
       "pick": "Reinforcement Learning",
       "pick_emoji": "🎮",
       "trending": 1.5
+    },
+    {
+      "id": "W7242640608",
+      "url": "https://doi.org/10.5281/zenodo.24843777",
+      "pdf": "https://doi.org/10.5281/zenodo.24843777",
+      "title": "Data and code for future crop spatial reallocation using multi-agent reinforcement learning and cellular automata",
+      "summary": "This record supports research on future crop spatial reallocation for agricultural water savings and carbon reductions in mainland China. It links province-specific multi-objective candidate pools, risk-aware multi-agent proximal policy optimization (MAPPO-CVaR), and continuous-share cellular automata for kilometre-scale allocation. The study covers irrigated maize, rice, wheat and soybean across 31 provinces under SSP1-2.6, SSP3-7.0 and SSP5-8.5 at 2030, 2050, 2070 and 2090. The archive contains the scenario environment, centralized-critic policy training code, continuous-share allocation ker",
+      "authors": [
+        "Zuowen Tan"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242560521",
+      "url": "https://doi.org/10.1117/12.3121680",
+      "pdf": "",
+      "title": "A vision-based autonomous fueling system via stereo-pair dense matching",
+      "summary": "High-precision six-degree-of-freedom (6-DoF) localization of small, semi-transparent, and reflective filling ports remains difficult in automotive fluid filling. Conventional RGB-D and structured-light sensing may yield incomplete depth on these surfaces, limiting point-cloud alignment. We present a template-based active-infrared stereo pose-estimation system for autonomous fueling. A one-time on-site stereo template and an online stereo observation are reconstructed with learned stereo matching. At the image-matching stage, geometric–semantic fusion and lightweight cross-view attention augmen",
+      "authors": [
+        "付乐兵",
+        "Yu Feng",
+        "Beier He",
+        "Heng Wang",
+        "Xiantong Zheng",
+        "Yuan Liu"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 4.5,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
     },
     {
       "id": "W7239378012",
@@ -331,6 +438,111 @@
         "Daphna Kaplan",
         "Mirela Ben‐Chen",
         "Yoav Sterman"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242561735",
+      "url": "https://doi.org/10.1117/12.3122344",
+      "pdf": "",
+      "title": "Design of a multiband visible metasurface waveplate using neural-network-assisted TiO₂ meta-atom optimization",
+      "summary": "Metasurface waveplates provide a compact platform for polarization manipulation, but achieving multiband operation remains challenging due to the wavelength-dependent response of dielectric meta-atoms. In this work, we propose a neural-network- assisted composite TiO2 metasurface waveplate for multiband visible polarization control. A Jones matrix model is established to describe the polarization response of anisotropic TiO2 nanopillars, and a TiO2 meta-atom database is constructed through full-wave electromagnetic simulations. A fully connected neural network is introduced as a surrogate mode",
+      "authors": [
+        "Ziqi Pan",
+        "Yufeng Xu",
+        "Zhenrong Zheng"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242571898",
+      "url": "https://doi.org/10.1007/978-981-92-8667-6_48",
+      "pdf": "",
+      "title": "Robust Submodular Multiple-path Orienteering Problem for Heterogeneous Robots Under Budgeted Attacks",
+      "summary": "",
+      "authors": [
+        "Kang Wang",
+        "Yang Lv",
+        "Xiaoyun Tian",
+        "Yapu Zhang"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242587501",
+      "url": "https://doi.org/10.5281/zenodo.24850365",
+      "pdf": "https://doi.org/10.5281/zenodo.24850365",
+      "title": "TheMathematicalStructure of Y Theory FormationofYESGfromaCommon Root Coupled Reference andRealizedRelations,ID48, BidirectionalProgression,Circulation, andBranchingCurrents",
+      "summary": "This second edition (V2) extends the mathematical foundations of Y theory established in V1.1 to the formation and evolution of realized relational structures within one evolving common root. YESG is formulated as an embodied composite relational structure comprising two complementary roles: a maintained reference structure calibrated by intrinsic Gibbs path length and the structural 1/3 complement, and realized local relations. Three fundamental equation groups organize initialization and readouts, qualified event selection (YSF), and joint typed updates (CYP/YIET). The constructions connect ",
+      "authors": [
+        "Takafumi Minamimura"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242591710",
+      "url": "https://doi.org/10.5281/zenodo.24843875",
+      "pdf": "https://doi.org/10.5281/zenodo.24843875",
+      "title": "Challenges Students Experience in Adjusting a Light Microscope to View Specimens: A Conceptual Analysis",
+      "summary": "Learning to use a light microscope is a foundational practical skill in school and undergraduate biology, yet many students struggle to adjust the instrument and to make sense of what they see. Research on this problem is scattered across science education, cognitive psychology and laboratory-education studies. This conceptual article synthesises that literature to explain why the adjustment of a light microscope is challenging for students and how teaching can respond. Using theory synthesis, it draws on cognitive load theory, tacit and embodied knowing, self-efficacy and sociocultural theory",
+      "authors": [
+        "Vuyokazi Momoti",
+        "Thamsanqa Sihele"
+      ],
+      "published": "2026-12-05",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242615231",
+      "url": "https://doi.org/10.1117/12.3121759",
+      "pdf": "",
+      "title": "Integrated holographic optical element development scheme with fringe locking",
+      "summary": "Holographic optical element (HOE) features light weight, compact size and flexible wavefront manipulation, showing promising application prospects in augmented reality (AR) displays, precision measurement and light field modulation. However, current HOE exhibits insufficient compatibility between design and fabrication schemes, and show notable dependence on environmental stability during holographic exposure, making it hard to meet the requirements for high-performance elements in advanced optical systems. To address the above challenges, this work first proposes an integrated development sch",
+      "authors": [
+        "Yuan Xu",
+        "Juan Liu",
+        "Qiukun Liao",
+        "Liangfa Xu",
+        "Changyu Wang"
       ],
       "published": "2026-12-05",
       "primary_category": "openalex",
@@ -364,233 +576,6 @@
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
       "trending": 1.5
-    },
-    {
-      "id": "W4399808656",
-      "url": "https://doi.org/10.31234/osf.io/p4m29_v3",
-      "pdf": "https://doi.org/10.31234/osf.io/p4m29_v3",
-      "title": "Inhibition of Return and Learned Value",
-      "summary": "Salient stimuli automatically capture attention, leading to facilitation effects, but later reduce the likelihood that attention will be recaptured at the same location or by the same object, a phenomenon known as inhibition of return (IOR). IOR can be modulated by manipulations of both cue and target, but few studies have investigated whether associating a task-irrelevant target feature (its color) with different reward levels affects IOR. In two preregistered experiments, we associated the target color in a Posner-type task with high or low reward to test whether learned value can reduce IOR",
-      "authors": [
-        "Francisco Garre-Frutos",
-        "Juan Lupiáñez"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W4403536659",
-      "url": "https://doi.org/10.1016/j.newideapsych.2026.101325",
-      "pdf": "https://www.sciencedirect.com/science/article/pii/S0732118X26000917/pdf",
-      "title": "Social brains meet robots: Perspectives on using artificial agents for investigating social and observational learning in humans and monkeys",
-      "summary": "Experimental investigations of social and observational interactions have benefited from using artificial stimuli, with characteristics of biological beings to various degrees. This is because they offer greater control while partially preserving ecological validity. Here, we share our perspective on the potential of artificial agents (AAs) in cognitive and neuroscience experiments through the lens of research on social and observational interactions. We highlight examples of experimental approaches in children and macaques to discuss a design framework for developing novel paradigms involving",
-      "authors": [
-        "Neda Shahidi",
-        "Rene Burgardt",
-        "Antonino Calapai",
-        "Ana G. Chavez",
-        "Melissa C. Franch",
-        "Hakim Guedjou",
-        "Rajalakshmi Madhavan",
-        "Nivedita Mani",
-        "Zahra Yousefi Darani"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W4412168700",
-      "url": "https://doi.org/10.1126/sciadv.aeg6317",
-      "pdf": "https://www.science.org/doi/pdf/10.1126/sciadv.aeg6317?download=true",
-      "title": "Modular assembly and repair of biohybrid machines using force-enhanced skeletal muscle actuators",
-      "summary": "The goal of muscle-based biohybrid systems is to integrate living muscle with engineered structures to create soft robots, biological models, and regenerative platforms. However, current engineered muscle actuators often lack the strength of natural muscle and are difficult to handle and assemble into complex devices. This study presents a suspended compliant skeleton that enhances muscle maturation by providing tunable resistance, enabling high-stroke self-exercise without external stimulation. Using C2C12 skeletal myoblasts, the resulting actuators achieved 8.1 to 10.4% strain and normalized",
-      "authors": [
-        "Humphrey Yang",
-        "Avery Sonora Williamson",
-        "D.Scott McGee",
-        "Ji Min Seok",
-        "Daniel Ranke",
-        "Michelle Min Shuen Tan",
-        "Emily Trotto",
-        "Kiyn Chin",
-        "Dinesh K. Patel",
-        "Adam W. Feinberg",
-        "Tzahi Cohen‐Karni",
-        "Victoria A. Webster‐Wood"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W4415387577",
-      "url": "https://doi.org/10.1080/17531055.2026.2770909",
-      "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/17531055.2026.2770909?needAccess=true",
-      "title": "Made in Africa: Exploiting the bodies and minds behind artificial intelligence",
-      "summary": "As automation threatens to displace humans across many sectors, artificial intelligence has simultaneously created new development prospects through the provision of data work. For over a decade, major Silicon Valley technology firms have outsourced this work through complex global value chains to different parts of the globe, including East Africa. Drawing on survey and in-depth interviews with data workers in Kenya, complemented by auto-ethnographic accounts from two former data workers-turned labour activists at a major data enrichment firm in Nairobi, this paper examines how data work valu",
-      "authors": [
-        "Mophat Okinyi",
-        "Richard Mwaura Mathenge",
-        "Mohammad Amir Anwar"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7131857938",
-      "url": "https://doi.org/10.5603/pjnns.114335",
-      "pdf": "https://www.researchsquare.com/article/rs-8795941/latest.pdf",
-      "title": "Dose-matched EMG-triggered robot-assisted vs. therapist-assisted upper limb training after stroke: a randomized controlled trial",
-      "summary": "AIM OF THE STUDY: To compare electromyography (EMG)-triggered robot-assisted upper limb (UL) training using a standardized, dose-matched movement protocol in patients undergoing early post-stroke rehabilitation. CLINICAL RATIONALE FOR THE STUDY: High-dose, task-specific rehabilitation is important for UL recovery after stroke. Robot-assisted therapy may facilitate repetitive training and active participation, but it remains unclear whether it offers greater benefits than conventional therapist-assisted rehabilitation when treatment dose and the number of repetitions are matched. MATERIAL AND M",
-      "authors": [
-        "Denis Moskiewicz",
-        "Małgorzata Kołodziej",
-        "Michał Mikulski",
-        "Anna Poświata",
-        "Iwona Marta Sarzyńska-Długosz"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7138129135",
-      "url": "https://doi.org/10.1088/1361-6420/aec624",
-      "pdf": "https://iopscience.iop.org/article/10.1088/1361-6420/aec624/pdf",
-      "title": "Well-posedness and instability of free electron quantum tomography",
-      "summary": "Recent advancements in photon induced near-field electron microscopy enable the preparation, coherent manipulation and characterization of free-electron quantum states. The available measurement consists of electron energy spectrograms and the goal is the reconstruction of a density matrix representing the quantum state. This requires the solution of a constrained linear inverse problem, where a positive semi-definite trace-class operator is reconstructed given its diagonal in different bases. We show the well-posedness of this problem by exploiting the regularizing effect of the positive semi",
-      "authors": [
-        "Florian Oberender"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7139980438",
-      "url": "https://doi.org/10.1016/j.resconrec.2026.109245",
-      "pdf": "https://doi.org/10.2139/ssrn.6450396",
-      "title": "Realizing the full potential of Environmental Product Declarations (EPDs) in \"embodied carbon\" policies for building materials: A California case study",
-      "summary": "",
-      "authors": [
-        "Sanaz Chamanara",
-        "Enze Jin",
-        "Eric Masanet"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7140214298",
-      "url": "https://doi.org/10.1038/s41467-026-79994-5",
-      "pdf": "https://www.nature.com/articles/s41467-026-79994-5_reference.pdf",
-      "title": "Self-powered membrane-driven tensegrity robot built from edible materials",
-      "summary": "Tensegrity robots offer potential for disaster rescue and environmental monitoring. Traditional designs, however, rely on non-consumable electromechanical components that increase passive weight, reduce payload efficiency, and result in persistent electronic waste upon mission completion. To resolve this challenge, we propose an edible, self-powered, membrane-driven tensegrity robot that functions as both a delivery vehicle and a metabolic nutritional source. The robot employs a stiff-compliant coupled architecture, utilizing food-grade cookies as compressive members and gelatin-based membrane",
-      "authors": [
-        "Jingyi Yu",
-        "Shihui Yu",
-        "Mujia Yu",
-        "Changhong Linghu",
-        "Jun Shintake",
-        "Zebing Mao",
-        "Junhui Zhang",
-        "Bing Xu"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7162463394",
-      "url": "https://doi.org/10.1103/d6k2-rs7l",
-      "pdf": "https://arxiv.org/pdf/2605.24554",
-      "title": "Manipulation of information flow and thermodynamic performance in nonreciprocal quantum dot information engines",
-      "summary": "Quantum information engines leverage information as a thermodynamic resource to facilitate energy conversion. In the operation of such engines, the information flow between the working substance and the controller is pivotal, however, strategies for its efficient manipulation remain largely unexplored. Here, we investigate an autonomous information engine based on a double-quantum-dot setup, where a downstream dot coupled to two reservoirs acts as the working substance, and an upstream dot coupled to a single reservoir serves as the controller. By extending the second law of thermodynamics to ",
-      "authors": [
-        "Hao Feng",
-        "Junjie Liu"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7162681420",
-      "url": "https://doi.org/10.1016/j.conengprac.2026.107368",
-      "pdf": "https://arxiv.org/pdf/2605.28320",
-      "title": "Identifying explicit parsimonious piece-wise polynomial relationships in industrial time-series: Application to manipulator robots",
-      "summary": "",
-      "authors": [
-        "Mazen Alamir",
-        "Sacha Clavel"
-      ],
-      "published": "2026-12-02",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
     }
   ]
 }
