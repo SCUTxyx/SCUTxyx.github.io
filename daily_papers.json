@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 01:22 UTC",
+  "generated_at": "2026-12-06 21:34 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -198,7 +198,7 @@
     {
       "id": "W7155689744",
       "url": "https://doi.org/10.7554/elife.111607.3",
-      "pdf": "https://doi.org/10.7554/elife.111607.3",
+      "pdf": "https://cdn.elifesciences.org/articles/111607/elife-111607-v1.pdf",
       "title": "Coordinated beak–tongue mechanics enable dexterous seed manipulation in songbirds",
       "summary": "Dexterous manipulation of objects relies on precise coordination between anatomical elements. In seed-eating birds, seeds are manipulated and dehusked using both the beak and tongue, but the functional roles and coordination of these structures remain unresolved. Here, we quantified the 3D movements of the upper beak, lower beak, tongue, and seed in a hard-biting and a weak-biting songbird species using X-ray Reconstruction of Moving Morphology, and measured contractile properties of their primary jaw muscles. We show that the tongue serves as the main tool for seed rotation, transport, and st",
       "authors": [
@@ -331,64 +331,6 @@
       "trending": 0.0
     },
     {
-      "id": "W7242195303",
-      "url": "https://doi.org/10.55041/ijsmt.v2i12",
-      "pdf": "https://ijsmt.org/wp-content/uploads/2026/12/MANOHASTHA-A-BCI-DRIVEN-EXTENDABLE-ROBOTIC-ARM.pdf",
-      "title": "",
-      "summary": "ManoHastha is a low-cost, non-invasive Brain-Computer Interface (BCI)-driven robotic arm developed to enable hands-free robotic movement using user-generated bio-potential signals. The system integrates a BioAmp Band and BioAmp EXG Pill for frontal bio-signal acquisition, an Arduino Nano for analog-to-digital conversion and threshold-based signal processing, and an ESP32 DevKit V1 for robotic actuation. The acquired signals are digitized using the Nano's 10-bit ADC, and intentional blink-related electrooculographic and frontal bio-potential events are identified through threshold-based detecti",
-      "authors": [],
-      "published": "2026-12-03",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242197526",
-      "url": "https://doi.org/10.5281/zenodo.24758856",
-      "pdf": "https://www.jsrtjournal.com/index.php/JSRT/article/view/609",
-      "title": "Design and Implementation of a Portable Acoustic Direction Finder Using a Compact Microphone Array and Embedded Real-Time DSP",
-      "summary": "Locating the direction of a sound source in real time is a recurring requirement in search-and-rescue, wildlife monitoring, robotics, security, and assistive listening applications, yet most high-accuracy acoustic localization systems rely on large-aperture arrays, dedicated DSP hardware, or offline processing that make them unsuitable for handheld or battery-powered use. This paper presents the design and implementation of a portable acoustic direction finder that estimates the bearing of an ambient sound source in real time using a compact, small-aperture microphone array coupled to a low-po",
-      "authors": [
-        "Keerthi Budde",
-        "Dharani koluvula",
-        "Divya Kolli",
-        "Prashant Bachanna"
-      ],
-      "published": "2026-12-03",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242383427",
-      "url": "https://doi.org/10.7746/jkros.2026.21.4.443",
-      "pdf": "https://faculty.sites.iastate.edu/jia/files/inline-files/plucker-coordinates.pdf",
-      "title": "Robotic 3D Scanning Path Planning Considering Measurement Pose Accessibility for Complex Geometries",
-      "summary": "Robotic 3D scanning automates the inspection of large structures, and its efficiency depends on the visiting order of the measurement poses. The preceding study solved this ordering problem as a traveling salesman problem with a Transformer reinforcement learning planner (TS-TRP LG ), but validated it only on open curved surfaces. On shapes with deep grooves or narrow clearances, some poses collide with the structure or lose their line of sight, making the path infeasible. This paper describes an accessibility-based node splitting method that removes this limitation before path optimization. E",
-      "authors": [
-        "Minsang Seo"
-      ],
-      "published": "2026-12-03",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
       "id": "W7239363278",
       "url": "https://doi.org/10.1145/3828611.3845639",
       "pdf": "https://doi.org/10.1145/3828611.3845639",
@@ -414,6 +356,33 @@
       "trending": 0.0
     },
     {
+      "id": "W7242847110",
+      "url": "https://doi.org/10.5281/zenodo.24879229",
+      "pdf": "https://doi.org/10.5281/zenodo.24879229",
+      "title": "DC2Grid: Multi-Objective Hierarchical RL Benchmark for Grid-Interactive Data Centers that Relieve Power System Stress",
+      "summary": "Hyperscale AI data centers now operate at power levels comparable to large industrial facilities, creating new challenges for grid reliability, energy procurement, and real-time demand flexibility. At the same time, their large controllable loads, cooling systems, and on-site storage can help relieve power system stress through frequency regulation and demand reduction during high-load periods. However, existing evaluation environments do not capture the coupled market and physical decisions required for grid-interactive operation. We introduce DC2GRID, a cyber-physical benchmark for hierarchi",
+      "authors": [
+        "Vineet Gundecha",
+        "Mahasweta Chakraborti",
+        "Sahand Ghorbanpour",
+        "Damien Fay",
+        "Sifat Muhammad Abdullah",
+        "Avisek Naug",
+        "Sergey Serebryakov",
+        "Ricardo Luna Gutiérrez",
+        "Soumyendu Sarkar"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 1.5
+    },
+    {
       "id": "W7240934546",
       "url": "https://doi.org/10.1111/irj.70058",
       "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/irj.70058",
@@ -436,92 +405,6 @@
       "trending": 0.0
     },
     {
-      "id": "W7242381972",
-      "url": "https://doi.org/10.1007/s44461-026-00027-6",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/s44461-026-00027-6.pdf",
-      "title": "Lunar surface exploration and development: framing the initial phase",
-      "summary": "The American Institute of Aeronautics and Astronautics Lunar Surface Exploration and Development Task Force was chartered to identify critical initial steps for lunar surface exploration that promote sustainable lunar and space exploration, international cooperation and coordination, and economic development. Its recommendations are intended to inform policy makers, NASA leaders, and investors. This work is anchored in the United States’ National Space Policy, which directs the nation to establish a permanent human presence on the Moon in cooperation with commercial and international partners.",
-      "authors": [
-        "Clive R. Neal",
-        "Christie S. Iacomini",
-        "Dallas Bienhoff",
-        "Shirley J. Dyke",
-        "Ryan L. Kobrick",
-        "George C. Lordos",
-        "Robert W. Moses",
-        "William J. IV O'Hara"
-      ],
-      "published": "2026-12-03",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242383273",
-      "url": "https://doi.org/10.5281/zenodo.24797899",
-      "pdf": "https://zenodo.org/records/24797900/files/SJV_generative_model_episodic_rl.pdf",
-      "title": "A Generative Model for Episodic-Memory-Based Reinforcement Learning",
-      "summary": "Reinforcement learning algorithms are usually evaluated in environments whose rewards drift smoothly in time, but real environments also contain sudden changes to new events and returns to previously experienced ones. We introduce a generative model of a sequence of two-armed bandit trials, each paired with a contextual cue (a picture). The state of the world drifts as an OrnsteinUhlenbeck process, while the agent's location in that world can move sequentially or jump to new or previously visited states. Exact Bayesian inference in this model is intractable. We argue that a Contextual Episodic",
-      "authors": [
-        "Sofia Alejandra Jativa Vega"
-      ],
-      "published": "2026-12-03",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242384702",
-      "url": "https://doi.org/10.5281/zenodo.24797203",
-      "pdf": "https://doi.org/10.5281/zenodo.24797203",
-      "title": "hips_dont_lie: simulation code and trained policies for \"Hips Don't Lie: Reinforcement learning allows T. rex to walk again\"",
-      "summary": "Code, body models, trackways and trained policies for the paper Hips Don't Lie: Reinforcement learning allows T. rex to walk again (Pahl, PLOS ONE, 2026). A 7.5 t Tyrannosaurus rex body model in the MuJoCo physics engine learns, by Soft Actor-Critic reinforcement learning (Stable-Baselines3), to walk on target footprints laid out along straight and curved trackways. Included: the simulation environment and training code; the body models (MJCF) and meshes, with the scripts that build them; the video and figure tools; and the trained policies in policies/: sac-185288-fe2ec82-12M for the straight",
-      "authors": [
-        "Cameron Pahl"
-      ],
-      "published": "2026-12-03",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7150961063",
-      "url": "https://doi.org/10.26599/tst.2026.90100012",
-      "pdf": "https://doi.org/10.26599/tst.2026.90100012",
-      "title": "Hunting Weak Targets: Mamba for Weak Target Detection from Panchromatic and Hyperspectral Satellite Images",
-      "summary": "Hyperspectral image (HSI) is of great significance for target detection in remote sensing images because of its rich spectral information. However, HSI mostly has low spatial resolution, which limits the performance on weak target detection. In this work, a weak target detection Mamba based on the fusion of panchromatic (PAN) and HSI is proposed. First, the learning paradigm of multi-level supervision is introduced to fully fuse the complementary spatial and hyperspectral information of the PAN and HSI, whose training is integrated with the downstream target detection task. Second, the improve",
-      "authors": [
-        "Jian Guo",
-        "Shuchen Wang",
-        "Qingjie Zhao",
-        "Qizhi Xu"
-      ],
-      "published": "2026-12-03",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
       "id": "W7225122047",
       "url": "https://doi.org/10.1145/3843179.3858046",
       "pdf": "https://doi.org/10.1145/3843179.3858046",
@@ -540,6 +423,156 @@
       "score": 3.0,
       "pick": "Computer Vision",
       "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7239405490",
+      "url": "https://doi.org/10.1145/3828611.3845651",
+      "pdf": "https://doi.org/10.1145/3828611.3845651",
+      "title": "KnowCap: What Screw Goes Here, and Where Is That Beam? An Instrumented Workflow for Human-Robot Timber Assembly",
+      "summary": "In construction, and in particular in human–robot collaborative assembly, access to fabrication data is asymmetric: robots read a digital model natively but cannot perceive the physical environment without advanced sensing or an up-to-date digital twin, while humans perceive the workspace intuitively but rely on abstract interfaces, typically drawings or a CAD model, to retrieve fabrication data. This paper presents KnowCap, a system that supports an instrumented workflow for human–robot timber assembly and closes both perception and data access gaps by grounding model queries in physical acts",
+      "authors": [
+        "Alexandra Moisi",
+        "Ananya Kango",
+        "paul jaeggi",
+        "Petrus Aejmelaeus‐Lindström",
+        "Oliver Bucklin",
+        "Daniela Mitterberger",
+        "Fabio Gramazio",
+        "Matthias Köhler"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.0
+    },
+    {
+      "id": "W7242044836",
+      "url": "https://openalex.org/W7242044836",
+      "pdf": "https://hal.science/hal-05877721",
+      "title": "FakeParts: A New Family of AI-Generated Video Forgeries",
+      "summary": "We introduce FakeParts , a new class of AI forgery videos characterised by subtle, localised manipulations to specific spatial regions or temporal segments of otherwise authentic videos. Unlike fully synthetic content, these partial manipulations blend seamlessly with real elements, making them particularly deceptive and difficult to detect. To address this critical gap, we present FakePartsBench , the first large-scale benchmark designed to capture the full spectrum of partial forgeries and to evaluate modern detection methods. Our dataset comprises 85K videos, including 66K fake videos with ",
+      "authors": [
+        "Ziyi Liu",
+        "Firas Gabetni",
+        "Awais Hussain Sani",
+        "Xi Wang",
+        "Soobash Daiboo",
+        "Gaëtan Brison",
+        "Gianni Franchi",
+        "Vicky S. Kalogeiton"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7243229959",
+      "url": "https://doi.org/10.13140/rg.2.2.18405.03041",
+      "pdf": "",
+      "title": "The Encoder Sees but the Decoder Forgets: Tracking Per-Module Knowledge Retention Across Adaptation Epochs in Multi-Modal Manipulation Transformers",
+      "summary": "",
+      "authors": [
+        "Nattapol Kittisakchai",
+        "Chayanit Phromsiri",
+        "Pongsakorn Thammasiri",
+        "Lalita Rojanaporn",
+        "Thanakorn Sutham",
+        "Sun Yede"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7243880817",
+      "url": "https://doi.org/10.13140/rg.2.2.13371.86566",
+      "pdf": "",
+      "title": "A Measure-Theoretic Treatment of Success-Failure Asymmetry in Contrastive Demonstration Supervision for Robot Skill Binding",
+      "summary": "",
+      "authors": [
+        "Everett James Holloway",
+        "Samira Yasmin Chowdhury",
+        "Colin Patrick Ashford",
+        "Marisol Andrea Benítez",
+        "Syed Taha Zaman"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7244615165",
+      "url": "https://doi.org/10.13140/rg.2.2.20082.75200",
+      "pdf": "",
+      "title": "Failure Demonstrations Are Worth More Than You Think: Quantifying the Marginal Value of Negative Experience in Contrastive Manipulation Policy Training",
+      "summary": "",
+      "authors": [
+        "Harrison Luke Fairbairn",
+        "Anushka Devika Jayawardene",
+        "Oliver Sebastian Kingsford",
+        "Genevieve Claire Beaumont",
+        "Akash Nirmal Patel",
+        "Elise Saskia",
+        "Donnelly",
+        "Syed Taha Zaman"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7244739659",
+      "url": "https://doi.org/10.13140/rg.2.2.31826.80323",
+      "pdf": "",
+      "title": "What a Frozen Encoder Cannot Tell You: Residual Information Gaps Between Pre-Trained Representations and Deployment-Specific Manipulation Requirements",
+      "summary": "",
+      "authors": [
+        "Anirban Pratul Deka",
+        "Rituparna Saikia",
+        "Sayanjit Bhattacharjee",
+        "Meghna Bora",
+        "Arupjyoti Kalita",
+        "Debashree Nath",
+        "Seo Nayun"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
       "trending": 0.0
     }
   ]
