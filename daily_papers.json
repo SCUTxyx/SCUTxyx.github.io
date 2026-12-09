@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 06:37 UTC",
+  "generated_at": "2026-12-09 00:26 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -9,45 +9,37 @@
   "count": 24,
   "papers": [
     {
-      "id": "W7242569418",
-      "url": "https://doi.org/10.1117/12.3121925",
-      "pdf": "",
-      "title": "Target-distance measurement for humanoid soccer robots in dynamic scenarios",
-      "summary": "Stable, real-time target-distance measurement is an important basis for target perception, path planning, and behaviour decision-making as humanoid soccer robots move faster and require more autonomous decisions in competition scenarios. The conventional fixed-ground assumption cannot accommodate body-attitude changes and head-pitch disturbances during locomotion. Direct depth-map ranging is also sensitive to ground-depth noise, target occlusion, and locally invalid depth, which can make the estimate jitter. This paper studies a dynamic ground-plane visual distance-measurement method based on ",
+      "id": "W7237320311",
+      "url": "https://openalex.org/W7237320311",
+      "pdf": "https://hal.science/hal-05860580v1",
+      "title": "An Object Dynamics Aware Whole-Body Multi-Contact Framework For Dynamic Manipulation of Large and Heavy Objects",
+      "summary": "Decades of robotic manipulation research has primarily focused on end-effector-based approaches, and this severely restricts a robot's ability to handle large and heavy objects. Extending the approach to the whole-body involving multiple contacts can address those limitations and enhance the manipulation capability. With the rise of commercial humanoid robots, the expectations for their whole-body manipulation skills are higher than ever. In this regard, we propose an object dynamics aware whole-body multi-contact manipulation (DA-WBMC) framework for humanoids that enables it to dynamically ma",
       "authors": [
-        "王人雙",
-        "Jun Wang",
-        "Bixi Yan",
-        "Peng Sun",
-        "Weijun Zhong",
-        "Tingzhu Gu",
-        "Zirun Wang"
+        "Rajesh Subburaman",
+        "Olivier Stasse"
       ],
-      "published": "2026-12-05",
+      "published": "2026-12-06",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 9.0,
+      "score": 12.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
       "trending": 1.5
     },
     {
-      "id": "W7242611611",
-      "url": "https://doi.org/10.1117/12.3117083",
-      "pdf": "",
-      "title": "Adaptive edge-guided event stream denoising with RGB structural prior",
-      "summary": "Event cameras offer microsecond-level temporal resolution, high dynamic range, and low latency, making them attractive for high-speed perception, robotic navigation, autonomous driving, and vision under challenging illumination. However, real event streams are often contaminated by background activity noise and isolated spurious events, which degrade downstream tracking, reconstruction, and detection performance. Existing denoising methods mainly rely on fixed spatiotemporal thresholds or local event statistics, and often struggle to jointly maintain noise suppression, structural preservation,",
+      "id": "W7247335901",
+      "url": "https://doi.org/10.17973/mmsj.2026_12_2026102",
+      "pdf": "https://doi.org/10.17973/mmsj.2026_12_2026102",
+      "title": "VR ROBOT-CONTROL PROTOTYPE: DESIGN, VERIFICATION, AND TRAINING IMPLICATIONS",
+      "summary": "Virtual reality can integrate robot control and operator training, but technical functionality must be distinguished from demonstrated trai ning effectiveness. This study presents an immersive prototype developed in Unity for the HTC VIVE Pro 2, linking a virtual robotic arm to an Arduino Mega -controlled physical training model. Features include real -time inverse kinematics, direct too l-centre-point manipulation, a controller - mounted interface, target management and trajectory generation. Functional checks covered interaction, target editing, virtual trajectory execution, handling of unre",
       "authors": [
-        "Baokang You",
-        "Ting Sun",
-        "Ye Tian",
-        "Haonan Liu",
-        "Qianyu Chen",
-        "Wenya Wang"
+        "Slavka Silberg",
+        "PETER BUCHA",
+        "Augustín Stareček"
       ],
-      "published": "2026-12-05",
+      "published": "2026-12-09",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -58,20 +50,42 @@
       "trending": 0.0
     },
     {
-      "id": "W7242571205",
-      "url": "https://doi.org/10.1117/12.3119028",
-      "pdf": "",
-      "title": "An adaptive weight-tuning method for gait control of humanoid robots over complex terrain",
-      "summary": "To address the problem that the control parameters of model predictive control (MPC) for humanoid soccer robots on complex terrain are largely determined by manual tuning and cannot be adjusted adaptively in response to disturbances, this paper proposes a reinforcement learning and extended state observer integrated adaptive weight-tuning method for gait control, termed RL-ESO-MPC. The proposed method takes ESO-MPC as the underlying control framework and, without altering the original dynamic control structure, introduces a proximal policy optimization algorithm based on the Actor–Critic archi",
+      "id": "W7246070975",
+      "url": "https://doi.org/10.5281/zenodo.24905989",
+      "pdf": "https://doi.org/10.5281/zenodo.24905989",
+      "title": "Data Extraction Matrix: Cooperative Aerial-Ground Robotic Systems for Search and Rescue — A Systematic Review of Coordination, Perception, Navigation, and Operational Readiness",
+      "summary": "",
       "authors": [
-        "Guangtai Song",
-        "Jun Wang",
-        "Bixi Yan",
-        "Peng Sun",
-        "Weijun Zhong",
-        "Tingzhu Gu"
+        "ESTEFANIA GUANO",
+        "José Luis Carrillo",
+        "IVONE ARIAS",
+        "Patricio Navas",
+        "VICTOR ANDALUZ"
       ],
-      "published": "2026-12-05",
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7247630951",
+      "url": "https://doi.org/10.1108/ec-02-2026-0331",
+      "pdf": "",
+      "title": "Reinforcement learning-based multi-objective optimization of locally laser shock-peened thin-walled tubes",
+      "summary": "Purpose This study aims to improve the crashworthiness optimization of foam-filled locally laser shock-peened thin-walled tubes (LSPTs) by balancing specific energy absorption (SEA) and peak crushing force (PCF). Design/methodology/approach A reinforcement learning-based multi-objective whale optimization algorithm (RL-MOWOA) is proposed. The algorithm integrates a Q-learning-based adaptive strategy selection mechanism to dynamically regulate different search behaviors during the evolutionary process, thereby improving the balance between global exploration and local exploitation. Based on fin",
+      "authors": [
+        "Yong Xiao",
+        "Tao Wang",
+        "YiHang Shi",
+        "Xin Wang",
+        "郑成加"
+      ],
+      "published": "2026-12-09",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -79,250 +93,310 @@
       "score": 7.5,
       "pick": "Reinforcement Learning",
       "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7246158307",
+      "url": "https://doi.org/10.6084/m9.figshare.33472177",
+      "pdf": "https://doi.org/10.6084/m9.figshare.33472177",
+      "title": "Quantum Optimization and Reinforcement Learning for Real-Time Plasma Control: QUBO/QAOA Actuator Scheduling and Quantum RL for Shape Control, without Claimed Advantage",
+      "summary": "Real-time control of a compact spherical-tokamak breeder poses, at several points, a combinatorial-optimization problem inside a control cycle: which actuators to schedule, how to lay out a discrete blanket, and the control-relevant case, how to sequence poloidal- and toroidal-field coil currents under hard constraints while tracking a shape and vertical-position target. Because these problems are naturally binary and quadratic, they are the canonical near-term target for quantum optimization. This paper answers whether a quantum processor solves them faster or better than a classical one with",
+      "authors": [
+        "Priyanca Iyengar Ford",
+        "Gerald L Kulcinski"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 7.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7162479339",
+      "url": "https://openalex.org/W7162479339",
+      "pdf": "https://hal.science/hal-05629540v1",
+      "title": "Unbiased First-Order Randomized Smoothing for Differentiable Simulators",
+      "summary": "Computing informative gradients through nonsmooth physical models-such as those involving hard contact or bouncing-is a cornerstone challenge in robotics and machine learning. Randomized smoothing offers a principled way to obtain well-behaved surrogate gradients, yet standard first-order estimators of these smoothed gradients are biased whenever the underlying function is discontinuous. In this work, we show that this bias arises from neglected discontinuity contributions and derive a corrected first-order formula that eliminates it. When the discontinuity structure is known, we exploit it to",
+      "authors": [
+        "Mathis Scheffler",
+        "Wilson Jallet",
+        "Cordelia Schmid",
+        "Justin Carpentier"
+      ],
+      "published": "2026-12-09",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7246971334",
+      "url": "https://doi.org/10.17973/mmsj.2026_12_2026082",
+      "pdf": "https://doi.org/10.17973/mmsj.2026_12_2026082",
+      "title": "INTEGRATING ADAPTIVE HYBRID STATE ESTIMATION WITH TOPOLOGICAL INVARIANTS FOR ROBUST CYBERSECURITY OF MECHATRONIC SYSTEMS",
+      "summary": "Modern mechatronic systems-such as industrial robotic manipulators, multi-axis CNC machining centers, and unmanned aerial vehicles-constitute open, complex cyber-physical systems characterized by self-organization, emergent behavior, and nonlinear dynamics governed by synergetic principles. These systems possess multiple coexisting attractors separated by basin boundaries where bifurcations occur. The inherent complexity and openness introduce critical cybersecurity vulnerabilities. Conventional intrusion detection systems fail against stealthy attacks that preserve numerical bounds while corr",
+      "authors": [
+        "Anton Panda",
+        "ARTEM BARBASHIN",
+        "KOSTIANTYN DYADYURA",
+        "Serhii Umynskyi"
+      ],
+      "published": "2026-12-09",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7247202888",
+      "url": "https://doi.org/10.17973/mmsj.2026_12_2026087",
+      "pdf": "https://doi.org/10.17973/mmsj.2026_12_2026087",
+      "title": "THE RESPONSE FORCE AND HYSTERESIS OF A SOFT ROBOTIC MUSCLE WITH GRANULAR FILLING",
+      "summary": "The paper experimentally evaluates the force response of a soft robotic muscle based on granular jamming during repeated quasi-static deflection. The muscle consists of a flexible sleeve filled with spherical granules 5 mm in diameter and is activated by a relative vacuum of 95% (absolute pressure of approximately 5 kPa). The measurements were performed on a device protected by utility model SK 10697 Y1, in which a PLC-controlled linear axis with a force sensor deflected the muscle to 70 mm, held it for approximately 9 s and returned it to the initial position in 25 cycles. The peak force was ",
+      "authors": [
+        "Martin Kondrát",
+        "Michal Duhančík",
+        "Kamil Židek",
+        "ALEXANDER HOSOVSKY",
+        "Ján Piteľ",
+        "Myroslav Omelianenko"
+      ],
+      "published": "2026-12-09",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W4415317564",
+      "url": "https://doi.org/10.1177/02783649261507695",
+      "pdf": "https://doi.org/10.1177/02783649261507695",
+      "title": "Rapid generative design of task-tailored manipulators",
+      "summary": "Although robotic manipulators are used in an ever-growing range of applications, robot manufacturers typically follow a “one-size-fits-all” philosophy, employing identical manipulators in various settings. This often leads to suboptimal performance, as general-purpose designs fail to exploit particularities of tasks. The development of custom, task-tailored robots is hindered by long, cost-intensive development cycles and the high cost of customized hardware. Recently, various computational design methods have been devised to overcome the bottleneck of human engineering. In addition, a surge o",
+      "authors": [
+        "Jonathan Külz",
+        "Sehoon Ha",
+        "Matthias Althoff"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7197028606",
+      "url": "https://doi.org/10.1016/j.jbiomech.2026.113730",
+      "pdf": "https://www.sciencedirect.com/science/article/pii/S0021929026005865/pdf",
+      "title": "Quantitative local assessment of CFD pressure dynamics in a robotic forearm–hand model of front crawl swimming",
+      "summary": "We evaluated an unsteady Reynolds-averaged Navier–Stokes (URANS) volume-of-fluid (VOF) k–ω SST CFD model against dynamic pressure measurements from 24 piezoresistive sensors mounted on a robotic forearm–hand model of front crawl swimming. Nineteen kinematic conditions yielded 456 sensor–condition signal-to-signal comparisons stratified by surface, segment and angular window. Agreement was assessed using Pearson’s r , Lin’s concordance correlation coefficient (CCC), root mean square error (RMSE), normalised RMSE (NRMSE) and bias. Experimental repeatability was high (median NRMSE rep = 5.4%), pr",
+      "authors": [
+        "Mathias Samson",
+        "Raphaël Guignabel",
+        "Shigetada Kudo",
+        "Takaaki Tsunokawa",
+        "Yusaku Nakazono",
+        "Tony Monnet",
+        "Pierre Laguillaumie",
+        "Antoine Eon"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7223452911",
+      "url": "https://doi.org/10.1145/3828611.3845640",
+      "pdf": "https://doi.org/10.1145/3828611.3845640",
+      "title": "Handling Uncertainty in Robotic Construction: An Adaptive Framework for Single- and Dual-Robot Dry-Stack Assembly",
+      "summary": "Unlike manufacturing, robotic assembly in construction operates under uncertainty arising from machines, materials, site conditions, and assembly processes. This paper reviews existing uncertainty-handling approaches and organizes them into four complementary strategies: prevention, accommodation, correction, and adaptation. These strategies are examined through dry-stack assembly, where small placement deviations can alter block contacts, affect subsequent placements, and compromise structural stability. Rather than following a fully predefined construction plan, we propose a closed-loop fram",
+      "authors": [
+        "Jingwen Wang",
+        "Johannes Kirschner",
+        "Paul Rolland",
+        "Luis Salamanca Miño",
+        "Stefana Parascho"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7239371305",
+      "url": "https://doi.org/10.1145/3828611.3845652",
+      "pdf": "https://dl.acm.org/doi/pdf/10.1145/3828611.3845652",
+      "title": "SplitCAD: A Split-2D/3D CAD Program for Rapid Design of 3D-Printed Mechanical Parts by Novice Users",
+      "summary": "We present SplitCAD, an experimental computer-aided design (CAD) program for novice designers of 3D-printed mechanical parts. SplitCAD features an unconventional split-2D/3D workflow supported by a computational geometric registration algorithm. We deployed SplitCAD as the primary mechanical CAD program in a semester-long elective on Robotics and Digital Fabrication for computer science undergraduates at a small liberal arts college. We also performed a within-subject user study and found participants completed a mechanical modeling task more quickly and with fewer failures in SplitCAD than in",
+      "authors": [
+        "James M. Bern",
+        "Michael Faulkner",
+        "Nathan Vosburg"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7246023736",
+      "url": "https://doi.org/10.5281/zenodo.24900010",
+      "pdf": "https://doi.org/10.5281/zenodo.24900010",
+      "title": "A systematic review of automation and control architectures integrating artificial intelligence with robotic experimentation in autonomous materials discovery laboratories",
+      "summary": "Self-driving laboratories (SDLs) integrate artificial intelligence (AI) with robotic experimentation to autonomously select, execute, and evaluate experiments based on measured outcomes. However, the engineering architectures supporting reliable integration of AI-driven decision-making with physical laboratory execution remain insufficiently synthesized. This study presents a systematic literature review following PRISMA 2020 to examine automation and control architectures in autonomous materials discovery laboratories. Seven databases were searched on 25 November 2026 for studies published be",
+      "authors": [
+        "Adhan Efendi"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7246112578",
+      "url": "https://doi.org/10.5281/zenodo.24900428",
+      "pdf": "https://zenodo.org/records/24900429/files/7-13.pdf",
+      "title": "THE ROLE AND FUTURE PROSPECTS OF ARTIFICIAL INTELLIGENCE TECHNOLOGIES IN MODERN MEDICINE",
+      "summary": "This article examines the applications and future prospects of artificial intelligence (AI) technologies in modern medicine on the basis of scientific literature and publicly available official sources. It considers the potential use of AI in medical diagnosis, early disease detection, medical image analysis, oncology, cardiology, laboratory diagnostics, clinical decision support, robotic surgery, telemedicine, genomics, and patient monitoring. The article also discusses key challenges associated with data privacy, algorithmic errors, unequal access to technology, medical ethics, and professio",
+      "authors": [
+        "Abduraximova Ruxsora",
+        "Matkarimova Sohiba",
+        "Nurmatova Zulayho",
+        "Xatamova Zumradxon"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7246424452",
+      "url": "https://doi.org/10.1002/aisy.70663",
+      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aisy.70663",
+      "title": "Combining Independent Physiological Signals Toward Scalable Human Motor Augmentation",
+      "summary": "Motor augmentation requires human–machine interfaces (HMIs) that offer multiple controllable degrees of freedom without interfering with essential biological functions. However, it remains unclear whether individual control strategies that do not interfere with their related biological functions can be combined while maintaining this functional orthogonality. In this study, we introduce and evaluate a hybrid HMI that integrates two physiologically distinct, putative task‐null‐space signals—diaphragmatic modulation and auricular muscle contractions—to enable 2‐DoF control of a planar robotic de",
+      "authors": [
+        "Leonardo Pollina",
+        "Daniel J. L. L. Pinheiro",
+        "Alessandra Pero",
+        "He‐Shan Lin",
+        "Jérémy Olivier",
+        "Solaiman Shokur",
+        "Silvestro Micera"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7119476418",
+      "url": "https://doi.org/10.1111/1468-0009.70145",
+      "pdf": "",
+      "title": "Funding Pandemic Preparedness With Reverse Catastrophe Bonds",
+      "summary": "Policy Points Governments systematically underfund pandemic stockpiles due to political constraints because voters reward disaster response but not preparation, and unused stockpiles generate political backlash despite their high social value. Reverse catastrophe bonds incentivize private suppliers to stockpile medical countermeasures at their own expense and receive payment only when supplies are deployed during emergencies, shifting financial risk from taxpayers while decentralizing forecasting to market actors. CONTEXT: Disaster preparation via strategic stockpiles is consistently underfund",
+      "authors": [
+        "Thomas F. Kelly",
+        "NATALIE KIILU"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242847110",
+      "url": "https://doi.org/10.5281/zenodo.24879229",
+      "pdf": "https://doi.org/10.5281/zenodo.24879229",
+      "title": "DC2Grid: Multi-Objective Hierarchical RL Benchmark for Grid-Interactive Data Centers that Relieve Power System Stress",
+      "summary": "Hyperscale AI data centers now operate at power levels comparable to large industrial facilities, creating new challenges for grid reliability, energy procurement, and real-time demand flexibility. At the same time, their large controllable loads, cooling systems, and on-site storage can help relieve power system stress through frequency regulation and demand reduction during high-load periods. However, existing evaluation environments do not capture the coupled market and physical decisions required for grid-interactive operation. We introduce DC2GRID, a cyber-physical benchmark for hierarchi",
+      "authors": [
+        "Vineet Gundecha",
+        "Mahasweta Chakraborti",
+        "Sahand Ghorbanpour",
+        "Damien Fay",
+        "Sifat Muhammad Abdullah",
+        "Avisek Naug",
+        "Sergey Serebryakov",
+        "Ricardo Luna Gutiérrez",
+        "Soumyendu Sarkar"
+      ],
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 1.5
     },
     {
-      "id": "W7246747304",
-      "url": "https://doi.org/10.1108/ecam-05-2026-1008",
-      "pdf": "",
-      "title": "Depth-guided feature fusion for monocular RGB-based indoor inspection: applications in facility management and safety monitoring",
-      "summary": "Purpose Automated visual inspection in indoor building environments is critical for facility management and safety monitoring. However, red, green and blue (RGB)-only detectors often struggle in complex indoor scenes, while dedicated depth sensors such as light detection and ranging are costly for many existing buildings. This study therefore proposes a monocular RGB-based depth-enhanced perception framework that requires no dedicated depth sensor for indoor object detection and instance segmentation. Design/methodology/approach The depth-guided feature fusion (DGFF) framework first estimates ",
+      "id": "W7246363038",
+      "url": "https://doi.org/10.5281/zenodo.24905816",
+      "pdf": "https://doi.org/10.5281/zenodo.24905816",
+      "title": "Evaluation records and training metrics of on-policy distillation runs on mathematical problems",
+      "summary": "Evaluation records and training metrics of 66 on-policy distillation runs in which the student Qwen3.5-4B is trained on mathematical problems in non-thinking mode. The student is distilled from nine different teachers, from itself (self-distillation) and, as a control, trained with the task reward alone. Further runs vary the distillation signal (masks of selected tokens and a replacement of the teacher's probability of ending the answer after the first boxed answer) and the recipe (learning rate, loss, limit for training answers, thinking mode, base model as student). For every evaluation of ",
       "authors": [
-        "Hongzhe Yue",
-        "Guanying Huang",
-        "Zhenxu Guo",
-        "Kun Lu",
-        "Jiaming Wang",
-        "Tiantian He"
+        "Marcin Lawenda"
       ],
-      "published": "2026-12-08",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7239365750",
-      "url": "https://doi.org/10.1007/s11701-026-04291-8",
-      "pdf": "https://www.researchsquare.com/article/rs-11711626/latest.pdf",
-      "title": "Prefecture-level uptake of robot-assisted colectomy in Japan: association with prior robotic rectal surgery activity in NDB open data",
-      "summary": "Background Robot-assisted colectomy was covered by national health insurance in Japan in 2022, four years after robot-assisted rectal surgery. We examined the association between prior robotic rectal surgery activity and subsequent colectomy uptake across prefectures. Methods We conducted a nationwide longitudinal ecological study using National Database (NDB) Open Data and Hospital Function Reports from 47 prefectures. Prior rectal activity was defined as the cumulative number of robotic rectal procedures per 100,000 population during 2018–2021. We used generalized estimating equations to exa",
-      "authors": [
-        "Masanori Sato",
-        "Kyota Tatsuta",
-        "Mikihiro Shimizu",
-        "Kosuke Sugiyama",
-        "Mayu Sakata",
-        "Toshiya Akai",
-        "Hiroya Takeuchi"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242568970",
-      "url": "https://doi.org/10.1117/12.3121772",
-      "pdf": "",
-      "title": "FGANet: frequency-guided attention network for lightweight stereo matching",
-      "summary": "Stereo matching is essential for many vision and robotics applications, but achieving accurate and efficient disparity estimation remains challenging in textureless regions and around sharp object boundaries. In this paper, we propose FGANet, a lightweight stereo matching network that balances real-time performance, competitive accuracy, and strong generalization ability. The core of FGANet consists of a Scale-Adaptive Fusion (SAF) module and a Frequency-Aware Attention (FAA) module. SAF adaptively assigns weights to multi-scale features and fuses them into a unified frequency-aware representa",
-      "authors": [
-        "Beier He",
-        "Heng Wang",
-        "付乐兵",
-        "Shicong Du",
-        "Ting Sun"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242595487",
-      "url": "https://doi.org/10.47191/etj/v11i12.05",
-      "pdf": "https://www.everant.org/index.php/etj/article/download/3194/2287",
-      "title": "Robotic Arm Instructional Package (Raip): A Fuzzy Logic-Based Technology Adoption Model (Fltam) For Electronics Technology Instruction",
-      "summary": "This study developed and evaluated a Robotic Arm Instructional Package (RAIP) using a Fuzzy Logic-Based Technology Adoption Model (FLTAM) for electronics technology instruction. It identified the package’s hardware, software, safety, and learning-competency requirements and assessed acceptance in terms of perceived usefulness, perceived ease of use, perceived instructional relevance, functionality, and usability. A developmental research design with a descriptive-evaluative approach was conducted at Cebu Technological University–Daanbantayan Campus, San Remigio Extension, during the second sem",
-      "authors": [
-        "Rey Emmanuel P. Cabiao",
-        "Jerry I. Teleron",
-        "Eric G. Pardiñan"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242609920",
-      "url": "https://doi.org/10.1007/978-3-032-46380-7_13",
-      "pdf": "",
-      "title": "How Much Density Does Collective Perception Need? An Evolutionary Robotics Study",
-      "summary": "",
-      "authors": [
-        "Ahmed Almansoori",
-        "Dari Trendafilov"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242623438",
-      "url": "https://doi.org/10.1007/978-981-92-8667-6_46",
-      "pdf": "",
-      "title": "DiffuMARL-BSTO: A Hierarchical Diffusion-MARL Framework for Robotic Beam Selection and Trajectory Optimization",
-      "summary": "",
-      "authors": [
-        "Dongzhao Wang",
-        "Kang Wang",
-        "Yang Li",
-        "Ruijie Yang",
-        "Zhenning Zhang",
-        "Changjing Zhuge"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242628038",
-      "url": "https://doi.org/10.1007/978-3-031-49620-2_133-1",
-      "pdf": "",
-      "title": "Evolution of Robotic Prostatectomy",
-      "summary": "",
-      "authors": [
-        "Erena Pradhan",
-        "Vinayak Gorakhnath Wagaskar",
-        "Ashutosh Kumar Tewari"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242628621",
-      "url": "https://doi.org/10.67914/edi1book012027/",
-      "pdf": "",
-      "title": "AI and Innovations in Home Science: Trends and Transformations for the 21st Century",
-      "summary": "Artificial intelligence (AI) and emerging digital technologies are transforming the way individuals, families, communities, and professionals address contemporary challenges in Home Science. This book explores the growing integration of AI, machine learning, Internet of Things (IoT), robotics, virtual and augmented reality, blockchain, nanotechnology, and other smart technologies across diverse domains of Home Science. It examines applications in nutrition and diet personalization, functional foods, smart kitchens, sustainable food systems, food traceability, wearable health technologies, earl",
-      "authors": [
-        "Latika Yadav",
-        "Neetu Yadav"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242768609",
-      "url": "https://doi.org/10.13140/rg.2.2.29480.61448",
-      "pdf": "",
-      "title": "Kolmogorov Structure Functions of Demonstration Corpora as Complexity-Optimal Compression Targets for Robotic Skill Memory",
-      "summary": "",
-      "authors": [
-        "Caleb Dominic Harrington",
-        "Amara Elise Bennett",
-        "Vikram Rohan",
-        "Deshmukh",
-        "Madeline Claire Foster",
-        "Elias Mateo Castillo",
-        "Syed Taha Zaman"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242807897",
-      "url": "https://doi.org/10.1245/s10434-026-21014-3",
-      "pdf": "",
-      "title": "ASO Visual Abstract: The Puppet Technique: A Dynamic Traction System for Robotic Bona Fide Intersegmental Plane Hepatectomy Along the Glissonean Branches",
-      "summary": "",
-      "authors": [
-        "Yusuke Nie",
-        "Giovanni Scotton",
-        "Alessandro Furlanetto",
-        "Yu Teshigahara",
-        "Yuki MASUDA",
-        "Yusuke Yagi",
-        "Elena Ramírez‐Maldonado",
-        "Taiga Wakabayashi",
-        "Go Wakabayashi"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7125521994",
-      "url": "https://doi.org/10.1016/j.apor.2026.105387",
-      "pdf": "https://www.sciencedirect.com/science/article/pii/S0141118726004682/pdf",
-      "title": "High-speed underwater object tracking using deep reinforcement learning with pareto optimal",
-      "summary": "Accurate tracking of high-speed underwater objects is essential for ocean exploration and maritime security. However, severe acoustic refraction and Doppler mismatch caused by high-speed maneuvers lead to real-time fluctuations in the detection probability ( P d ) and false alarm probability ( P f a ), which consequently results in the divergence and performance degradation of conventional Kalman filter (KF)-based techniques. Therefore, this study aims to guarantee tracking accuracy and robustness by simultaneously considering the trade-off between P d and P f a under such environmental uncert",
-      "authors": [
-        "하진용",
-        "Jongwon Seok",
-        "Jungpyo Hong"
-      ],
-      "published": "2026-12-05",
+      "published": "2026-12-06",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -333,15 +407,34 @@
       "trending": 0.0
     },
     {
-      "id": "W7242642702",
-      "url": "https://doi.org/10.5281/zenodo.24849472",
-      "pdf": "https://zenodo.org/records/24849473/files/a-correct-ranking-is-not-a-safe-reward.pdf",
-      "title": "A Correct Ranking Is Not a Safe Reward: What Optimising a Learned Visual Reward Amplifies in a Robot Policy, Why the Answer Turns on Score Levels Under the Current Policy Rather Than on Any Ranking Metric, and the Policy-Indexed Audit That Would Catch a Growing Near-Miss",
-      "summary": "(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research General-purpose visual reward models for robots are certified mainly by how well they order trajectories. A recent study shows that optimising a diffusion policy against one such model raised task success and, at the same time, raised executions that act on the wrong object, while a simulator reward under the same optimiser did not; on the executions of a warm-started policy, the reward model told successes from failures apart well in aggregate, yet gave wrong-object failures a slightly higher score than successes. In this",
+      "id": "W7246429778",
+      "url": "https://doi.org/10.5281/zenodo.24895064",
+      "pdf": "https://zenodo.org/records/24895065/files/auditable-coprocessor-placement-routing.pdf",
+      "title": "What Survives When We Erase the Answer? Interface Placement, Auditable Small-Model Co-Processing, and Full-Cost Routing",
+      "summary": "Pretraining-scale reinforcement learning methods such as Quiet-STaR and RLP insert reasoning tokens inline between a prompt and its next token. We show across four open-weight model families (Qwen2.5-1.5B, SmolLM2-1.7B, Llama-3.1-8B-Instruct, and Phi-4-14B) that inline placement breaks pretrained continuation boundaries, and even repeating the prompt after an inline thought triggers an Induction-Head Tag Echo (55% to 100% top-1 open-tag repetition). Relocating the same ephemeral thought before the prompt eliminates echo (0% on 4/4 families), restores everyday cloze accuracy (85% to 93%), and e",
       "authors": [
-        "Pranay M. Mahendrakar"
+        "Alexander Richard Towell"
       ],
-      "published": "2026-12-05",
+      "published": "2026-12-06",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7246431625",
+      "url": "https://doi.org/10.5281/zenodo.24883059",
+      "pdf": "https://zenodo.org/records/24883060/files/Autonomous_Viability.pdf",
+      "title": "A Vector-Geometric Framework for Autonomous Viability and Metabolic Allocation",
+      "summary": "This deposit presents an analytical, vector-geometric formulation of autonomous agent survival, metabolic allocation, and spatial navigation grounded in classical dynamical systems, control theory, and mathematical biology. Departing from heuristic scalar reward functions and reinforcement learning benchmarks, agent viability is modeled strictly through viability theory as the forward invariance of an internal state vector restricted to a polyhedral viability cone. Repulsive safety gradients emerge analytically from logarithmic barrier potentials, acting as internal shadow prices that reflect ",
+      "authors": [
+        "José Carlos Perales Quiroga"
+      ],
+      "published": "2026-12-06",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -352,60 +445,17 @@
       "trending": 1.5
     },
     {
-      "id": "W7242640608",
-      "url": "https://doi.org/10.5281/zenodo.24843777",
-      "pdf": "https://doi.org/10.5281/zenodo.24843777",
-      "title": "Data and code for future crop spatial reallocation using multi-agent reinforcement learning and cellular automata",
-      "summary": "This record supports research on future crop spatial reallocation for agricultural water savings and carbon reductions in mainland China. It links province-specific multi-objective candidate pools, risk-aware multi-agent proximal policy optimization (MAPPO-CVaR), and continuous-share cellular automata for kilometre-scale allocation. The study covers irrigated maize, rice, wheat and soybean across 31 provinces under SSP1-2.6, SSP3-7.0 and SSP5-8.5 at 2030, 2050, 2070 and 2090. The archive contains the scenario environment, centralized-critic policy training code, continuous-share allocation ker",
+      "id": "W7246921350",
+      "url": "https://doi.org/10.17973/mmsj.2026_12_2026089",
+      "pdf": "https://doi.org/10.17973/mmsj.2026_12_2026089",
+      "title": "OFFBOARD THREAT DETECTION FOR LOW-COST DRONES USING A JETSON ORIN NX",
+      "summary": "Small consumer drones are cheap but have no onboard computer for detecting threats in their video. This paper proposes an offboard chain in which the video from the HDMI output of the drone controller is captured and processed on an NVIDIA Jetson Orin NX 16 GB, and evaluates its detection part. Because aerial images of military objects are scarce, the real - time detectors YOLO11n and RT-DETRv2-S were trained on only 131 drone photographs with military vehicles and soldiers as the main classes and the red cross emblem as a supplementary one. On the validation set, which was also used for model",
       "authors": [
-        "Zuowen Tan"
+        "Ján Bačík",
+        "Ladislav Hric",
+        "Daniela Perduková"
       ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7243025527",
-      "url": "https://doi.org/10.1016/j.jestch.2026.102613",
-      "pdf": "https://doi.org/10.1016/j.jestch.2026.102613",
-      "title": "Blockchain-Assisted federated Q-learning for secure and Energy-Efficient Vehicle-to-Grid coordination in IoT-Based electric transportation networks",
-      "summary": "This paper proposes a Blockchain-Assisted Federated Q-Learning (BAFQL) framework for secure and energy-efficient Vehicle-to-Grid (V2G) coordination in Internet of Things (IoT)-based electric transportation networks. The proposed framework integrates federated reinforcement learning and blockchain technology to support decentralized decision-making while preserving the privacy of distributed Electric Vehicle (EV) agents. Federated Q-learning enables collaborative optimization of EV charging and discharging schedules without exchanging raw operational data, thereby reducing communication overhea",
-      "authors": [
-        "M. Devarajan",
-        "R. Sitharthan"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7130681494",
-      "url": "https://doi.org/10.1145/3872438",
-      "pdf": "https://arxiv.org/pdf/2602.17599",
-      "title": "\\(\\mathcal{A}\\textit{rt2}\\mathcal{M}\\textit{us}\\) : Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment",
-      "summary": "Music generation has advanced markedly through multimodal deep learning, enabling models to synthesize audio from text and, more recently, from images. However, existing image-conditioned systems suffer from two fundamental limitations: (i) they are typically trained on natural photographs, limiting their ability to capture the richer semantic, stylistic, and cultural content of artworks; and (ii) most rely on an image-to-text conversion stage, using language as a semantic shortcut that simplifies conditioning but prevents direct visual-to-audio learning. Motivated by these gaps, we introduce ",
-      "authors": [
-        "Ivan Rinaldi",
-        "Matteo Mendula",
-        "Nicola Fanelli",
-        "Florence Levé",
-        "Matteo Testi",
-        "Giovanna Castellano",
-        "Gennaro Vessio"
-      ],
-      "published": "2026-12-05",
+      "published": "2026-12-09",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -416,21 +466,17 @@
       "trending": 0.0
     },
     {
-      "id": "W7170043828",
-      "url": "https://doi.org/10.1016/j.snb.2026.141317",
-      "pdf": "https://www.sciencedirect.com/science/article/pii/S0925400526018964/pdf",
-      "title": "Spatiotemporal PCA-based video analysis of hydrogen induced optical dynamics in Pd-coated AAO nanoporous membranes",
-      "summary": "Optical spatiotemporal gas sensing systems provide time-resolved visualization of gradual gas-induced optical changes across the sensing medium and are therefore tailor-made for probing sensing mechanisms governed by diffusive equilibration and spatial concentration gradients. In this work, the dynamic optical responses of Pd thin films (t = 10 and 40 nm) deposited on anodic aluminum oxide nanoporous membranes (ø pore =100 and 200 nm) were investigated during H 2 exposure-washing cycles over a broad concentration range from 0.01% to 10%. Time-resolved image sequences were recorded by stacking ",
+      "id": "W7224811578",
+      "url": "https://doi.org/10.63744/xsfiqfez3k3h",
+      "pdf": "https://anthology.ach.org/volumes/vol0007/automatic-iconographic-annotation-of-medieval-illuminations/10.63744@XsfiQFEz3k3h.pdf",
+      "title": "Automatic Iconographic Annotation of Medieval Illuminations: Comparing Generative Vision-Language Models and Supervised Discriminative Classifiers",
+      "summary": "The large-scale digitisation of medieval manuscripts creates a growing need for automated iconographic indexing. We evaluate two complementary paradigms for this task on 9,735 full-folio images annotated with 2,333 TIMEL concepts: generative Vision-Language Models (VLM) and supervised discriminative classifiers (SDC). The VLM experiments evaluate fine-tuning, structured JSON decoding, taxonomy-based candidate generation and deterministic reranking; the discriminative experiments evaluate flat, hierarchy-aware and patch-attention heads over a DINOv3 encoder, frozen or adapted with LoRA. The bes",
       "authors": [
-        "Orhan Şişman",
-        "Fatih Kurtuldu",
-        "Michal Žitňan",
-        "Jose  Joaquín Velázquez",
-        "Necmettin Kılınç",
-        "Lothar Wondraczek",
-        "Dušan Galusek"
+        "Vincent Jolivet",
+        "Lucas Terriel",
+        "Chahan Vidal-Gor{è}ne"
       ],
-      "published": "2026-12-05",
+      "published": "2026-12-06",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -441,137 +487,36 @@
       "trending": 0.0
     },
     {
-      "id": "W7236569494",
-      "url": "https://doi.org/10.51428/tsr.yuat2305",
+      "id": "W7236536622",
+      "url": "https://openalex.org/W7236536622",
       "pdf": "",
-      "title": "Image-Maker in Residence: Who Gets to Be Seen? Photo-performance, self-representation and the decolonial politics of image-making",
-      "summary": "Artist and photographer Sandeep TK is our Image-Maker in Residence this December. He talks to George Kalivis about photo-performance as a decolonial visual practice, using self-portraiture and embodied storytelling to reclaim marginalised histories and challenge social hierarchies.",
+      "title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
+      "summary": "Web agents powered by large language and vision-language models are increasingly applied to realistic browser work that spans heterogeneous applications, multimodal content, and stateful workflows. However, existing reproducible web-agent benchmarks cover only a small number of web applications drawn from a few software categories, and restrict modality to text and vision. Live benchmarks broaden site coverage but sacrifice reproducibility, since pages and data drift between runs. Moreover, existing benchmarks do not meaningfully evaluate whether agents can understand and use audio and video c",
       "authors": [
-        "Sandeep TK",
-        "George Kalivis"
+        "Imene Lydia Kerboua",
+        "Fatemeh Pesaran Zadeh",
+        "Xing Han Lù",
+        "Weijian Qi",
+        "Alexander Miller",
+        "Junyi Song",
+        "Yunjia Tian",
+        "강동진",
+        "Seyeon Choi",
+        "Marzia Nouri",
+        "Ewen Gueguen",
+        "Matteo Boglioni",
+        "Fengyuan Liu",
+        "Zeyi Liao",
+        "Mengqi Yuan",
+        "Yue Li",
+        "Alexandre Lacoste",
+        "Alexandre Drouin",
+        "Spandana Gella",
+        "Huan Sun",
+        "Gunhee Kim",
+        "Siva Reddy"
       ],
-      "published": "2026-12-08",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7246967177",
-      "url": "https://doi.org/10.1108/apjml-07-2026-1913",
-      "pdf": "",
-      "title": "Context-dependent interaction effects of consumer privacy concerns on trust in service robots: an experience/credence service context perspective",
-      "summary": "Purpose This study examines how service context conditions the relationship between consumer privacy concerns and trust in service robots. Drawing on regulatory focus theory (RFT) as an interpretive lens, it investigates this relationship across experience-oriented hospitality and credence-oriented healthcare contexts, considering anthropomorphism and privacy calculus as parallel mediators. Design/methodology/approach A scenario-based survey was conducted in hospitality (n = 493) and healthcare (n = 482) contexts. Moderated mediation analyses examined the interaction between privacy concerns a",
-      "authors": [
-        "Bo Song",
-        "Hongda Xu",
-        "Haixiang Huang"
-      ],
-      "published": "2026-12-08",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7133187145",
-      "url": "https://doi.org/10.1016/j.compag.2026.112745",
-      "pdf": "https://arxiv.org/pdf/2602.23677",
-      "title": "Vision–language semantic grounding for multi-domain crop–weed segmentation",
-      "summary": "",
-      "authors": [
-        "Nazia Hossain",
-        "Xintong Jiang",
-        "Yu Tian",
-        "Philippe Séguin",
-        "Osborne Grant Clark",
-        "Shangpeng Sun"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7135031201",
-      "url": "https://doi.org/10.1038/s42003-026-11402-6",
-      "pdf": "https://www.nature.com/articles/s42003-026-11402-6_reference.pdf",
-      "title": "Role of myeloid cells and leukotriene signalling in uveal melanoma progression",
-      "summary": "Uveal melanoma is a fatal intraocular malignancy in adults. It is driven by activating mutations in Gαq or Gα11, alpha subunits of trimeric G-proteins associated with cysteinyl leukotriene receptors. To investigate the involvement of leukotrienes in inducing YAP signalling through their receptors, we generated zebrafish uveal melanoma models and analysed the response to leukotriene manipulation. Treatment of primary cells and zebrafish tumour explants with leukotriene D4 induced upregulation of YAP targets, while co-treatment with a receptor inhibitor prevented leukotriene-mediated YAP activat",
-      "authors": [
-        "Francesca Lorenzini",
-        "Vittorio Bontempi",
-        "Irene Pecchini",
-        "Viviana Anelli",
-        "Antonella Calore",
-        "Michael Pancher",
-        "André Bortolini Silveira",
-        "Viktoryia Sidarovich",
-        "Alessandro Mattè",
-        "Chiara Valentini",
-        "Emma Busarello",
-        "Nourhan Abdelfattah",
-        "Marc-Henri Stern",
-        "Marc‐Henri Stern",
-        "Toma Tebaldi",
-        "Kyuson Yun",
-        "Fabio Zanini",
-        "Marina Mione"
-      ],
-      "published": "2026-12-05",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7136225025",
-      "url": "https://doi.org/10.1038/s44484-026-00031-5",
-      "pdf": "https://www.nature.com/articles/s44484-026-00031-5.pdf",
-      "title": "Generalized recognition of basic surgical actions enables skill assessment and vision-language-model-based surgical planning",
-      "summary": "Artificial intelligence, imaging, and large language models have the potential to transform surgical practice, training, and automation. Understanding and modeling of basic surgical actions (BSA), the fundamental unit of operation in any surgery, is important to drive the evolution of this field. In this paper, we present a BSA dataset comprising 10 basic actions across 6 surgical specialties with over 11,000 video clips, which is the largest to date. Based on the BSA dataset, we developed a new foundation model that conducts general-purpose recognition of basic actions. Our approach demonstra",
-      "authors": [
-        "Mengya Xu",
-        "Daiyun Shen",
-        "Jie Zhang",
-        "Hon Chi Yip",
-        "Yujia Gao",
-        "Cheng Chen",
-        "Dillan Imans",
-        "Yonghao Long",
-        "Yiru Ye",
-        "Yixiao Liu",
-        "Rongyun Mai",
-        "Kai Chen",
-        "Hongliang Ren",
-        "Yutong Ban",
-        "Guangsuo Wang",
-        "Francis Wong",
-        "Chi-Fai Ng",
-        "Kee Yuan Ngiam",
-        "Russell H. Taylor",
-        "Daguang Xu",
-        "Yueming Jin",
-        "Qi Dou"
-      ],
-      "published": "2026-12-05",
+      "published": "2026-12-09",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -580,6 +525,26 @@
       "pick": "Computer Vision",
       "pick_emoji": "👁",
       "trending": 1.5
+    },
+    {
+      "id": "W7246834312",
+      "url": "https://doi.org/10.17973/mmsj.2026_12_2026090",
+      "pdf": "https://doi.org/10.17973/mmsj.2026_12_2026090",
+      "title": "PERFORMANCE EVALUATION OF ZEROMQ-BASED COMMUNICATION IN A VIRTUAL MULTI-ROBOT ENVIRONMENT",
+      "summary": "Reliable communication is essential for coordinating virtual multi-robot systems. This paper evaluates a ZeroMQ-based communication architecture in terms of round-trip time (RTT), achieved communication frequency, and reliability. Experiments involved one, two, and three virtual mobile service robots operating at target frequencies of 10, 50, 100, and 200 Hz. Each configuration was repeated three times, resulting in 36 experimental runs and 360,000 successful message exchanges without recorded errors or timeouts. The target frequencies of 10 and 50 Hz were maintained, while the achieved freque",
+      "authors": [
+        "Jakub Brna",
+        "Marek Sukop"
+      ],
+      "published": "2026-12-09",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
     }
   ]
 }
