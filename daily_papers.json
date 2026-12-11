@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 06:52 UTC",
+  "generated_at": "2026-12-11 09:56 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -347,6 +347,34 @@
       "trending": 0.0
     },
     {
+      "id": "W4417142413",
+      "url": "https://doi.org/10.1016/j.neuroimage.2026.122375",
+      "pdf": "https://doi.org/10.1016/j.neuroimage.2026.122375",
+      "title": "CATNUS: Coordinate-Aware Thalamic Nuclei Segmentation using T1-weighted MRI",
+      "summary": "Accurate segmentation of thalamic nuclei from magnetic resonance images is important due to the distinct roles of these nuclei in overall brain function and to their differential involvement in neurological and psychiatric disorders. However, segmentation remains challenging given the small size of many nuclei, limited intrathalamic contrast and image resolution, and inter-subject anatomical variability. In this work, we present CATNUS (Coordinate-Aware Thalamic NUclei Segmentation), which segments 13 thalamic nuclei (or nuclear groups) using a 3D U-Net architecture enhanced with coordinate co",
+      "authors": [
+        "Anqi Feng",
+        "Zhangxing Bian",
+        "Samuel W. Remedios",
+        "Savannah P. Hays",
+        "Blake E. Dewey",
+        "Alexa Gail Colinco",
+        "Jiachen Zhuo",
+        "Reha S. Erzurumlu",
+        "Dan Benjamini",
+        "Jerry L. Prince"
+      ],
+      "published": "2026-12-08",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 4.5,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
       "id": "W4235929402",
       "url": "https://doi.org/10.4028/www.scientific.net/amm",
       "pdf": "",
@@ -514,31 +542,6 @@
         "Xiaojun Liu",
         "Yuchen Liang",
         "Sha Chen"
-      ],
-      "published": "2026-12-08",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7212184786",
-      "url": "https://doi.org/10.1007/s40964-026-02110-y",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/s40964-026-02110-y.pdf",
-      "title": "Potential of Double-Gyroid-TPnS structures for SMART reactor applications",
-      "summary": "SMART reactors aim to control flow conditions through their internal geometry rather than through external actuation. Double-Gyroid-TPnS structures consist of two interpenetrating but non-contacting Gyroid networks, one of which is fixed while the other remains movable after manufacturing. Changing the relative position of the two networks alters the internal flow paths and therefore offers a route towards in-operando manipulation of flow conditions. Realizing such nested architectures by Laser Powder Bed Fusion (PBF-LB/M) is demanding, because narrow internal gaps, curved and partially unsupp",
-      "authors": [
-        "S. Acikgoz",
-        "Christoph Wigger",
-        "Maria Isabelle Maiwald",
-        "Christian Weiland",
-        "Ingomar Kelbassa",
-        "Michael Schlüter",
-        "Dirk Herzog"
       ],
       "published": "2026-12-08",
       "primary_category": "openalex",
