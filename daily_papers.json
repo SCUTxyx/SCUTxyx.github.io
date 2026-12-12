@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 06:50 UTC",
+  "generated_at": "2026-12-12 10:22 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -8,29 +8,6 @@
   ],
   "count": 24,
   "papers": [
-    {
-      "id": "W7106825805",
-      "url": "https://doi.org/10.21105/joss.08636",
-      "pdf": "https://joss.theoj.org/papers/10.21105/joss.08636.pdf",
-      "title": "Kleinkram: Open Robotic Data Management",
-      "summary": "Data is key to advancing robotic perception, navigation, locomotion, and reasoning. However, managing diverse robotic datasets presents unique challenges, including scalability, quality assurance, and seamless integration into diverse workflows. To address this gap, we introduce Kleinkram, a free and open-source data management system tailored for robotics research. Kleinkram enables efficient storage, indexing, and sharing of datasets, from small experiments to large-scale collections. It supports essential workflows like validation, curation, and benchmarking via customizable compute actions",
-      "authors": [
-        "Cyrill Püntener",
-        "Johann Schwabe",
-        "Dominique Garmier",
-        "Jonas Frey",
-        "Marco Hutter"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 12.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 3.0
-    },
     {
       "id": "W7225031229",
       "url": "https://doi.org/10.17034/35267512",
@@ -51,28 +28,6 @@
       "trending": 1.5
     },
     {
-      "id": "W4403661724",
-      "url": "https://doi.org/10.1177/21695172261511929",
-      "pdf": "https://arxiv.org/pdf/2409.08420",
-      "title": "Baloo: A Large-Scale Hybrid Soft Robotic Torso for Whole-Arm Manipulation",
-      "summary": "Soft robotic actuators can simplify the design of controllers and contact requirements when operating in contact-rich environments. Importantly, their passive compliance fundamentally alters contact mechanics by smoothing impacts and distributing forces over large areas. By integrating soft actuators, we can perform high-impact, dynamic, and contact-rich tasks that are challenging or impossible for traditional rigid robots. To explore the benefits of passive structural compliance and utilize it effectively, we present a prototype robotic torso named Baloo. Baloo's hybrid soft-rigid design inco",
-      "authors": [
-        "Curtis C. Johnson",
-        "Andrew Clawson",
-        "Reed Laker",
-        "Marc D. Killpack"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 9.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
       "id": "W4417271282",
       "url": "https://doi.org/10.1007/s10846-026-02433-6",
       "pdf": "https://doi.org/10.1007/s10846-026-02433-6",
@@ -85,27 +40,6 @@
         "Rodrigo da Silva Guerra",
         "Emanuel da Silva Diaz Estrada",
         "Paulo Drews"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 9.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7214088118",
-      "url": "https://doi.org/10.1002/aisy.70679",
-      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/aisy.70679",
-      "title": "Effects of Biomimetic Fingertip Design on Vibrotactile Transparency of Remote Texture Sensing",
-      "summary": "High‐fidelity tactile feedback is essential for robotic teleoperation, enabling precise manipulation and critical decision‐making. While biomimetic fingertip sensors can capture surface‐texture features, how their design shapes the vibrotactile transparency of rendered feedback remains poorly understood. This paper presents a biomimetic fingertip replicating the human finger’s multilayer mechanical gradient and fingerprint morphology, with an embedded high‐sensitivity inertial measurement unit capturing texture‐induced vibrations for remote vibrotactile rendering. Three variants are compared w",
-      "authors": [
-        "Shuang Yang",
-        "Fuyuan Liu",
-        "Yitian Shao"
       ],
       "published": "2026-12-09",
       "primary_category": "openalex",
@@ -164,137 +98,22 @@
       "trending": 1.5
     },
     {
-      "id": "W4410942897",
-      "url": "https://doi.org/10.1021/acsami.6c12528",
-      "pdf": "https://doi.org/10.2139/ssrn.5279444",
-      "title": "Fully Hydrogel-Based Triboelectric Nanogenerators with a Patterned Active Layer and Conductive Hydrogel Electrodes",
-      "summary": "In the search for flexible electronics for applications in medicine, wearables, and robotics, triboelectric nanogenerators (TENGs) stand out for their ability to generate energy through friction. Hydrogel-based TENGs are especially promising, as they can adapt to irregular surfaces and body motion, and allow easy patterning, which are important parameters when used as active materials in TENGs. Moreover, they can be electrically conductive, which is essential when employed as electrodes. This work develops patterned hydrogel-based TENGs using polyacrylamide (PAM) as a tribopositive layer and a",
+      "id": "W7250338227",
+      "url": "https://doi.org/10.5281/zenodo.25102720",
+      "pdf": "https://doi.org/10.5281/zenodo.25102720",
+      "title": "Attack Search Is Part of the Measurement: artifact for \"A Batched Bandit's Stale Exploration Bonus Can Inflate Apparent Robustness\"",
+      "summary": "Code, frozen result records and analysis scripts for the finding that a coarse block-level UCB location sampler can lower measured attack success relative to a matched uniform sampler, and that the deficit is principally an artefact of the exploration bonus being frozen across a candidate batch rather than a property of the sampler itself. Visit counts and rewards update only after a whole candidate batch is evaluated, so the UCB1 bonus cannot move inside a batch and the ranking it induces is stale. A virtual-visit control, identical in blocks and reward but decaying the bonus within a batch, ",
       "authors": [
-        "Raúl Torre San Emeterio",
-        "Ane García-García",
-        "Estíbaliz Hernáez-Laviña",
-        "Inari Badillo",
-        "José Luis Vilas‐Vilela",
-        "Leyre Pérez‐Álvarez",
-        "Ana Catarina Lopes"
+        "Aviral Garg"
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-12",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7162479339",
-      "url": "https://openalex.org/W7162479339",
-      "pdf": "https://hal.science/hal-05629540v2/file/main_arxiv_small.pdf",
-      "title": "Unbiased First-Order Randomized Smoothing for Differentiable Simulators",
-      "summary": "Computing informative gradients through nonsmooth physical models-such as those involving hard contact or bouncing-is a cornerstone challenge in robotics and machine learning. Randomized smoothing offers a principled way to obtain well-behaved surrogate gradients, yet standard first-order estimators of these smoothed gradients are biased whenever the underlying function is discontinuous. In this work, we show that this bias arises from neglected discontinuity contributions and derive a corrected first-order formula that eliminates it. When the discontinuity structure is known, we exploit it to",
-      "authors": [
-        "Mathis Scheffler",
-        "Wilson Jallet",
-        "Cordelia Schmid",
-        "Justin Carpentier"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7203906699",
-      "url": "https://doi.org/10.1007/978-3-032-46361-6_23",
-      "pdf": "https://arxiv.org/pdf/2608.19968",
-      "title": "PVRA: A Pointwise Key-Point Voting Framework for Robotic Assembly",
-      "summary": "",
-      "authors": [
-        "Kulunu Samarawickrama",
-        "Roel Pieters"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7208811362",
-      "url": "https://doi.org/10.1007/978-3-032-46361-6_11",
-      "pdf": "https://arxiv.org/pdf/2609.05593",
-      "title": "Adaptive Cost-Sensitive Machine Learning for Autonomous Robot Navigation Failure Prediction: When Not all Errors Are Equal",
-      "summary": "",
-      "authors": [
-        "Rifa Ferzana"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7236411962",
-      "url": "https://doi.org/10.1039/d6tb02584f",
-      "pdf": "",
-      "title": "Microfluidic fabrication of magnetic chain-structured hydrogel microrobots and their magnetically responsive locomotion",
-      "summary": "To investigate the structural design and magnetically driven motion control of magnetic hydrogel microrobots, an external-field-coupled microfluidic in situ fabrication strategy was developed. This approach integrates coaxial microfluidic droplet generation, in situ Ca2+-mediated crosslinking, and alignment under a static magnetic field to fabricate alginate hydrogel microrobots containing continuous internal magnetic-chain structures, denoted MCSMs. The resulting microrobots exhibited controllable diameters ranging from 220 to 450 µm and pH-responsive structural evolution. The internally alig",
-      "authors": [
-        "Haipeng Chen",
-        "Chenguang Zhao",
-        "Li Ma"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242192563",
-      "url": "https://doi.org/10.1039/d6ra07549e",
-      "pdf": "https://pubs.rsc.org/ra/article-pdf/doi/10.1039/d6ra07549e/15184511/d6ra07549e.pdf",
-      "title": "Biofilm-responsive micro- and nanorobotic therapeutics: from active penetration to closed-loop precision eradication",
-      "summary": "Biofilm-associated infections remain a major clinical challenge due to the protective extracellular polymeric substance (EPS) matrix, which limits antimicrobial penetration, supports bacterial persistence, and promotes antimicrobial resistance. Conventional therapies, including systemic antibiotics, antiseptics, and mechanical debridement, are often insufficient for eradicating mature biofilms, particularly in confined anatomical sites and on implanted medical devices. Micro- and nanorobotics (MNRs) technologies have emerged as a promising strategy for precision biofilm management by integrati",
-      "authors": [
-        "Mahdieh Momtaz",
-        "Fatemeh Momtaz",
-        "Hamid Asadi Dereshgi",
-        "Meenakshi R. Venkateswaran",
-        "Necla Yücel Ayten",
-        "Atefeh Zarepour",
-        "Arezoo Khosravi",
-        "Siavash Iravani",
-        "Ali Zarrabi"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
@@ -349,66 +168,42 @@
       "trending": 0.0
     },
     {
-      "id": "W4417449900",
-      "url": "https://doi.org/10.1038/s41597-026-08776-x",
-      "pdf": "https://www.nature.com/articles/s41597-026-08776-x_reference.pdf",
-      "title": "A Dataset of Human Sperm Microscopy Videos for Detection, Tracking, and Motility Parameter Analysis",
-      "summary": "We present HSMV, a dataset of H uman S perm M icroscopy V ideos acquired using two imaging systems. These were (i) a commercial Computer-Assisted Semen Analysis (CASA) system, and (ii) an optical microscope. The dataset contains samples from 51 healthy male participants and includes 3,161 video clips (approximately 26 hours of imagery). A subset of the clips from both systems was manually annotated with bounding boxes around each visible sperm head, linked across frames into trajectories, thereby establishing ground truth for detection, tracking, and motility analysis. Specifically, 14 CASA cl",
-      "authors": [
-        "Atilla Sivri",
-        "Jiwon Choi",
-        "Justin Bopp",
-        "Albert Anouna",
-        "Matthew David VerMilyea",
-        "Gustave Alkhoury",
-        "Omer Onder Hocaoglu",
-        "Moshe Kam",
-        "Ludvik Alkhoury"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7128544763",
-      "url": "https://doi.org/10.1007/s00603-026-06119-1",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/s00603-026-06119-1.pdf",
-      "title": "Automated Rock Joint Trace Mapping Using a Supervised Learning Model Trained on Synthetic Data Generated by Parametric Modelling",
-      "summary": "This paper presents a geology-driven synthetic learning framework for automated rock joint trace mapping from images. The approach combines geological modelling, synthetic data generation and supervised image segmentation to address limited real data and class imbalance. Discrete Fracture Network (DFN) models are used to generate synthetic jointed rock images at field-relevant scales via parametric modelling, preserving joint persistence, connectivity and node-type distributions. Segmentation models are then trained using mixed training and pretraining followed by fine-tuning on real images. T",
-      "authors": [
-        "Jessica Ka Yi Chiu",
-        "Tom F. Hansen",
-        "Eivind Magnus Paulsen",
-        "Ole J. Mengshoel"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242589678",
-      "url": "https://doi.org/10.65233/wxfk9004",
+      "id": "W7250335582",
+      "url": "https://doi.org/10.59646/915",
       "pdf": "",
-      "title": "Teaching Toward Slow Hope: Place-Based Learning in College and Beyond: An Interview with Douglas Haynes",
-      "summary": "In fall 2026, the Rust Belt Lab team sat down with Douglas Haynes, professor of English at University of Wisconsin-Oshkosh and author of Teaching Toward Slow Hope: Place-Based Learning in College and Beyond (Johns Hopkins University Press, 2026). We discussed his new book and what role the region played in his decision to examine place-based learning. Haynes identifies four facets of “slow hope”: deep listening, reciprocity, collaboration, and embodied learning. He shared how he sees students reconnect to both place and purpose through these practices. As we ended our conversation, we were rem",
+      "title": "Artificial Intelligence from Mathematical Foundations to Intelligent Systems: A Textbook of Principles, Algorithms and Practice for Engineering Learners",
+      "summary": "Artificial intelligence has moved from the research laboratory to the classroom, the clinic, the farm and the smartphone within a single generation of students. A learner who wishes to understand it today meets two difficulties at once. The first is breadth: search, logic, probability, statistical learning, neural networks, language models and the ethics of deployment all belong to the subject. The second is depth: each of these topics hides mathematics and design decisions that are skipped by short tutorials. This book is written to help the student cross both difficulties patiently and in th",
       "authors": [
-        "Katharine Trostel",
-        "Hayley Verdi",
-        "Valentino L. Zullo"
+        "Amitava Podder",
+        "Surath Roy"
       ],
       "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 1.0
+    },
+    {
+      "id": "W7248808590",
+      "url": "https://doi.org/10.1007/978-3-032-46361-6_35",
+      "pdf": "",
+      "title": "ÆSIR: Hierarchical Multi-agent Reinforcement Learning for Rescue Robot Control in Simulated RoboCup-Inspired Arenas",
+      "summary": "",
+      "authors": [
+        "A. G. Mata",
+        "Sergio Alejandro Mondragón Ortíz",
+        "Eduardo Didier Aguilar Álvarez",
+        "Ruy Eduardo Rodríguez Ayala",
+        "Odín Francisco Haro Valdés",
+        "Moisés Eduardo Rivera Flores",
+        "Nezih Nieto",
+        "Luis Alberto Muñoz Ubando"
+      ],
+      "published": "2026-12-09",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -419,34 +214,34 @@
       "trending": 0.0
     },
     {
-      "id": "W7242624063",
-      "url": "https://doi.org/10.65233/tdxy5299",
-      "pdf": "https://esmis.nal.usda.gov/sites/default/release-files/795784/mkpr0226.pdf",
-      "title": "Designing with Decay",
-      "summary": "Interior designers, as key material specifiers, have the responsibility to either support the status quo or to reimagine how we perceive, select, and design with materials. The three-pronged call-to-action driving the urgent need and opportunity for regenerative material solutions in the built environment includes (1) an abundance of toxic materials impacting human health, (2) heavy reliance on high embodied carbon building materials, and (3) staggering annual food waste in the United States. With very few nontoxic, circular, and biobased materials available on the market, it is challenging to",
+      "id": "W7248812655",
+      "url": "https://doi.org/10.25394/pgs.35233696",
+      "pdf": "https://doi.org/10.25394/pgs.35233696",
+      "title": "Towards Reliable Lifelong Learning in Language Models and Agents",
+      "summary": "Language models and agents encounter data, feedback, and task histories that can improve their future behavior. The usefulness of these materials depends on what the current system can learn from them and how the resulting changes are carried forward. A difficult example can contain unstructured noise, an observed complaint can lack a preferred answer, and an extracted lesson can weaken later performance. This dissertation develops methods towards reliable lifelong learning through four complementary research directions: learning from internal model signals, reasoning structure, real-world use",
       "authors": [
-        "Britta Bielak"
+        "Yifan Wang"
       ],
-      "published": "2026-12-12",
+      "published": "2026-12-09",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
       "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "pick": "AI & LLM",
+      "pick_emoji": "✨",
       "trending": 0.0
     },
     {
-      "id": "W7242650537",
-      "url": "https://doi.org/10.65233/rsia6921",
-      "pdf": "https://www.ias.edu/sites/default/files/sss/pdfs/Crisis-and-Critique-2018-19/hooks_choosing_the_margins.pdf",
-      "title": "Walking and the Work of Noticing: Sensory Pedagogy, Place, and Community",
-      "summary": "Set within a community-engaged college course on food systems at Case Western Reserve University in Cleveland, Ohio, this article considers how the deliberate, self-reflective work of noticing through a semester-long practice of walking, silence, and reflective writing can deepen students' relationships with surrounding human communities and ecologies. As universities increasingly turn toward technological mediation within efficiency-driven models of education, preserving curricular spaces that slow us down, suspend immediate interpretation and problem-solving, and make room for embodied encou",
+      "id": "W7248837684",
+      "url": "https://doi.org/10.5281/zenodo.24988844",
+      "pdf": "https://doi.org/10.5281/zenodo.24988844",
+      "title": "twin-cr: a batched Cosserat-rod platform for modelling, learning, planning and controlling continuum robots",
+      "summary": "Open-source Python platform for continuum robots: geometrically exact Cosserat rod models of concentric tube, tendon-driven and concentric push-pull robots solved in batches, learned shape models, sampling-based planning checked by the physical model, closed-loop tip control, reinforcement learning environments, simulated sensing, a ROS 2 bridge and visualisation, behind one common robot interface. Install: pip install twin-cr. Version 0.4.0 adds point forces along the robot in the Cosserat solvers, root shortcuts (twincr.TDCR, twincr.CPPR, …), deprecation tools, and stability guarantees for t",
       "authors": [
-        "Nárcisz Fejes"
+        "Clément Beitone"
       ],
-      "published": "2026-12-12",
+      "published": "2026-12-09",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -454,6 +249,27 @@
       "score": 3.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7163919087",
+      "url": "https://doi.org/10.5281/zenodo.20588854",
+      "pdf": "https://doi.org/10.5281/zenodo.20588854",
+      "title": "Drone-Based Visible-Thermal Fusion Image Dataset for Wildlife Species Detection at Baluran National Park, Indonesia",
+      "summary": "This dataset is associated with the study: \"First use of visible-thermal fusion network approach for robust species monitoring in the tropics\".A total of 797 fused visible-thermal drone images were collected at Baluran National Park, East Java, Indonesia. The park is a tropical savanna ecosystem and a key conservation area for several protected and near-threatened species in Java.All images provided in this dataset are fusion outputs — composite images combining visible (RGB) and thermal infrared information — and were used directly as input for deep learning-based species detection models Dat",
+      "authors": [
+        "Dede Aulia Rahman",
+        "Toto Haryanto",
+        "Christiawan Eko Saputro"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
       "trending": 0.0
     },
     {
@@ -477,75 +293,232 @@
       "trending": 0.0
     },
     {
-      "id": "W7123352719",
-      "url": "https://doi.org/10.1016/j.ergon.2026.104111",
-      "pdf": "https://doi.org/10.2139/ssrn.6048919",
-      "title": "Assessing cognitive workload in collaborative assembly tasks: Comparing Human-Human vs. teleoperator-Robot-Human collaboration",
+      "id": "W7250329344",
+      "url": "https://doi.org/10.2991/978-94-6239-903-7_21",
+      "pdf": "https://doi.org/10.2991/978-94-6239-903-7_21",
+      "title": "Thermal Image-Based Fault Detection in Induction Motors Under Limited Data Conditions",
       "summary": "",
       "authors": [
-        "Sakshi Taori",
-        "Sunwook Kim",
-        "Sol Ie Lim"
+        "Mohammad Fazail Bangash",
+        "Intesar Alam",
+        "Sulait bin Saqlain",
+        "Arsalan Arif",
+        "Syed Murawat Abbas Naqvi"
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-12",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
       "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
       "trending": 0.0
     },
     {
-      "id": "W7125220609",
-      "url": "https://doi.org/10.1002/adrr.70210",
-      "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/adrr.70210",
-      "title": "Highly Deformable Proprioceptive Membrane for Real‐Time Three‐Dimensional Shape Reconstruction",
-      "summary": "Reconstructing the three‐dimensional (3D) geometry of surfaces is essential for robot perception and physical interaction. Vision‐based approaches reconstruct surfaces at high resolution from an external viewpoint but often require a clear line of sight. A conformable membrane that reconstructs its own deformation offers a complementary route. Based on optical waveguide shape sensing, this work presents a stretchable proprioceptive silicone membrane that reconstructs localized contact and in‐plane stretching under large deformation. The membrane integrates edge‐mounted light‐emitting diodes (L",
+      "id": "W7250336860",
+      "url": "https://doi.org/10.1038/s41598-026-83374-w",
+      "pdf": "https://doi.org/10.1038/s41598-026-83374-w",
+      "title": "Design and analysis of runtime-reconfigurable approximate multipliers with carry-suppressed and adaptive error compensation for energy-efficient image processing",
+      "summary": "Approximate multipliers are vital mathematical components for energy-constrained digital signal processing and error-resilient vision systems where hardware efficiency takes precedence over absolute numerical precision. However, conventional approximate multipliers typically exhibit static approximation characteristics, lack runtime adaptability, and suffer from high carry-propagation delays in their reduction stages. In this paper, we present the design, mathematical modeling, and hardware characterization of a family of runtime-reconfigurable approximate multipliers featuring carry-suppresse",
       "authors": [
-        "Guanyu Xu",
-        "Jiaqi Wang",
-        "Dezhong Tong",
-        "Xiaonan Huang"
+        "Vishnu Tammineni",
+        "M.V.H. Bhaskara Murthy",
+        "Shubhankar Majumdar",
+        "Ashim Kumar Biswas",
+        "Prabir Saha",
+        "Soumya Sundar Pattanayak"
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-12",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
       "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
       "trending": 0.0
     },
     {
-      "id": "W7128483252",
-      "url": "https://doi.org/10.1038/s41592-026-03312-6",
-      "pdf": "https://www.researchsquare.com/article/rs-8617009/latest.pdf",
-      "title": "Embodied intelligence enables agentic automation in microscopy",
-      "summary": "Microscopy has fundamentally transformed our understanding of life; however, despite relentless technological iteration, its underlying operational paradigm remains strikingly static. Current instruments persist as passive data collectors, rigidly executing predefined commands while remaining blind to the stochastic and dynamic nature of biological systems. This reliance on passive observation creates a semantic gap between high-level scientific inquiry and physical execution, limiting the generalizability in adapting to uncertain tasks or dynamic biological events. To bridge this gap, we pres",
+      "id": "W7250340220",
+      "url": "https://doi.org/10.34096/esnoa.n29.17937",
+      "pdf": "https://doi.org/10.34096/esnoa.n29.17937",
+      "title": "La religiosidad andina en foco: Una aproximación a los repertorios visuales mediáticos de la danza del Suri en la peregrinación de la Virgen y el Señor del Milagro de Salta, Argentina",
+      "summary": "The aim of this work is to map how visual repertoires, particularly photographic ones, are constructed regarding the Suri dance within the context of the Puna pilgrimage in Salta, Argentina. From this, it analyzes how certain identities and territorialities are made visible in a practice that forms part of the Andean religiosity. Regarding the spaces of circulation/display, the selected images were published in the newspaper El Tribuno de Salta during the month of September between 2014, 2017, and 2023. The theoretical and methodological approach incorporates contributions from visual, cultura",
       "authors": [
-        "Gang Huang",
-        "Zhengyang Zhang",
-        "Songlin Zhuang",
-        "Xinghu Yu",
-        "Yinyin Wu",
-        "Zhan Li",
-        "Zhitai Liu",
-        "Zhihui Lü",
-        "Mingsi Tong",
-        "Li Zhang",
-        "L. Zhang"
+        "Daniela Nava Le Favi"
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-12",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
       "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250342961",
+      "url": "https://doi.org/10.2991/978-94-6239-901-3_42",
+      "pdf": "https://doi.org/10.2991/978-94-6239-901-3_42",
+      "title": "AI-Based Forensic Detection of Manipulated Medical Images for Ensuring Healthcare Data Integrity",
+      "summary": "",
+      "authors": [
+        "Deepika Sharma",
+        "Narayan Sharma",
+        "Rashmi"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250361780",
+      "url": "https://doi.org/10.1007/979-8-8688-3332-8_1",
+      "pdf": "",
+      "title": "What the Heck Is Generative AI?",
+      "summary": "Prior to November 30, 2022, we were all quite content to use Google to research articles, write emails and proposals, design images in Photoshop, shoot video, and do all of the stuff we normally would do with our phones, tablets, and computers. On November 30, ChatGPT was released, and it seemed we no longer had to do all of that. The AI revolution was upon us, and in many respects, we are still learning to adjust to a world where Artificial Intelligence is embedded in our personal and professional lives.",
+      "authors": [
+        "Tom Green",
+        "Scott Fegette"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250370048",
+      "url": "https://doi.org/10.1007/978-3-031-55748-4_328",
+      "pdf": "",
+      "title": "Iconic Images and the Visual Memory of Conflicts",
+      "summary": "",
+      "authors": [
+        "Marco Solaroli"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250372669",
+      "url": "https://doi.org/10.48175/ijarsct-41779",
+      "pdf": "https://doi.org/10.48175/ijarsct-41779",
+      "title": "AI-Based Waste Segregation System Using ESP32 and Computer Vision",
+      "summary": "The rapid growth of electronic devices has increased electronic waste (e-waste) containing resistors, capacitors, batteries, integrated circuits and other parts that need careful separation for recycling. Manual segregation is slow, labour-intensive and prone to error, and incorrect handling of batteries creates safety risks. This paper presents an AI-based prototype that automatically identifies and sorts selected electronic components using computer vision, a conveyor belt and an embedded controller. A USB camera connected to a laptop captures component images, and a Python-based AI model cl",
+      "authors": [
+        "Swamini Karpe Dhanashri Thote",
+        "Shruti Jadhav Triveni Ghadge"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250256017",
+      "url": "https://doi.org/10.63822/fy9xks36",
+      "pdf": "https://indojurnal.com/index.php/jiemi/article/download/6000/5116",
+      "title": "Pengaruh Self Reward dan Penggunaan Media Sosial terhadap Pengelolaan Keuangan Mahasiswa Generasi Z Universitas Pamulang",
+      "summary": "Penelitian ini bertujuan untuk mengetahui pengaruh self reward dan penggunaan media sosial terhadap pengelolaan keuangan mahasiswa Generasi Z Universitas Pamulang, baik secara parsial maupun simultan. Penelitian menggunakan pendekatan kuantitatif dengan metode asosiatif. Data primer diperoleh melalui kuesioner dari 53 responden yang dipilih dengan teknik purposive sampling, lalu dianalisis menggunakan regresi linear berganda dengan bantuan IBM SPSS. Self reward berpengaruh positif dan signifikan terhadap pengelolaan keuangan (t = 2,071; Sig. = 0,044), sedangkan penggunaan media sosial tidak be",
+      "authors": [
+        "Febba Nabilla Sukma",
+        "Nabila Aulia Syahara",
+        "Selly Aninndya Putri"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250259280",
+      "url": "https://doi.org/10.5861/ijrse.2026.26131",
+      "pdf": "https://consortiacademia.org/wp-content/uploads/2025/v15i27/26131_final.pdf",
+      "title": "Teacher preparedness and its impact on the academic performance of learners with special educational needs (LSENs)",
+      "summary": "The growing global emphasis on inclusive education has foregrounded teacher preparedness as both a policy obligation and a classroom-level reality. This study examined the level of teacher preparedness and its relationship to the academic performance of Learners with Special Educational Needs (LSENs) at Matab-ang Elementary School during School Year 2025–2026. Employing a quantitative, descriptive-correlational design grounded in a positivist epistemology, ten purposively selected teachers participated through a structured survey questionnaire adapted from Du Plessis’s (2020) Context-Conscious",
+      "authors": [
+        "Jinky E. Gines",
+        "Janine Joy L. Tenerife-Cañete"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250354072",
+      "url": "https://doi.org/10.1007/978-3-032-46902-1_45",
+      "pdf": "",
+      "title": "Agent-Centric Analysis of Role Specialization and Cooperative Behavior in Multi-agent Reinforcement Learning",
+      "summary": "",
+      "authors": [
+        "博喜 桑野",
+        "Masayuki Tanaka",
+        "Takako Yoshida"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250359577",
+      "url": "https://doi.org/10.1007/978-3-032-46902-1_42",
+      "pdf": "",
+      "title": "A Self-Play Deep Reinforcement Learning Framework for Negotiation Agents",
+      "summary": "",
+      "authors": [
+        "Yuma Fukutoku",
+        "Ryota Arakawa",
+        "Katsuhide Fujita"
+      ],
+      "published": "2026-12-12",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     }
   ]
