@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 10:22 UTC",
+  "generated_at": "2026-12-13 05:26 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -9,39 +9,50 @@
   "count": 24,
   "papers": [
     {
-      "id": "W7225031229",
-      "url": "https://doi.org/10.17034/35267512",
-      "pdf": "https://doi.org/10.17034/35267512",
-      "title": "Resilient risk-aware autonomy for unmanned autonomous vehicles",
-      "summary": "Autonomous navigation for unmanned ground vehicles (UGVs) is a fundamental capability underpinning applications such as logistics, search and rescue, environmental monitoring, and service robotics. Although deep reinforcement learning (DRL) enables robots to learn navigation policies from sensory observations, reliable deployment remains challenging due to perception uncertainty, the absence of safety guarantees, limited adaptability in dynamic environments, and the simulation-to-real (sim-to-real) gap. This thesis, entitled *Resilient Risk-Aware Autonomy for Unmanned Autonomous Vehicles*, add",
+      "id": "W7250199042",
+      "url": "https://doi.org/10.1038/s41746-026-03490-9",
+      "pdf": "https://doi.org/10.1038/s41746-026-03490-9",
+      "title": "RL-HFRx: clinical patient-specific heart failure medication guidance by EHR data-driven and expertise-embedded offline RL algorithm",
+      "summary": "Uncertainty in the risk-benefit assessment of guideline-directed medical therapy (GDMT) for heart failure impedes their clinical effectiveness—a challenge particularly pronounced in China. In this study, we aim to leverage large-scale electronic health record (EHR) data via offline deep reinforcement learning (DRL) for providing patient-specific guidance in heart failure GDMT medication. We first frame clinical decision-making as a partially observed Markov decision process (POMDP). We then develop RL-HFRx, an expertise-embedded, non-parametric offline RL algorithm, to derive optimal patient-s",
       "authors": [
-        "Kabirat Olayemi"
+        "Yao Yao",
+        "Yu Lao",
+        "Weibin Cheng",
+        "Hao Ren",
+        "Yu Sun",
+        "Wuqi Chen",
+        "Hengliang Yi",
+        "Li Luo",
+        "Juhong Zhang",
+        "Yongwang Fan",
+        "Sen Chen",
+        "Jia Mei",
+        "Yanjun Chen",
+        "Qingpeng Zhang",
+        "Wen Jin"
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 12.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.5
+      "score": 10.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
     },
     {
-      "id": "W4417271282",
-      "url": "https://doi.org/10.1007/s10846-026-02433-6",
-      "pdf": "https://doi.org/10.1007/s10846-026-02433-6",
-      "title": "Path Following of Mobile Robots: Teach and Repeat-Based and Learning-Based Methods",
-      "summary": "Navigation of service robots is a relevant research field in mobile robotics. This field opens up the study of robots following paths of autonomous way. This article analyzes path-following techniques. Firstly, a teach and repeat (T&R) method is proposed, utilizing the representation of the taught paths via Bézier curves. For each trajectory, three experiments were conducted using a real differential mobile robot. More specifically, the user must generate possible paths by teleoperation for the system to be capable of autonomously repeating the trajectories. Experimental results show that the ",
+      "id": "W7163997984",
+      "url": "https://doi.org/10.1145/3801927.3858649",
+      "pdf": "https://doi.org/10.1145/3801927.3858649",
+      "title": "Harness Engineering for Physical AI: Robot Middleware Is the Harness Layer",
+      "summary": "Robot middleware faces a new role in the era of Physical AI. Learned policies, planners, and vision-language-action (VLA) models now enter deployed robots as causal participants on the control path, but the layer that integrates them with timing, scheduling, and network guarantees has not been named. Recent language-agent work has begun to name this layer, the harness, the external system that mediates tools, manages state, bounds resources, and records execution. This paper proposes that robot middleware is that harness. A Physical AI harness must mediate at control, computing, and communicat",
       "authors": [
-        "Jardel D. S. Dyonisio",
-        "Stephanie L. Brião",
-        "Eduardo L. Silva",
-        "Rodrigo da Silva Guerra",
-        "Emanuel da Silva Diaz Estrada",
-        "Paulo Drews"
+        "Sanghoon Lee",
+        "Jiyeong Chae",
+        "Kyung‐Joon Park"
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-13",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -49,64 +60,372 @@
       "score": 9.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
-      "trending": 0.0
+      "trending": 3.0
     },
     {
-      "id": "W7247630951",
-      "url": "https://doi.org/10.1108/ec-02-2026-0331",
-      "pdf": "",
-      "title": "Reinforcement learning-based multi-objective optimization of locally laser shock-peened thin-walled tubes",
-      "summary": "Purpose This study aims to improve the crashworthiness optimization of foam-filled locally laser shock-peened thin-walled tubes (LSPTs) by balancing specific energy absorption (SEA) and peak crushing force (PCF). Design/methodology/approach A reinforcement learning-based multi-objective whale optimization algorithm (RL-MOWOA) is proposed. The algorithm integrates a Q-learning-based adaptive strategy selection mechanism to dynamically regulate different search behaviors during the evolutionary process, thereby improving the balance between global exploration and local exploitation. Based on fin",
+      "id": "W7164363337",
+      "url": "https://doi.org/10.24868/11369",
+      "pdf": "https://arxiv.org/pdf/2606.12349",
+      "title": "Traceable Virtual Sea Trials in the Marine Robotics Unity Simulator for Manoeuvring Assessment of Unmanned Surface Vehicles",
+      "summary": "Accurate identification of hydrodynamic derivatives is essential for precise control and autonomous navigation of Unmanned Surface Vehicles (USVs). However, acquiring high-fidelity manoeuvring data from physical sea trials is often constrained by cost, safety, and environmental disturbances. Standard manoeuvring trials, particularly Turning Circle (TC) and Zig-Zag (ZZ), remain fundamental to IMO and ITTC assessment procedures because they provide comparable performance metrics reflective of underlying hydrodynamic behaviour. This paper extends the open-source Marine Robotics Unity Simulator (M",
       "authors": [
-        "Yong Xiao",
-        "Tao Wang",
-        "YiHang Shi",
-        "Xin Wang",
-        "郑成加"
+        "Paria Rezayan"
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 7.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7249390628",
-      "url": "https://doi.org/10.5281/zenodo.24991737",
-      "pdf": "https://doi.org/10.5281/zenodo.24991737",
-      "title": "Varimetric: code, instances, trained models and results for Risk-Sensitive Deep RL for Adaptive Naval Spare Parts Replenishment (CVaR-PPO under Weibull-NHPP demand)",
-      "summary": "Code (MIT), problem instances, 360 trained CVaR-PPO models and evaluation results (CC BY 4.0) supporting the paper 'Risk-Sensitive Deep Reinforcement Learning for Adaptive Naval Spare Parts Replenishment: A CVaR-PPO Approach under Weibull-NHPP Demand'. Includes the reference and conditioned rolling-horizon MILP benchmarks, the oracle MILP, and scripts to reproduce every table and figure.",
-      "authors": [
-        "Conrado Augusto Serna-Urán",
-        "Julian Andres Zapata-cortes",
-        "Juan Carlos Manga Cadena",
-        "Laura Valentina Paredes Meza",
-        "Joan Martín Suárez Loaiza"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 7.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
       "trending": 1.5
     },
     {
-      "id": "W7250338227",
-      "url": "https://doi.org/10.5281/zenodo.25102720",
-      "pdf": "https://doi.org/10.5281/zenodo.25102720",
-      "title": "Attack Search Is Part of the Measurement: artifact for \"A Batched Bandit's Stale Exploration Bonus Can Inflate Apparent Robustness\"",
-      "summary": "Code, frozen result records and analysis scripts for the finding that a coarse block-level UCB location sampler can lower measured attack success relative to a matched uniform sampler, and that the deficit is principally an artefact of the exploration bonus being frozen across a candidate batch rather than a property of the sampler itself. Visit counts and rewards update only after a whole candidate batch is evaluated, so the UCB1 bonus cannot move inside a batch and the ranking it induces is stale. A virtual-visit control, identical in blocks and reward but decaying the bonus within a batch, ",
+      "id": "W7249543128",
+      "url": "https://doi.org/10.5302/j.icros.2026.26.0269",
+      "pdf": "",
+      "title": "Improvement of Sim-to-real Accuracy Through Dynamics Parameter Tuning in Reinforcement Learning-based Mapless Navigation",
+      "summary": "In real-world deployment of reinforcement learning-based autonomous mobile robots, dynamic discrepancies between simulation and reality are a major cause of performance degradation. This paper investigates how parameter tuning of dynamics simulation alleviates the sim-to-real trajectory gap for a light detection and ranging (LiDAR)-based mapless navigation using reinforcement learning policy. Wheel torque and angular velocity data from an actual robot under six load conditions were used to tune friction and suspension parameters of the Isaac Sim model. With the tuned parameters, a correlation ",
       "authors": [
-        "Aviral Garg"
+        "Hyeon-Yeong Ju",
+        "Jeonghyeon Kim",
+        "Shin-Suk Park"
       ],
-      "published": "2026-12-12",
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7241958228",
+      "url": "https://doi.org/10.1145/3801927.3858653",
+      "pdf": "https://doi.org/10.1145/3801927.3858653",
+      "title": "What Memory Is Worth: Allocating a Shared Budget from RL Reward Curves",
+      "summary": "Resource-constrained devices may co-locate several in-memory stores under a fixed, shared memory budget. Static caps waste idle memory, while demand-proportional allocation does not account for how much each store benefits from additional memory. We investigate whether reward signals from reinforcement-learning (RL) controllers can provide this missing value information. Redis, Valkey, and Dragonfly do not ship with the RL controllers used in this study; we developed and trained a separate controller for each store and added these controllers to our experimental setup. Each controller tunes it",
+      "authors": [
+        "Kemalcan Bora"
+      ],
+      "published": "2026-12-13",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 7.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W4415308990",
+      "url": "https://doi.org/10.1108/ftrob-08-2025-0088",
+      "pdf": "https://arxiv.org/pdf/2507.11623",
+      "title": "Toward a roadmap for climate-relevant robotics research",
+      "summary": "Climate change is one of the defining challenges of the 21st century, and many in the robotics community are looking for ways to contribute. This paper surveys opportunities for climate-relevant robotics research, preparing researchers to identify high-impact opportunities for collaboration between roboticists and experts across climate domains such as energy, the built environment, transportation, industry, land use and Earth sciences. These applications include problems such as building envelope retrofits, energy systems optimization, construction, precision agriculture, autonomous trucking ",
+      "authors": [
+        "Alan Papalia",
+        "Charles Dawson",
+        "Laurentiu L. Anton",
+        "Norhan Magdy Bayomi",
+        "Bianca Champenois",
+        "Jung-Hoon Cho",
+        "Levi Cai",
+        "Joseph DelPreto",
+        "Kristen Edwards",
+        "Bilha-Catherine Githinji",
+        "Cameron Hickert",
+        "Vindula Jayawardana",
+        "Matthew Kramer",
+        "S. Raghavan",
+        "David Russell",
+        "Shide Salimi",
+        "Jingnan Shi",
+        "Soumya Sudhakar",
+        "Yanwei Wang",
+        "Shouyi Wang",
+        "Luca Carlone",
+        "Vijay R. Kumar",
+        "Daniela L. Rus",
+        "John Fernández",
+        "Cathy H. Wu",
+        "George A. Kantor",
+        "Derek J. N. Young",
+        "Hanumant Singh"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7155104265",
+      "url": "https://doi.org/10.1145/3828647.3857293",
+      "pdf": "https://doi.org/10.1145/3828647.3857293",
+      "title": "LatentMimic: Terrain-Adaptive Locomotion via Latent Space Imitation",
+      "summary": "Developing natural and diverse locomotion controllers for quadruped robots that can adapt to complex terrains while preserving motion style remains a significant challenge. Existing imitation-based methods face a fundamental optimization trade-off: strict adherence to motion capture (mocap) references penalizes the geometric deviations required for terrain adaptability, whereas terrain-centric policies often compromise stylistic fidelity. We introduce LatentMimic, a novel locomotion learning framework that. By minimizing the marginal latent divergence between the policy’s state-action distribu",
+      "authors": [
+        "Zhiquan Wang",
+        "Yunyu Liu",
+        "Dipam Patel",
+        "Ayush Kumar",
+        "Aniket Bera",
+        "Bedřich Beneš"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7157222308",
+      "url": "https://doi.org/10.1073/pnas.2614647123",
+      "pdf": "https://www.pnas.org/doi/pdf/10.1073/pnas.2614647123",
+      "title": "Flapping wings amplify pitch stability: Insights from a robotic bird",
+      "summary": "Using a flapping robot in a wind tunnel, we show that flapping faster amplifies existing longitudinal static stability (focusing on the pitch stiffness) and can even make an unstable flier stable. We show that stability for a flapper is not just a function of the static margin, but also the Strouhal number (St). Experimental data from measurements over a wide range of frequencies and wind speeds show good agreement with a quasi-steady blade-element (QSBE) model and a low-order approximation of the QSBE model. The increase in pitch stiffness at higher [Formula: see text] can primarily be explai",
+      "authors": [
+        "Ronan Gissler",
+        "Kenneth Breuer"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7163031027",
+      "url": "https://doi.org/10.1145/3828647.3857287",
+      "pdf": "https://doi.org/10.1145/3828647.3857287",
+      "title": "TokTalk: Embodying Audio-LM via Real-Time 3D Facial Animation",
+      "summary": "Recent advances in Audio-LLMs such as GPT-4o have ushered in an era of conversational interaction with language models. Conversational avatars, however, still feel robotic in conversational flow, in part because traditional speech-to-face models necessitate the sequential generation of audio and then animation, introducing additional latency into the interaction loop. Based on our insight that the audio tokens produced by current Audio-LLMs already carry sufficient information to reconstruct a plausible facial performance, we present TokTalk, a system that drives expressive facial animation di",
+      "authors": [
+        "Qingcheng Zhao",
+        "Yifang Pan",
+        "Karan Singh"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7220832831",
+      "url": "https://doi.org/10.2139/ssrn.7578367",
+      "pdf": "https://arxiv.org/pdf/2612.16436",
+      "title": "ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping",
+      "summary": "",
+      "authors": [
+        "Shayan Ahmadi",
+        "Amir Arsalan Nematollahi",
+        "Mehdi Tale Masouleh",
+        "Ahmad Kalhor"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7225293703",
+      "url": "https://doi.org/10.3390/medicina62122451",
+      "pdf": "https://www.mdpi.com/1648-9144/62/12/2451/pdf",
+      "title": "Thoracic Outlet Syndrome Decompression: Subtype-Specific In-Hospital Outcomes and Robotic Adoption in a US National Inpatient Cohort, 2016–2023",
+      "summary": "Background and Objectives: National comparisons of thoracic outlet syndrome (TOS) decompression by subtype rely mainly on pre-2016 data, and robotic assistance has not been described nationally. We compared in-hospital morbidity and resource use by subtype and described robotic assistance. Materials and Methods: This retrospective cross-sectional study included adult hospitalizations with a TOS-related diagnosis and decompression procedure in the 2016–2023 National Inpatient Sample. Subtypes were assigned from administrative International Classification of Diseases, Tenth Revision (ICD-10) cod",
+      "authors": [
+        "Mohammad Haj Yahya",
+        "Ali Yassin",
+        "Essam Zmero",
+        "Ameer Kashkoush",
+        "Kareem Kashkoush",
+        "Muhanad Musei",
+        "Omre Atamna",
+        "Mohammad Younis",
+        "Thrwat Allawi",
+        "Amr Mansour",
+        "Saleem Samara",
+        "Eyal Behrbalk"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7226001381",
+      "url": "https://doi.org/10.18572/1999-4788-2026-4-11-18",
+      "pdf": "",
+      "title": "On the Issue of the Legal Personality of Artificial Intelligence in Entrepreneurial Relations",
+      "summary": "Today, artificial intelligence (hereinafter referred to as AI) is used in almost every field of business activity: industry, education, trade, robotics, etc. In many foreign countries, AI has already begun to be identified as a separate area of entrepreneurship. Of course, artificial intelligence is used in many business areas and often helps to achieve a new level of quality of goods, works and services. However, AI technology is still in the early stages of being introduced into production, and there are currently legal, institutional, and political constraints in providing comprehensive and",
+      "authors": [
+        "Anatoly Nikolaevich Levushkin"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7236998667",
+      "url": "https://doi.org/10.1145/3828647.3857290",
+      "pdf": "https://doi.org/10.1145/3828647.3857290",
+      "title": "Comparing Five Interaction Configurations for Object Assembly in Virtual Reality: A Within-Subjects Study",
+      "summary": "Virtual reality (VR) requires interaction methods that support both three-dimensional object manipulation and user-interface control. However, comparative evaluations often isolate individual low-level tasks, making it difficult to assess complete interaction workflows. We compare five configurations for UI control and object assembly: Virtual Desktop, Laser Pointer, Touch, Control Wheel, and Speech. In a within-subject study, 25 participants completed the same robot-assembly task with each configuration. We recorded task duration, condition-specific interaction events, misinputs, keyboard act",
+      "authors": [
+        "Peter Tiringer",
+        "Jan Hombeck",
+        "Kai Lawonn"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7237155253",
+      "url": "https://doi.org/10.1145/3828647.3857294",
+      "pdf": "https://doi.org/10.1145/3828647.3857294",
+      "title": "Mocap-Pi: An Open-Source Real-Time Motion Capture System Using Wireless Optical Cameras",
+      "summary": "Optical motion capture is a key enabling technology for virtual and augmented reality, character animation, virtual production, human–computer interaction, and object tracking in medical and robotic applications. However, commercial systems typically rely on proprietary hardware, wired camera infrastructures, and costly multi-camera installations, limiting their accessibility and portability. In this paper, we present Mocap-Pi, a fully open-source framework for real-time optical motion capture built entirely from ultra-low-cost, unsynchronized camera nodes communicating over Wi-Fi. The system ",
+      "authors": [
+        "Andre Mühlenbrock",
+        "Janis Roßkamp",
+        "Gabriel Zachmann"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7239838885",
+      "url": "https://doi.org/10.1088/1361-6501/aec681",
+      "pdf": "https://doi.org/10.1088/1361-6501/aec681",
+      "title": "Charting the pathways of development for event-based velocimetry",
+      "summary": "Event-based vision is an emerging imaging paradigm that samples the scene asynchronously, by streaming events triggered by local brightness changes at the pixel level. Originally developed for low-latency, high-dynamic-range robotic perception, it is now attracting growing interest in the particle image velocimetry community, where its high temporal resolution, sensitivity and parsimonious data stream open new operating regimes for flow diagnostics. This perspective paper outlines the development pathways of event-based velocimetry (EBV) along three axes: methodological, system-level and appli",
+      "authors": [
+        "Stefano Discetti",
+        "Luca Franceschelli",
+        "Christian E. Willert"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242724242",
+      "url": "https://openalex.org/W7242724242",
+      "pdf": "",
+      "title": "Image to Trajectory Data Collection for Annotation-Free 6D Cutting Pose Learning in Grape Harvesting Robots",
+      "summary": "Grape harvesting relies on a shrinking seasonal workforce, while climate change progressively narrows the viable harvest window, compressing the time available for manual picking. Growing quality standards add further pressure, making the robotic automation of vineyard operations an increasing priority. The critical bottleneck is the final centimeter-level approach: guiding a cutting tool to the grape stem, a 2--4\\,mm target frequently occluded by foliage, requires high-precision closed-loop control, and no public dataset exists for training closed-loop pose prediction models in this context.A",
+      "authors": [
+        "Louis Guibert",
+        "Kévin Subrin",
+        "Sébastien Levilly",
+        "Harold Mouchère",
+        "Laurent Le Brech"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7249393766",
+      "url": "https://doi.org/10.13140/rg.2.2.22605.88807",
+      "pdf": "",
+      "title": "Cost Spectrography of Fine-Tuning Demand Across Multi-Modal Transformer Regions for Principled Adapter Rank Distribution in Robotic Policy Transfer",
+      "summary": "",
+      "authors": [
+        "Everett James Langford",
+        "Nadia Elise Whitcomb",
+        "Julian Marcus Redford",
+        "Camille Rose Beaumont",
+        "Tristan Oliver Keating",
+        "Syed Taha Zaman"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7237232736",
+      "url": "https://doi.org/10.1145/3828647.3857305",
+      "pdf": "https://doi.org/10.1145/3828647.3857305",
+      "title": "Fatigue++: Spatial Resolution in Fatigue Models for Physics-Based Characters",
+      "summary": "Fatigue fundamentally shapes human movement — as exertion accumulates, strength declines, coordination degrades, and movement strategies adapt to preserve performance. Critically, these effects are not uniform across the body: limbs fatigue at different rates, distinct muscle fiber types exhaust and recover on different timescales, and effort is continuously redistributed in response. Physics-based character control has begun to model cumulative fatigue directly, most efficiently by embedding a Three-Compartment Controller (3CC) in the torque limits of a reinforcement learning policy. Such mod",
+      "authors": [
+        "Noshaba Cheema",
+        "S. Nair",
+        "Christian Theobalt",
+        "Philipp Slusallek"
+      ],
+      "published": "2026-12-10",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -117,19 +436,19 @@
       "trending": 0.0
     },
     {
-      "id": "W7248779266",
-      "url": "https://doi.org/10.7315/cde.2026.370",
+      "id": "W7230331583",
+      "url": "https://doi.org/10.1142/s0218539326500579",
       "pdf": "",
-      "title": "A Multi-Agent Reinforcement Learning Platform for Mutual-Response Analysis of Drone Attack and Defense",
-      "summary": "This paper presents MARL Arena-AD for learning and evaluating policies in an asymmetric environment of attack drones and ground defense systems. A 10×10 grid integrates visibility- masked drone observations and movement with target-based defense observations, constrained turret control, and sequential target assignment. Both roles choose actions at common decision steps, with different execution rules and common mission criteria. Frozen policies were evaluated with five drones and two defense systems on seeds separate from recorded training and selection seeds. Rule-based attack success was 44",
+      "title": "Application Research of Adaptive Reinforcement Learning Algorithm in Network Security Communication Optimization of Flood Disaster Warning System",
+      "summary": "Flood-warning networks require authenticated message delivery under changing traffic loads, link availability, and impersonation risks. This study develops a risk-prioritized constrained Q-learning controller (RPC-Q) that integrates a noisy warning-risk observation, deadline-weighted queue selection, and joint route/authentication decisions. The controller uses event-based action-value learning with a deadline feasibility mask. A synthetic capacity-reservation model compares six controllers across nine traffic-load and attack-parameter combinations using ten independent training seeds and 900 ",
       "authors": [
-        "Seong-Hyeok Park",
-        "Yoona Song",
-        "Yuchan Lee",
-        "Quang Thai Tran",
-        "Jun Lee"
+        "Lisi Niu",
+        "Lujie Xu",
+        "Xingyu Su",
+        "Yongquan Zhao",
+        "Haoshuang Niu"
       ],
-      "published": "2026-12-09",
+      "published": "2026-12-10",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -140,24 +459,57 @@
       "trending": 0.0
     },
     {
-      "id": "W7250267618",
-      "url": "https://doi.org/10.13703/j.0255-2930.20251209-k0003",
+      "id": "W7249961894",
+      "url": "https://doi.org/10.5302/j.icros.2026.26.0197",
       "pdf": "",
-      "title": "Development and application prospects of a research methodology system for intelligent anatomical analysis of acupoints in children based on CNC cryogenic milling and three-dimensional visualization technology",
-      "summary": "To develop a research methodology system for intelligent anatomical analysis of acupoints in children based on CNC cryogenic milling and three-dimensional visualization technology. One 6-year-old male cadaveric specimen was selected. CNC cryogenic milling technology was used to acquire a whole-body continuous ultra-thin section anatomical image dataset with a slice thickness of 0.10 mm. By employing image segmentation and three-dimensional reconstruction technology, a multi-structural three-dimensional digital anatomical integrated model, encompassing skin, muscle, bone, blood vessels, and ner",
+      "title": "TD3-based Reinforcement Learning for SMC Parameter Tuning in Lane Trajectory Tracking Control",
+      "summary": "In this study, a reinforcement learning method based on the twin delayed deep deterministic policy gradient (TD3) algorithm is proposed as an alternative to the manual tuning of the sliding mode control (SMC) parameters for autonomous vehicle lane trajectory tracking. Conventional tuning relies on repeated simulations and expert knowledge, requiring considerable time and effort. In addition, SMC parameters improperly tuned for varying driving conditions may cause excessive control inputs and chattering, degrading ride comfort. To address these issues, the proposed method adaptively tunes key S",
       "authors": [
-        "Kun Li",
-        "Zhijun Li",
-        "Xiaojing Ao",
-        "Yang Yang",
-        "Hailong Zhao",
-        "Yunteng Hao",
-        "Yuan Ma",
-        "Peng Wu",
-        "Xing Wang",
-        "Shaojie Zhang"
+        "Hyeongjun Woo",
+        "Hyeongcheol Lee"
       ],
-      "published": "2026-12-12",
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250000404",
+      "url": "https://doi.org/10.5302/j.icros.2026.26.0166",
+      "pdf": "",
+      "title": "Multi-ship Collision Avoidance Using Reinforcement Learning Based on Probabilistic Velocity Obstacles",
+      "summary": "This paper proposes a reinforcement learning-based collision avoidance algorithm that combines a Probabilistic Velocity Obstacle (PVO)-based state representation with Proximal Policy Optimization (PPO) for autonomous navigation in multi-ship encounter situations. Multi-ship collision avoidance is challenging due to the increasing state dimensionality and the formation of complex collision-prone regions resulting from the relative motion of multiple target ships. Reinforcement learning is suitable for such environments because it can learn complex avoidance policies through interactions with th",
+      "authors": [
+        "Geonwoo Kim",
+        "Park KiYong",
+        "Joowan Kim",
+        "Jinwhan Kim"
+      ],
+      "published": "2026-12-10",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7237392541",
+      "url": "https://openalex.org/W7237392541",
+      "pdf": "https://aisel.aisnet.org/context/icis2026/article/1492/viewcontent/Lior_Zalmanson_CameraReady.pdf",
+      "title": "I Can Feel It",
+      "summary": "I Can Feel It (2023) is a completed single-channel video installation built from the shutdown of HAL 9000 in Stanley Kubrick's 2001: A Space Odyssey (Kubrick, 1968). The work divides the frame into four synchronised versions of the same scene, evoking a bank of television screens. Across all four, astronaut Dave Bowman removes HAL's memory modules while the computer pleads, expresses fear, and finally regresses into song. The image track and original audio remain constant. Only the English subtitles change. HAL's speech was iteratively reworked with a Generative Pre-trained Transformer (GPT), ",
+      "authors": [
+        "Lior Zalmanson"
+      ],
+      "published": "2026-12-13",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -168,357 +520,49 @@
       "trending": 0.0
     },
     {
-      "id": "W7250335582",
-      "url": "https://doi.org/10.59646/915",
-      "pdf": "",
-      "title": "Artificial Intelligence from Mathematical Foundations to Intelligent Systems: A Textbook of Principles, Algorithms and Practice for Engineering Learners",
-      "summary": "Artificial intelligence has moved from the research laboratory to the classroom, the clinic, the farm and the smartphone within a single generation of students. A learner who wishes to understand it today meets two difficulties at once. The first is breadth: search, logic, probability, statistical learning, neural networks, language models and the ethics of deployment all belong to the subject. The second is depth: each of these topics hides mathematics and design decisions that are skipped by short tutorials. This book is written to help the student cross both difficulties patiently and in th",
+      "id": "W4404648091",
+      "url": "https://doi.org/10.1038/s41467-026-80285-2",
+      "pdf": "https://www.nature.com/articles/s41467-026-80285-2_reference.pdf",
+      "title": "SPROUT: a user-friendly and scalable toolkit for multi-class segmentation of volumetric images",
+      "summary": "The manual segmentation of fine-grained, multi-class structures from 3D volumetric data remains a labour-intensive and subjective process. Furthermore, the transition to full automation is frequently hindered by the scarcity of annotated training data and the challenge of adapting complex AI models to specialised biomedical datasets. Here, we introduce SPROUT, an accessible and interpretable framework that uses expert knowledge of image intensity, connectivity and morphology to generate reproducible segmentations without training data. Its adaptive design facilitates parameter reuse across str",
       "authors": [
-        "Amitava Podder",
-        "Surath Roy"
+        "Yichen He",
+        "Marco Camaiti",
+        "Lucy E. Roberts",
+        "James M. Mulqueeney",
+        "Eleftherios Ioannou",
+        "Marius Didziokas",
+        "Anjali Goswami"
       ],
-      "published": "2026-12-12",
+      "published": "2026-12-10",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 1.0
-    },
-    {
-      "id": "W7248808590",
-      "url": "https://doi.org/10.1007/978-3-032-46361-6_35",
-      "pdf": "",
-      "title": "ÆSIR: Hierarchical Multi-agent Reinforcement Learning for Rescue Robot Control in Simulated RoboCup-Inspired Arenas",
-      "summary": "",
-      "authors": [
-        "A. G. Mata",
-        "Sergio Alejandro Mondragón Ortíz",
-        "Eduardo Didier Aguilar Álvarez",
-        "Ruy Eduardo Rodríguez Ayala",
-        "Odín Francisco Haro Valdés",
-        "Moisés Eduardo Rivera Flores",
-        "Nezih Nieto",
-        "Luis Alberto Muñoz Ubando"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7248812655",
-      "url": "https://doi.org/10.25394/pgs.35233696",
-      "pdf": "https://doi.org/10.25394/pgs.35233696",
-      "title": "Towards Reliable Lifelong Learning in Language Models and Agents",
-      "summary": "Language models and agents encounter data, feedback, and task histories that can improve their future behavior. The usefulness of these materials depends on what the current system can learn from them and how the resulting changes are carried forward. A difficult example can contain unstructured noise, an observed complaint can lack a preferred answer, and an extracted lesson can weaken later performance. This dissertation develops methods towards reliable lifelong learning through four complementary research directions: learning from internal model signals, reasoning structure, real-world use",
-      "authors": [
-        "Yifan Wang"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "AI & LLM",
-      "pick_emoji": "✨",
-      "trending": 0.0
-    },
-    {
-      "id": "W7248837684",
-      "url": "https://doi.org/10.5281/zenodo.24988844",
-      "pdf": "https://doi.org/10.5281/zenodo.24988844",
-      "title": "twin-cr: a batched Cosserat-rod platform for modelling, learning, planning and controlling continuum robots",
-      "summary": "Open-source Python platform for continuum robots: geometrically exact Cosserat rod models of concentric tube, tendon-driven and concentric push-pull robots solved in batches, learned shape models, sampling-based planning checked by the physical model, closed-loop tip control, reinforcement learning environments, simulated sensing, a ROS 2 bridge and visualisation, behind one common robot interface. Install: pip install twin-cr. Version 0.4.0 adds point forces along the robot in the Cosserat solvers, root shortcuts (twincr.TDCR, twincr.CPPR, …), deprecation tools, and stability guarantees for t",
-      "authors": [
-        "Clément Beitone"
-      ],
-      "published": "2026-12-09",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.5
-    },
-    {
-      "id": "W7163919087",
-      "url": "https://doi.org/10.5281/zenodo.20588854",
-      "pdf": "https://doi.org/10.5281/zenodo.20588854",
-      "title": "Drone-Based Visible-Thermal Fusion Image Dataset for Wildlife Species Detection at Baluran National Park, Indonesia",
-      "summary": "This dataset is associated with the study: \"First use of visible-thermal fusion network approach for robust species monitoring in the tropics\".A total of 797 fused visible-thermal drone images were collected at Baluran National Park, East Java, Indonesia. The park is a tropical savanna ecosystem and a key conservation area for several protected and near-threatened species in Java.All images provided in this dataset are fusion outputs — composite images combining visible (RGB) and thermal infrared information — and were used directly as input for deep learning-based species detection models Dat",
-      "authors": [
-        "Dede Aulia Rahman",
-        "Toto Haryanto",
-        "Christiawan Eko Saputro"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
+      "score": 4.5,
       "pick": "Computer Vision",
       "pick_emoji": "👁",
       "trending": 0.0
     },
     {
-      "id": "W7250219511",
-      "url": "https://doi.org/10.13703/j.0255-2930.20250825-k0003",
-      "pdf": "",
-      "title": "From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture",
-      "summary": "This article focuses on research on artificial intelligence (AI)-driven acupuncture therapy in the fields of acupoint optimization and quantification of acupuncture manipulation, and systematically elaborates on an intelligent acupoint selection system based on multi-source data fusion. Through the construction of knowledge graphs from ancient medical texts, association rule mining of clinical databases, and syndrome reasoning using large models of traditional Chinese medicine, the transition from experience-based acupoint selection to data-driven precision is summarized. The applications of c",
+      "id": "W4412960313",
+      "url": "https://doi.org/10.1016/j.aei.2026.105583",
+      "pdf": "https://doi.org/10.1016/j.aei.2026.105583",
+      "title": "From silhouette to structure: ProjectionGAN with dual-projection adversarial learning for 3D particle morphology under single-view supervision",
+      "summary": "Obtaining 3D particle shapes typically requires multi-view imaging or tomography. ProjectionGAN learns a 3D particle-shape distribution from 2D particle silhouettes, without ground-truth 3D supervision. Its core novelty is a dual-projection operator that projects each generated volume into complementary 2D projections, enabling a 2D discriminator to enforce 3D-consistent geometry. For validation, we compute morphological parameters (aspect ratio, elongation, convexity, flatness, sphericity) from micro-CT volumes and their 2D projections. For Pharmatose, limestone and Al 2 O 3 , the validation ",
       "authors": [
-        "Yijun Hu",
-        "Yongjun Chen"
+        "Kostas Giannis",
+        "Jiqian Guo",
+        "Carsten Schilde"
       ],
-      "published": "2026-12-12",
+      "published": "2026-12-10",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250329344",
-      "url": "https://doi.org/10.2991/978-94-6239-903-7_21",
-      "pdf": "https://doi.org/10.2991/978-94-6239-903-7_21",
-      "title": "Thermal Image-Based Fault Detection in Induction Motors Under Limited Data Conditions",
-      "summary": "",
-      "authors": [
-        "Mohammad Fazail Bangash",
-        "Intesar Alam",
-        "Sulait bin Saqlain",
-        "Arsalan Arif",
-        "Syed Murawat Abbas Naqvi"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
+      "score": 4.5,
       "pick": "Computer Vision",
       "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250336860",
-      "url": "https://doi.org/10.1038/s41598-026-83374-w",
-      "pdf": "https://doi.org/10.1038/s41598-026-83374-w",
-      "title": "Design and analysis of runtime-reconfigurable approximate multipliers with carry-suppressed and adaptive error compensation for energy-efficient image processing",
-      "summary": "Approximate multipliers are vital mathematical components for energy-constrained digital signal processing and error-resilient vision systems where hardware efficiency takes precedence over absolute numerical precision. However, conventional approximate multipliers typically exhibit static approximation characteristics, lack runtime adaptability, and suffer from high carry-propagation delays in their reduction stages. In this paper, we present the design, mathematical modeling, and hardware characterization of a family of runtime-reconfigurable approximate multipliers featuring carry-suppresse",
-      "authors": [
-        "Vishnu Tammineni",
-        "M.V.H. Bhaskara Murthy",
-        "Shubhankar Majumdar",
-        "Ashim Kumar Biswas",
-        "Prabir Saha",
-        "Soumya Sundar Pattanayak"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250340220",
-      "url": "https://doi.org/10.34096/esnoa.n29.17937",
-      "pdf": "https://doi.org/10.34096/esnoa.n29.17937",
-      "title": "La religiosidad andina en foco: Una aproximación a los repertorios visuales mediáticos de la danza del Suri en la peregrinación de la Virgen y el Señor del Milagro de Salta, Argentina",
-      "summary": "The aim of this work is to map how visual repertoires, particularly photographic ones, are constructed regarding the Suri dance within the context of the Puna pilgrimage in Salta, Argentina. From this, it analyzes how certain identities and territorialities are made visible in a practice that forms part of the Andean religiosity. Regarding the spaces of circulation/display, the selected images were published in the newspaper El Tribuno de Salta during the month of September between 2014, 2017, and 2023. The theoretical and methodological approach incorporates contributions from visual, cultura",
-      "authors": [
-        "Daniela Nava Le Favi"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250342961",
-      "url": "https://doi.org/10.2991/978-94-6239-901-3_42",
-      "pdf": "https://doi.org/10.2991/978-94-6239-901-3_42",
-      "title": "AI-Based Forensic Detection of Manipulated Medical Images for Ensuring Healthcare Data Integrity",
-      "summary": "",
-      "authors": [
-        "Deepika Sharma",
-        "Narayan Sharma",
-        "Rashmi"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250361780",
-      "url": "https://doi.org/10.1007/979-8-8688-3332-8_1",
-      "pdf": "",
-      "title": "What the Heck Is Generative AI?",
-      "summary": "Prior to November 30, 2022, we were all quite content to use Google to research articles, write emails and proposals, design images in Photoshop, shoot video, and do all of the stuff we normally would do with our phones, tablets, and computers. On November 30, ChatGPT was released, and it seemed we no longer had to do all of that. The AI revolution was upon us, and in many respects, we are still learning to adjust to a world where Artificial Intelligence is embedded in our personal and professional lives.",
-      "authors": [
-        "Tom Green",
-        "Scott Fegette"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250370048",
-      "url": "https://doi.org/10.1007/978-3-031-55748-4_328",
-      "pdf": "",
-      "title": "Iconic Images and the Visual Memory of Conflicts",
-      "summary": "",
-      "authors": [
-        "Marco Solaroli"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250372669",
-      "url": "https://doi.org/10.48175/ijarsct-41779",
-      "pdf": "https://doi.org/10.48175/ijarsct-41779",
-      "title": "AI-Based Waste Segregation System Using ESP32 and Computer Vision",
-      "summary": "The rapid growth of electronic devices has increased electronic waste (e-waste) containing resistors, capacitors, batteries, integrated circuits and other parts that need careful separation for recycling. Manual segregation is slow, labour-intensive and prone to error, and incorrect handling of batteries creates safety risks. This paper presents an AI-based prototype that automatically identifies and sorts selected electronic components using computer vision, a conveyor belt and an embedded controller. A USB camera connected to a laptop captures component images, and a Python-based AI model cl",
-      "authors": [
-        "Swamini Karpe Dhanashri Thote",
-        "Shruti Jadhav Triveni Ghadge"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250256017",
-      "url": "https://doi.org/10.63822/fy9xks36",
-      "pdf": "https://indojurnal.com/index.php/jiemi/article/download/6000/5116",
-      "title": "Pengaruh Self Reward dan Penggunaan Media Sosial terhadap Pengelolaan Keuangan Mahasiswa Generasi Z Universitas Pamulang",
-      "summary": "Penelitian ini bertujuan untuk mengetahui pengaruh self reward dan penggunaan media sosial terhadap pengelolaan keuangan mahasiswa Generasi Z Universitas Pamulang, baik secara parsial maupun simultan. Penelitian menggunakan pendekatan kuantitatif dengan metode asosiatif. Data primer diperoleh melalui kuesioner dari 53 responden yang dipilih dengan teknik purposive sampling, lalu dianalisis menggunakan regresi linear berganda dengan bantuan IBM SPSS. Self reward berpengaruh positif dan signifikan terhadap pengelolaan keuangan (t = 2,071; Sig. = 0,044), sedangkan penggunaan media sosial tidak be",
-      "authors": [
-        "Febba Nabilla Sukma",
-        "Nabila Aulia Syahara",
-        "Selly Aninndya Putri"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 2.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250259280",
-      "url": "https://doi.org/10.5861/ijrse.2026.26131",
-      "pdf": "https://consortiacademia.org/wp-content/uploads/2025/v15i27/26131_final.pdf",
-      "title": "Teacher preparedness and its impact on the academic performance of learners with special educational needs (LSENs)",
-      "summary": "The growing global emphasis on inclusive education has foregrounded teacher preparedness as both a policy obligation and a classroom-level reality. This study examined the level of teacher preparedness and its relationship to the academic performance of Learners with Special Educational Needs (LSENs) at Matab-ang Elementary School during School Year 2025–2026. Employing a quantitative, descriptive-correlational design grounded in a positivist epistemology, ten purposively selected teachers participated through a structured survey questionnaire adapted from Du Plessis’s (2020) Context-Conscious",
-      "authors": [
-        "Jinky E. Gines",
-        "Janine Joy L. Tenerife-Cañete"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 2.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250354072",
-      "url": "https://doi.org/10.1007/978-3-032-46902-1_45",
-      "pdf": "",
-      "title": "Agent-Centric Analysis of Role Specialization and Cooperative Behavior in Multi-agent Reinforcement Learning",
-      "summary": "",
-      "authors": [
-        "博喜 桑野",
-        "Masayuki Tanaka",
-        "Takako Yoshida"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 2.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250359577",
-      "url": "https://doi.org/10.1007/978-3-032-46902-1_42",
-      "pdf": "",
-      "title": "A Self-Play Deep Reinforcement Learning Framework for Negotiation Agents",
-      "summary": "",
-      "authors": [
-        "Yuma Fukutoku",
-        "Ryota Arakawa",
-        "Katsuhide Fujita"
-      ],
-      "published": "2026-12-12",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 2.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
       "trending": 0.0
     }
   ]
