@@ -23,7 +23,9 @@ News
 <div class="news-box">
   <ul class="news-list">
 
-<li><span class="news-date"><em>2026.11</em></span> 🎓 Received a <b>university scholarship</b> from SCUT.</li>
+<li><span class="news-date"><em>2026.12</em></span> 🏅 Named an <b>Outstanding Student (“Three Good Student”)</b> by SCUT.</li>
+
+<li><span class="news-date"><em>2026.11</em></span> 🎓 Received a <b>Third-Class Scholarship</b> from SCUT.</li>
 
 <li><span class="news-date"><em>2026.01</em></span> 🏆 Won the <b>Second Prize</b> in the Asia-Pacific Mathematical Contest in Modeling (APMCM).</li>
 
@@ -61,20 +63,24 @@ Education
 Research Experience
 --------------
 
-<div class="project-card" id="research">
-  <div class="project-emoji">🧠</div>
-  <div>
+<div class="experience-card" id="research">
+  <img src="images/scut-badge.png" alt="South China University of Technology (SCUT) logo" class="experience-logo">
+  <div class="experience-info">
     <strong>Embodied AI</strong><br>
-    <i style="font-size: 13px;">Apr. 2026 – Present</i><br>
-    Advised by <b>Huaidong Zhang</b>.
+    <em>Apr. 2026 – Present</em><br>
+    Advised by <a href="https://www2.scut.edu.cn/ft_en/2025/1120/c45325a610612/page.htm" target="_blank" rel="noopener noreferrer"><b>Huaidong Zhang</b></a>.
   </div>
 </div>
+
+Preprints
+---------
 
 <div class="project-card">
   <div class="project-emoji">🤖</div>
   <div>
     <strong>FastEvo — Multi-Agent Reward Evolution for Robotic Manipulation <span class="pub-list-badge">CVPR 2026 Submission</span></strong><br>
-    <i style="font-size: 13px;">Second Author · Nov. 2025</i><br>
+    <i style="font-size: 13px;">Second Author · Nov. 2025</i>
+    <span class="pub-list-links"><a href="/files/papers/FastEvo.pdf" target="_blank" rel="noopener" aria-label="FastEvo preprint (PDF)">[PDF]</a></span><br>
     Contributed to a research project on multi-agent systems and embodied intelligence:
     <ul style="margin: 6px 0 0 18px; padding: 0;">
       <li>Conducted literature review and technical analysis; authored the <b>Related Work</b> section.</li>
@@ -150,13 +156,13 @@ Projects
 
 Awards
 --------
+- *2025, 2026*, <b>Third-Class Scholarship</b>, South China University of Technology.
+- *2025, 2026*, <b>Outstanding Student ("Three Good Student")</b>, Jun-De College, SCUT.
 - *2025*, <b>First Prize</b>, China Undergraduate Mathematical Contest (Guangdong Province). 🥇
 - *2025*, <b>Second Prize</b>, Asia-Pacific Mathematical Contest in Modeling (APMCM). 🥈
 - *2025*, <b>Second Prize</b>, National Embedded Competition (South China Region). 🥈
 - *2025*, <b>Second Prize</b>, Electronic Design Contest (Guangdong Province). 🥈
 - *2025*, <b>Third Prize</b>, China Undergraduate Mathematical Modeling Contest (Guangdong). 🥉
-- *2025*, <b>Third-Class Scholarship</b>, South China University of Technology.
-- *2025*, <b>Outstanding Student ("Three Good Student")</b>, Jun-De College, SCUT.
 - *2024*, <b>Second Prize</b>, Baidu Brain Cup, Future Technology College, SCUT. 🥈
 
 Skills &amp; Coursework
