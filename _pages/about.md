@@ -23,6 +23,8 @@ News
 <div class="news-box">
   <ul class="news-list">
 
+<li><span class="news-date"><em>2026.11</em></span> 🎓 Received a <b>university scholarship</b> from SCUT.</li>
+
 <li><span class="news-date"><em>2026.01</em></span> 🏆 Won the <b>Second Prize</b> in the Asia-Pacific Mathematical Contest in Modeling (APMCM).</li>
 
 <li><span class="news-date"><em>2025.11</em></span> 🚀 Our first manuscript <b>FastEvo</b> was submitted to <b>CVPR 2026</b> as second author (multi-agent reward evolution for robotic manipulation) — <a href="/publications.html">preprint available</a>.</li>
@@ -60,6 +62,15 @@ Research Experience
 --------------
 
 <div class="project-card" id="research">
+  <div class="project-emoji">🧠</div>
+  <div>
+    <strong>Embodied AI</strong><br>
+    <i style="font-size: 13px;">Apr. 2026 – Present</i><br>
+    Advised by <b>Huaidong Zhang</b>.
+  </div>
+</div>
+
+<div class="project-card">
   <div class="project-emoji">🤖</div>
   <div>
     <strong>FastEvo — Multi-Agent Reward Evolution for Robotic Manipulation <span class="pub-list-badge">CVPR 2026 Submission</span></strong><br>
