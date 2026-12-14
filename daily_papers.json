@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 04:43 UTC",
+  "generated_at": "2026-12-14 08:50 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -9,53 +9,15 @@
   "count": 24,
   "papers": [
     {
-      "id": "W7226031646",
-      "url": "https://doi.org/10.1142/s0219843626400311",
-      "pdf": "",
-      "title": "Task-Oriented Humanoid Autonomous Surveying Via Uncertainty-Aware Neural Field Reconstruction and Whole-Body Model Predictive Control",
-      "summary": "Humanoid robots operating in industrial environments require autonomous surveying capabilities that jointly support scene understanding, safe locomotion, and manipulation-oriented perception. However, existing active reconstruction and model predictive control methods are typically separated, making it difficult to propagate perception uncertainty into motion decisions or prioritize observations according to downstream manipulation value. This paper proposes UNF-WMPC, an uncertainty-aware neural-field whole-body model predictive control framework integrating semantic neural-field reconstructio",
+      "id": "W7250203357",
+      "url": "https://doi.org/10.2991/978-94-6239-879-5_10",
+      "pdf": "https://doi.org/10.2991/978-94-6239-879-5_10",
+      "title": "Efficient Coordination in Decentralized Multi-Agent Systems with Limited Communication",
+      "summary": "Decentralized Multi-Agent Reinforcement Learning (MARL) is essential for real-world systems composed of multiple autonomous agents operating under partial observability and communication constraints. In domains such as swarm robotics, traffic management, and distributed control, agents must coordinate effectively despite limited bandwidth, latency, or energy costs that make continuous or centralized communication infeasible. Existing MARL approaches often rely on centralized critics or unrestricted inter-agent communication, limiting their scalability and practical deployment. In this paper, t",
       "authors": [
-        "Yimin Wang",
-        "Yaqing Zhang"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 12.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.5
-    },
-    {
-      "id": "W7167602163",
-      "url": "https://doi.org/10.1146/annurev-control-041025-020524",
-      "pdf": "https://arxiv.org/pdf/2607.04719",
-      "title": "Aerial Manipulation: Contact, Medium Coupling, and the Geometry of Readiness",
-      "summary": "Aerial robots are increasingly moving from remote observation toward physical interaction with objects, surfaces, structures, loads, and surrounding flows. This review argues that aerial manipulation cannot be understood as classical manipulation simply mounted on a flying base. Because flying agents remain aloft through continuous momentum and energy exchange with the surrounding medium, support, locomotion, stabilization, and task-directed interaction are intrinsically coupled. Building on broad views of manipulation as intentional environmental regulation through physical interaction, I pro",
-      "authors": [
-        "Antonio Franchi"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 9.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W2796007803",
-      "url": "https://doi.org/10.5121/acij",
-      "pdf": "https://doi.org/10.5121/acij",
-      "title": "Advanced Computing: An International Journal",
-      "summary": "Recent decades have witnessed a significant increase in the use of visual odometry(VO) in the computer vision area. It has also been used in varieties of robotic applications, for example on the Mars Exploration Rovers. This paper, firstly, discusses two popular existing visual odometry approaches, namely LSD-SLAM and ORB-SLAM2 to improve the performance metrics of visual SLAM systems using Umeyama Method. We carefully evaluate the methods referred to above on three different well-known KITTI datasets, EuRoC MAV dataset, and TUM RGB-D dataset to obtain the best results and graphically compare ",
-      "authors": [
-        "Haidara Gaoussou",
-        "Dewei, Peng"
+        "K. K. Rakesh",
+        "Daniya Shaikh",
+        "Nishath Nishath"
       ],
       "published": "2026-12-11",
       "primary_category": "openalex",
@@ -65,259 +27,6 @@
       "score": 6.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W4405514229",
-      "url": "https://doi.org/10.1080/21693277.2026.2766405",
-      "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/21693277.2026.2766405?needAccess=true",
-      "title": "Control theory challenges in human-robot collaboration for manufacturing: accounting for human presence",
-      "summary": "The advent of Industry 4.0, driven by collaborative robotics, is transforming manufacturing and industrial environments but poses significant challenges in programming these robots to ensure efficiency and human safety. The coexistence of humans and robots in the same workspace creates the need for continuous information exchange between the two agents. Human behavior influences robot behavior and vice versa. This paper presents an overview of control methods for collaborative robots in manufacturing lines that aim to improve flexibility in shared human-robot workspaces. To this end, these met",
-      "authors": [
-        "Dimitris Papanagiotou",
-        "Sotiris Manitsaris",
-        "Alina Glushkova"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.0
-    },
-    {
-      "id": "W7167674898",
-      "url": "https://doi.org/10.1021/acssynbio.6c00635",
-      "pdf": "https://pubs.acs.org/asbcd6/article-pdf/doi/10.1021/acssynbio.6c00635/69481355/sb6c00635.pdf",
-      "title": "Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline",
-      "summary": "High-quality plasmid DNA isolation at high throughput remains a significant bottleneck in molecular biology and bioengineering. Current methods frequently fail to deliver sufficient yields of pure DNA required for genetic engineering applications, such as for mammalian cells engineering. Here, we present a Biofoundry-based automated pipeline using the CyBio FeliX robotic liquid handling platform to rapidly isolate plasmid DNA with minimal manual intervention. The protocol leverages Solid Phase Reversible Immobilisation (SPRI)-based magnetic bead technology to support consistent and scalable pr",
-      "authors": [
-        "Eleonora Tassinari",
-        "Lesley Ives",
-        "Erica Hawkins",
-        "Davide Annese",
-        "Sónia Fonseca",
-        "Yuxuan Lan",
-        "Wilfried Haerty",
-        "Edyta E. Wojtowicz",
-        "Carolina Grandellis"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7202283070",
-      "url": "https://doi.org/10.1016/j.rcim.2026.103489",
-      "pdf": "https://doi.org/10.2139/ssrn.7271812",
-      "title": "Error Decoupling Calibration Method for Robotic Laser Vision System via Relative Pose Invariance",
-      "summary": "",
-      "authors": [
-        "Tao Ding",
-        "Zhilei Zhou",
-        "Zhichao Shi",
-        "Jing Wang",
-        "Hao Wu",
-        "Lin Hua",
-        "Dahu Zhu"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7224040440",
-      "url": "https://openalex.org/W7224040440",
-      "pdf": "",
-      "title": "Robotic Gaze-Based Attention in Multiparty Settings: An AI-Assisted Scoping Review",
-      "summary": "This scoping literature review has the primary goal to expose the current state of the art on robotic gaze-based attention in multiparty team settings, surfacing open research questions and informing the design of future studies. The second goal is the design of a modular robotic system capable of expressing gaze-based attention behaviors, which will serve as the experimental platform for future studies.",
-      "authors": [
-        "Sandra Carvalho De Andrade"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250203874",
-      "url": "https://doi.org/10.1186/s12893-026-04418-6",
-      "pdf": "https://doi.org/10.1186/s12893-026-04418-6",
-      "title": "Surgical site infections following robotic Natural Orifice Intracorporeal Anastomosis and Extraction (NICE) for diverticulitis: protocol for a prospective multicenter cohort study",
-      "summary": "Background Intracorporeal anastomosis and natural orifice specimen extraction represent important advances in minimally invasive colorectal surgery. Intracorporeal anastomosis is also established in left-sided and rectal surgery; the infectious question addressed here concerns the combined NICE procedure, particularly intracorporeal bowel opening and transrectal specimen extraction. The robotic Natural Orifice Intracorporeal Anastomosis and Extraction (NICE) procedure has demonstrated favorable surgical site infection (SSI) outcomes in expert centers; however, robust prospective multicenter da",
-      "authors": [
-        "Muhammed K. Elhadi",
-        "Jean-Paul J. LeFave",
-        "Joshua Coursey",
-        "Diego Arellano",
-        "Nawar A. Alkhamesi",
-        "Laila Rashidi",
-        "Daniel A. Popowich",
-        "Patricia A. Sylla",
-        "Elisabeth C. McLemore",
-        "Eric M. Haas"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250209914",
-      "url": "https://doi.org/10.36074/grail-of-science.11.12.2026.030",
-      "pdf": "https://grail.openpubarchive.com/index.php/repository/article/download/1089/1089",
-      "title": "MICRO-CREDENTIALS AS A TOOL FOR ACQUIRING NEW PROFESSIONAL KNOWLEDGE AND SKILLS",
-      "summary": "The development of information technologies and the rapid introduction of artificial intelligence models and robotics into professional and social spheres are creating new challenges regarding the relevance of existing professional knowledge, skills and competencies. Technological transformation, widespread digitalisation and the dramatic expansion of the information landscape are becoming driving forces behind changes in the fundamental infrastructure of professional activities, contributing to the emergence of new occupations and the transformation of existing ones. Under these circumstances",
-      "authors": [
-        "Liudmyla Dybkova"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250211635",
-      "url": "https://doi.org/10.21203/rs.3.rs-11973953/v1",
-      "pdf": "https://www.researchsquare.com/article/rs-11973953/v1.pdf",
-      "title": "Clinical Outcomes of Single-Port Multichannel Transvesical Robot-Assisted Single-Stage Surgery for Benign Prostatic Hyperplasia with Bladder Diverticulum",
-      "summary": "Purpose To compare perioperative outcomes, safety, and six-month urinary function between single-stage transvesical robotic surgery and staged treatment in men with benign prostatic hyperplasia and bladder diverticula. Methods This single-centre retrospective cohort included 67 men treated between January 2018 and January 2026. Thirty-two underwent robotic prostate enucleation and bladder diverticulectomy through a single multichannel transvesical port using the da Vinci Xi system. Thirty-five underwent transurethral resection of the prostate followed by laparoscopic diverticulectomy. Perioper",
-      "authors": [
-        "Jiayi Ma",
-        "Kai Ni",
-        "Yang Ranxing",
-        "Jiasheng Chen",
-        "Kaile Zhang",
-        "黄建文",
-        "Qiang Fu",
-        "胡晓勇"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250213994",
-      "url": "https://doi.org/10.5281/zenodo.25059444",
-      "pdf": "https://doi.org/10.5281/zenodo.25059444",
-      "title": "Reproducibility Archive and Blinded Clinical Validation Dataset: Prospective Databases Versus Prospective Trials Across Two Decades of Robotic Surgery Research (2005–2026)",
-      "summary": "Reproducibility archive and mutually blinded 150-article dual-clinician validation dataset accompanying the 21-year institutional meta-research audit of robotic surgery publications at Severance Hospital, Sinchon campus, Yonsei University College of Medicine, Seoul, Republic of Korea (n = 743 total, n = 470 eligible 2005-2025). Includes study-level classification records, cohort-overlap links, shared-error simulation outputs, Firth trend and sensitivity scripts/models, standalone verifier (verify_final_results.py), and SHA-256 manifest. Copyrighted full-text publisher articles and private vali",
-      "authors": [
-        "Hyun Ho Han",
-        "Jin Hyeok Choi",
-        "Jeong Hyun Lee",
-        "Haeseok Oh",
-        "Dahye Lee",
-        "Sang‐Wook Kang",
-        "Won Sik Ham"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250214687",
-      "url": "https://doi.org/10.70428/kze33q52",
-      "pdf": "https://ejournal.poltektedc.ac.id/jiee/article/download/1674/961",
-      "title": "Penerapan Robotic Process Automation Berbasis N8n Pada Sistem Pengingat Pembayaran Sewa Rusunawa Politeknik Negeri Bengkalis",
-      "summary": "The administration of rental payments at the student housing (Rusunawa) of Bengkalis State Polytechnic is currently executed manually, where staff must record data and send individual reminder messages directly via the WhatsApp application. This operational condition is not only significantly time-consuming but also severely increases the overall administrative workload, creating a high potential for delays and inconsistencies in the information received by the residents. To overcome these issues, this study aims to implement a Robotic Process Automation (RPA) solution utilizing the n8n platfo",
-      "authors": [
-        "Muhammad Firdaus",
-        "Depandi Enda"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250222637",
-      "url": "https://doi.org/10.1007/978-3-032-21285-6_2",
-      "pdf": "https://doi.org/10.1007/978-3-032-21285-6_2",
-      "title": "Nonredundant Robotic Manipulator Kinematics",
-      "summary": "",
-      "authors": [
-        "Edward J. Haug"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W4404580551",
-      "url": "https://doi.org/10.3389/fbinf.2026.1979678",
-      "pdf": "https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2026.1979678/pdf",
-      "title": "U-Net ensembles for segmentation of high-density cell populations and organelles",
-      "summary": "The complex and highly intertwined morphology of activated platelets within blood clot thrombi poses significant challenges for segmentation. Here we develop a robust machine vision pipeline for cell and organelle segmentation within volume electron microscope (vEM) datasets and validate that against both model CREMI neuron segmentation challenge data and focused isotropic FIB-SEM imaged platelets and their organelles within a series of ferric chloride induced murine occlusive clots. Neural network predictions were collected obtained along multiple planes, capturing 3D correlations using only ",
-      "authors": [
-        "Samuel J. Fulton",
-        "Cameron M. Baenen",
-        "Irina D. Pokrovskaya",
-        "Maria A. Aronova",
-        "Brian Storrie",
-        "Richard D. Leapman"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
       "trending": 0.0
     },
     {
@@ -385,26 +94,6 @@
       "trending": 0.0
     },
     {
-      "id": "W7250327655",
-      "url": "https://doi.org/10.3390/aerospace13121167",
-      "pdf": "https://www.mdpi.com/2226-4310/13/12/1167/pdf",
-      "title": "A Multi-Agent Reinforcement Learning Framework for Vertiport Gate Assignment and Ground Movement Coordination",
-      "summary": "Gate assignment and aircraft ground movement are interdependent decisions in vertiport operations, yet they are commonly addressed separately or through explicitly formulated optimization models. This study develops a multi-agent reinforcement learning framework that integrates these decisions within a single control process, in which gate assignments emerge from sequential aircraft movement decisions. The proposed framework employs parameter-sharing independent Q-learning (PS-IQL) with local aircraft observations, action masking, a rule-based conflict shield, and curriculum learning. The fram",
-      "authors": [
-        "Eunji Kim",
-        "Hojong Baik"
-      ],
-      "published": "2026-12-11",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
       "id": "W7222988669",
       "url": "https://openalex.org/W7222988669",
       "pdf": "https://aisel.aisnet.org/context/icis2026/article/1184/viewcontent/3516_doc.pdf",
@@ -428,111 +117,397 @@
       "trending": 0.0
     },
     {
-      "id": "W7222989331",
-      "url": "https://openalex.org/W7222989331",
-      "pdf": "https://aisel.aisnet.org/context/icis2026/article/1225/viewcontent/1988_doc.pdf",
-      "title": "Multisensory Experiences in VR Shopping: How Haptic and Visual Cues Shape Consumer Responses",
-      "summary": "VR shopping has the potential to bridge online and physical retail by enabling embodied product interaction while introducing augmented sensory cues that extend beyond physical reality. Existing research has focused mainly on visual and auditory stimuli, while direct hand-based haptic product interaction and augmented cues uniquely enabled by VR remain underexplored. Consequently, it remains unclear how these designs shape consumer perceived value and subsequent responses, and whether VR shopping should approximate physical shopping or integrate augmented sensory interaction. We conducted a 2 ",
+      "id": "W7160441553",
+      "url": "https://doi.org/10.3389/frai.2026.1981557",
+      "pdf": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1981557/pdf",
+      "title": "TRACE: a metrologically grounded engineering framework for trustworthy agentic AI systems in operationally critical domains",
+      "summary": "We introduce TRACE, a cross-domain engineering framework for trustworthy agentic AI in operationally critical domains. TRACE has three parts. First, a four-layer reference architecture separates classical machine learning (ML) from large language model (LLM) validators (L2a/L2b), places a stateful orchestration-and-escalation policy above them (L3), and bounds human supervision (L4). Second, a trust-metric suite reports each indicator with a standard uncertainty evaluated in the framework of the Guide to the Expression of Uncertainty in Measurement (GUM) and aggregates the indicators as an unc",
       "authors": [
-        "Xinyi Yang",
-        "Shivang Gupta",
-        "Niko Väkiparta",
-        "Juho Hamari",
-        "Zhenxing Li",
-        "Nannan Xi"
+        "Serhii Zabolotnii"
+      ],
+      "published": "2026-12-11",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "AI & LLM",
+      "pick_emoji": "✨",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250217633",
+      "url": "https://doi.org/10.1007/978-3-032-43539-2_14",
+      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-43539-2_14.pdf",
+      "title": "Advancing Smart and Sustainable Utilities with AI at the Pattern Recognition Lab",
+      "summary": "This paper presents the vision, trajectory, and early results of the Data Processing for Utility Infrastructure (DPUI) group at the Pattern Recognition Lab at Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU). DPUI advances smart and sustainable utilities by combining machine learning, hybrid physical – AI modeling, and knowledge-enabled data integration across water, heat, and power systems. The program began with UtilityTwin , an AI-driven digital-twin framework that fuses heterogeneous metering, SCADA, and GIS data with graph-based representations for forecasting, anomaly detection, a",
+      "authors": [
+        "Siming Bayer",
+        "Julian Oelhaf",
+        "Adithya Ramachandran"
+      ],
+      "published": "2026-12-11",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7106288941",
+      "url": "https://doi.org/10.63313/ebm.9253",
+      "pdf": "https://doi.org/10.63313/ebm.9253",
+      "title": "Mechanisms of Enhancing Rural Women’s Digital Literacy: Evidence from the Broadband China Strategy Based on Dynamic Capability Theory",
+      "summary": "Against the fast-growing digital economy, improving rural women’s digital literacy matters for gender equality and sustainable rural development. Grounded in dynamic capability theory, this paper builds an opportunity perception–learning absorption–resource restructuring framework to explain how their digital literacy develops. Using 2014–2020 CFPS panel data, it treats the county rollout of the Broadband China Strategy as a quasi-natural experiment and applies a multi-period DID model. The policy significantly raises rural women’s digital literacy, with effects varying by marital status, educ",
+      "authors": [
+        "Su Peng",
+        "Xue Zhao"
       ],
       "published": "2026-12-14",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
-      "id": "W7237316619",
-      "url": "https://openalex.org/W7237316619",
-      "pdf": "https://aisel.aisnet.org/context/icis2026/article/1488/viewcontent/Fumi_Kurihara_CameraReady.pdf",
-      "title": "AI Can’t Swing: The Art of Improvisation in Digital Collaboration and Coexistence",
-      "summary": "The ICIS 2026 conference theme invites us to consider how different worlds can or should coexist, create tensions, or require distinct solutions. My artefact, a short film entitled AI Can’t Swing, addresses a central sociotechnical tension: the difference between patterned systems and improvisational human behaviours and relations. The film stages embodied dance experiments that enact the tensions between algorithmic and AI constraints1 and human improvisation. The claim is not that swing dance would be “more human” than AI, but that it makes visible forms of collaboration that are difficult t",
+      "id": "W7134852900",
+      "url": "https://doi.org/10.5281/zenodo.18943104",
+      "pdf": "https://zenodo.org/records/18943105/files/zenodo.18943105.pdf",
+      "title": "Navigating Digital Transformation: A Qualitative Exploration of SME E-commerce Adoption in Egypt",
+      "summary": "The digital transformation of small and medium-sized enterprises (SMEs) is critical for economic development, yet the specific drivers and barriers within emerging markets remain underexplored. Egypt presents a salient context, with a growing digital economy but low SME e-commerce penetration. This study aims to identify and analyse the perceived challenges and opportunities influencing e-commerce adoption decisions among Egyptian SME owners and managers. A qualitative, exploratory design was employed. Data were collected via in-depth, semi-structured interviews with 28 SME decision-makers acr",
       "authors": [
-        "Fumi Kurihara"
+        "Youssef Al-Masry",
+        "K. A. Hassan",
+        "Amira El-Sayed",
+        "Nadia Abdel-Malek"
       ],
       "published": "2026-12-14",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
-      "id": "W7250355977",
-      "url": "https://doi.org/10.1108/ecam-08-2026-1849",
+      "id": "W7222992440",
+      "url": "https://openalex.org/W7222992440",
+      "pdf": "https://aisel.aisnet.org/context/icis2026/article/1178/viewcontent/3019_doc.pdf",
+      "title": "SCORSE: A Computational Design Artifact for LLM Financial Decision Support",
+      "summary": "SCORSE (Structured Contextual Orchestration and Reward Shaping Engine) is a computational design artifact for advisor-in-the-loop financial recommendation drafting. It combines parser-visible structured initialization with transparent heuristics (H), a cross-model semantic/audit judge (J), scenario performance testing (P), targeted repair, and noncompensatory gates. In a fixed-seed benchmark of 50 synthetic clients, iterative modes improve machine-measured semantic reasoning and the Reasoning Quality Index relative to scaffold-only initialization. SCORSE-HJP raises the machine pass/review-read",
+      "authors": [
+        "Ryan Yurosko",
+        "Alan R. Hevner",
+        "Wolfgang Jank",
+        "Daniel Zantedeschi"
+      ],
+      "published": "2026-12-14",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 1.5
+    },
+    {
+      "id": "W7250198567",
+      "url": "https://doi.org/10.1787/880142bc-en",
       "pdf": "",
-      "title": "Intelligent visual monitoring in construction: a systematic review from a human–robot collaboration perspective",
-      "summary": "Purpose Intelligent visual monitoring supports construction safety, progress and quality, while human–robot collaboration (HRC) can convert machine observations into accountable action. This review asks, from an HRC perspective, how perception evidence is acquired, verified and translated into decisions. Design/methodology/approach Following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses 2020 guidelines, the review distinguishes foundational perception, supporting HRC and core vision-enabled HRC evidence. Studies are synthesised by perception capability, robot embodimen",
+      "title": "Assessing students in an age of AI: Considerations for reshaping practice and policy in higher education",
+      "summary": "Artificial intelligence (AI) is challenging established assumptions about how assessment in higher education supports learning and verifies students’ capabilities. Drawing on research and expert consultations, this policy brief examines the implications of widespread AI adoption for assessment practice and policy. Efforts to control AI use across all assessments are unlikely to be effective and risk negatively affecting learning. Educators will likely need to rethink learning outcomes, combine different assessment approaches, strengthen programme-level co-ordination, become more selective abou",
       "authors": [
-        "Keke Yu",
-        "Gaotong Chen",
-        "Long Chen",
-        "Yang Zou",
-        "Xiaer Xiahou"
+        "OECD"
       ],
       "published": "2026-12-14",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
-      "id": "W4413301916",
-      "url": "https://doi.org/10.7554/elife.108515",
-      "pdf": "https://doi.org/10.7554/elife.108515",
-      "title": "A quantitative framework dissects collective heat avoidance in Drosophila melanogaster",
-      "summary": "Understanding how animals rely on sensory cues to navigate their world is essential to both neuroscience and the design of bio-inspired robots. Here, we investigate heat avoidance in Drosophila by combining a two-choice, temperature-controlled arena with deep-learning-based multi-fly tracking and statistical, machine-learning, and computational modeling tools. By decomposing avoidance behavior into overall outcome, boundary decision-making, and region-specific kinematics, we build a framework for pinpointing where and how sensory information guides collective avoidance. We show that antennal i",
+      "id": "W7250200051",
+      "url": "https://doi.org/10.1108/jkm-07-2026-1362",
+      "pdf": "",
+      "title": "Does digital government activate the organizational learning effect of fiscal policy? Evidence from firms’ absorptive capacity",
+      "summary": "Purpose Digital government is changing how fiscal policy enters firms, yet microlevel evidence remains limited on whether fiscal subsidies can move beyond mere funding input and enhance firms’ knowledge absorptive capacity. This paper aims to examine whether digital government strengthens the relationship between fiscal subsidies and firms’ knowledge absorptive capacity. Design/methodology/approach Using data on Chinese A-share listed firms from 2009 to 2023 and drawing on absorptive capacity theory, this paper examines the interaction between city-level digital government construction and fir",
       "authors": [
-        "Zeinab Moradi",
-        "Sara Jahedazad",
-        "Ehsan Hosseinian",
-        "Tayebeh Minaei",
-        "Ali Sadighi"
+        "Yang Zongpu",
+        "Nina Zhu"
+      ],
+      "published": "2026-12-14",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250233222",
+      "url": "https://doi.org/10.47836/pjai.1.1.11",
+      "pdf": "",
+      "title": "A Systematic Literature Review of Reinforcement Learning from AI Feedback (RLAIF) for Low-Resource Machine Translation using Large Language Models",
+      "summary": "Machine translation (MT) for low-resource languages is still hindered by the lack of parallel data, and the difficulty of human feedback. Reinforcement learning from AI feedback (RLAIF) is a scalable alternative, where powerful teacher models can be used instead of human annotators to reduce manual effort and enable better model alignment. This systematic literature review follows the PRISMA 2020 guidelines and includes a comprehensive assessment of data-quality and performance techniques in LLM-based translation. Two Boolean queries were used to search six databases for studies from January 2",
+      "authors": [
+        "Afeez Adeshina Oke",
+        "Abdulrauph Olanrewaju Babatunde"
+      ],
+      "published": "2026-12-14",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250393129",
+      "url": "https://doi.org/10.4102/sajce.v16i1.2013",
+      "pdf": "https://doi.org/10.4102/sajce.v16i1.2013",
+      "title": "Navigating competence and self-doubt: Teacher experiences in implementing the Early Childhood Care and Education Curriculum in rural centres",
+      "summary": "Background: The South African National Curriculum Framework (NCF) was introduced as a flexible policy to guide the development of early childhood education for children from birth to 4 years. Aim: The article examines teachers’ roles and responsibilities in implementing the Early Childhood Care and Education (ECCE) curriculum, with a particular focus on their experiences of fulfilling these duties. Setting: Six purposively selected teachers from the three rural ECCE centres that transitioned to the new curriculum in KwaZulu-Natal, South Africa, participated in the study. Methods: This qualitat",
+      "authors": [
+        "Cynthia Zanele Zama",
+        "Sarasvathie Reddy"
+      ],
+      "published": "2026-12-14",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250852433",
+      "url": "https://doi.org/10.5281/zenodo.25169213",
+      "pdf": "https://doi.org/10.5281/zenodo.25169213",
+      "title": "Optimal Trade Execution under Stochastic Volatility and Competition: Explicit Solutions as Benchmarks for Deep Reinforcement Learning",
+      "summary": "",
+      "authors": [
+        "University of the Witwatersrand"
+      ],
+      "published": "2026-12-14",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 1.5
+    },
+    {
+      "id": "W7250971745",
+      "url": "https://doi.org/10.38126/jspg280203",
+      "pdf": "https://doi.org/10.38126/jspg280203",
+      "title": "Policy Proposals for the Rapid Development of AI Data Centers and Their Threat to Air Quality",
+      "summary": "Artificial intelligence (AI) is an umbrella term for machines or systems simulating human intelligence that is capable of learning, performing tasks, problem-solving, and decision-making based on training models (Şahid 2022). Worldwide, the field is experiencing accelerated development and integration into life, work, and research. However, the computer infrastructure and cloud storage that make AI possible are a major source of environmental pollution, including atmospheric contaminants like nitrogen oxides and particulate matter. Despite these harms, federal policy under President Trump’s ad",
+      "authors": [
+        "Charlotte Bentley",
+        "Mazzy Dring",
+        "Hunter Levine",
+        "Samuele Novelli"
+      ],
+      "published": "2026-12-14",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7251391129",
+      "url": "https://doi.org/10.1007/s13296-026-01137-9",
+      "pdf": "",
+      "title": "Robust Performance Analysis of a Variable Stiffness System Using Reinforcement Learning Considering Stiffness Variation and Actuator Lag",
+      "summary": "",
+      "authors": [
+        "Wonsuk Park"
+      ],
+      "published": "2026-12-14",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W4210550998",
+      "url": "https://doi.org/10.1075/itl",
+      "pdf": "https://doi.org/10.1075/itl",
+      "title": "ITL - International Journal of Applied Linguistics",
+      "summary": "ITL - International Journal of Applied Linguistics is a refereed journal devoted to studies in the field of language acquisition in a multilingual society. It is particularly interested in manuscripts reporting on studies that apply a multidisciplinary approach to research on second/foreign language acquisition of any language, mother tongue education, educational linguistics, computer-assisted language learning, classroom-based research, language policy, and language assessment. ITL welcomes manuscripts that critically discuss the pedagogical or policy implications of research results. The jo",
+      "authors": [],
+      "published": "2026-12-11",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7135608299",
+      "url": "https://doi.org/10.21203/rs.3.rs-9124990/v1",
+      "pdf": "https://www.researchsquare.com/article/rs-9124990/v1.pdf",
+      "title": "Epigenetic Modulation of Reward Systems: Explaining Variability in Sensation Seeking Following Adverse Experiences",
+      "summary": "Adverse life experiences shape developmental trajectories, and are associated with heterogeneous behavioral outcomes. These divergent effects may reflect variability in epigenetic regulation within reward systems. This regulation is examined in relation to the behavioral expression of sensation seeking, conceptualized as a health-relevant behavioral phenotype. This study examined DNA methylation patterns in dopaminergic and opioid-related genes to explore how adversity is associated with differential reward-system methylation profiles in relation to sensation-seeking levels. Robust regression ",
+      "authors": [
+        "Topaz Romano",
+        "Rotem Leshem",
+        "Nadra Nasser Samra",
+        "Tsachi Ein‐Dor"
       ],
       "published": "2026-12-11",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
-      "id": "W7110500544",
-      "url": "https://doi.org/10.1016/j.jmateco.2026.103340",
-      "pdf": "https://www.sciencedirect.com/science/article/pii/S0304406826001278/pdf",
-      "title": "Assistance-proofness in ranking aggregation",
-      "summary": "We consider situations in which the final ranking of candidates is determined by rankings of multiple factors. For example, in Formula 1 racing, the annual ranking is determined by the results of many races. Depending on rules that aggregate rankings across multiple factors, a candidate can improve the final position of a fellow candidate by holding back her performance without dropping her own final position. We call the property of rules that prevent this kind of strategic manipulation assistance-proofness . First, we show that no scoring rule satisfies both assistance-proofness and weak Par",
+      "id": "W7204099272",
+      "url": "https://doi.org/10.1016/j.engappai.2026.116922",
+      "pdf": "https://doi.org/10.2139/ssrn.7345462",
+      "title": "Geometry-aware reinforcement learning for robust quadrotor formation control under intermittent communication",
+      "summary": "",
       "authors": [
-        "Ryoga Doi"
+        "Haowen Zhang",
+        "Qiuze Yu",
+        "Fanghong Liu",
+        "Yanli Shang",
+        "Chaoyu Zhang",
+        "Jiang Song",
+        "Jianjun He"
       ],
       "published": "2026-12-11",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7221145304",
+      "url": "https://doi.org/10.17230/ad-minister.49.1",
+      "pdf": "https://doi.org/10.17230/ad-minister.49.1",
+      "title": "You Are the Central Bank: An Experiential Simulation for Monetary Policy Education",
+      "summary": "Macroeconomics constitutes a core component of business school curricula because it provides students with a fundamental understanding of aggregate economic activity and the policy environment in which firms operate. Despite its relevance, the effective teaching of macroeconomics is often constrained by the complexity and abstract nature of its theoretical models. This manuscript presents initial findings from a pedagogical innovation in macroeconomics education grounded in experiential learning principles and titled You Are the Central Bank. The intervention is structured as a three-stage sem",
+      "authors": [
+        "Julián Andrés Díaz Tautiva",
+        "Juan Nicolas Tautiva-Molina"
+      ],
+      "published": "2026-12-11",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7224346984",
+      "url": "https://doi.org/10.3389/fped.2026.1995240",
+      "pdf": "https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2026.1995240/pdf",
+      "title": "Delay discounting and delay aversion in children aged 6 to 12 years with attention-deficit/hyperactivity disorder: a systematic review and meta-analysis",
+      "summary": "Background Children with attention-deficit/hyperactivity disorder (ADHD) are widely believed to prefer smaller immediate rewards over larger delayed ones. Earlier syntheses pooled this evidence across preschool, school-age and adolescent samples. They also drew mainly on delay-of-gratification tasks rather than discounting paradigms. Reward-related decision-making shifts with age, so combining age bands can blur developmental and diagnostic effects. Methods We restricted this review to school-aged children. Eligible studies compared children aged 6–12 years with a clinical ADHD diagnosis again",
+      "authors": [
+        "王斌",
+        "Jianing Fang",
+        "Xiang Qian"
+      ],
+      "published": "2026-12-11",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7233533290",
+      "url": "https://doi.org/10.31234/yaf23",
+      "pdf": "https://www.psyarxiv.org/files/82b74579416b4095f2145502ccb0aa4e602621802a88339e86a72f01fe6d9138/upload-9cb109c7080f97a5.pdf",
+      "title": "Emerging just-in-time adaptive interventions for psychological and neurological conditions: A scoping review",
+      "summary": "The management of psychological and neurological conditions is shifting toward personalized, real-time support. Just-in-time adaptive interventions deliver support at moments of need by adapting to an individual's changing internal state and external context. This scoping review mapped the emerging landscape of artificial intelligence-supported just-in-time adaptive interventions for psychological and neurological conditions, characterizing the use of rule-based logic, machine learning, and reinforcement learning approaches. Following the PRISMA extension for scoping reviews, we searched PubMe",
+      "authors": [
+        "Reet Kapur",
+        "Besa Bauta",
+        "Hsuan Chou",
+        "Hana Bauta",
+        "Jialang Liu",
+        "Keng-Yen Huang",
+        "Hyungrok Do"
+      ],
+      "published": "2026-12-11",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7237377577",
+      "url": "https://doi.org/10.1080/15213269.2026.2774142",
+      "pdf": "https://www.tandfonline.com/doi/pdf/10.1080/15213269.2026.2774142?needAccess=true",
+      "title": "When Loneliness Turns Disapproval into Reward: Dynamics of Digital Hate Perpetration, Online Feedback, and Life Satisfaction",
+      "summary": "Digital hate has become a pressing societal concern, raising questions about individual and social processes driving perpetrators. Drawing on Walther’s social approval theory, this cross-national survey used quota-representative adult online panel samples from Austria, France, Hungary, and Sweden (N = 4041) to examine the role of loneliness in associations between incivility and intolerance perpetration, online (dis-)approval, and life satisfaction. Path analyses revealed that loneliness was consistently associated with higher perpetration, which was in turn linked to both approval and disappr",
+      "authors": [
+        "Stephanie Bührer",
+        "Kevin Koban",
+        "Jörg Matthes"
+      ],
+      "published": "2026-12-11",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 2.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     }
   ]
