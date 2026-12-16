@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 09:03 UTC",
+  "generated_at": "2026-12-16 21:59 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -56,6 +56,49 @@
       "trending": 0.0
     },
     {
+      "id": "W7252413826",
+      "url": "https://doi.org/10.1108/ir-07-2026-0353",
+      "pdf": "",
+      "title": "Digital-twin-based improved soft actor-critic for dynamic path planning of a composite robotic platform",
+      "summary": "Purpose To address the issues of insufficient policy generalization, low training sample utilization and the difficulty of sim-to-real transfer for path planning of a composite robotic platform in complex dynamic environments, this paper aims to propose an improved soft actor-critic (SAC)-based path planning method, SAC-ATTN-LSTM-PER (SA-LP) and builds a Unity3D-based digital twin (DT) platform to provide a closed-loop environment for policy training and transfer validation. Design/methodology/approach Fixed-length observation sequences are first mapped to frame-level features, reweighted by s",
+      "authors": [
+        "Manlu Liu",
+        "Rui Long",
+        "Xiang Liu",
+        "Liping Gui"
+      ],
+      "published": "2026-12-16",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7163997984",
+      "url": "https://doi.org/10.1145/3801927.3858649",
+      "pdf": "https://doi.org/10.1145/3801927.3858649",
+      "title": "Harness Engineering for Physical AI: Robot Middleware Is the Harness Layer",
+      "summary": "Robot middleware faces a new role in the era of Physical AI. Learned policies, planners, and vision-language-action (VLA) models now enter deployed robots as causal participants on the control path, but the layer that integrates them with timing, scheduling, and network guarantees has not been named. Recent language-agent work has begun to name this layer, the harness, the external system that mediates tools, manages state, bounds resources, and records execution. This paper proposes that robot middleware is that harness. A Physical AI harness must mediate at control, computing, and communicat",
+      "authors": [
+        "Sanghoon Lee",
+        "Jiyeong Chae",
+        "Kyung‐Joon Park"
+      ],
+      "published": "2026-12-13",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 9.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 3.0
+    },
+    {
       "id": "W7241958228",
       "url": "https://doi.org/10.1145/3801927.3858653",
       "pdf": "https://doi.org/10.1145/3801927.3858653",
@@ -94,6 +137,25 @@
       "trending": 0.0
     },
     {
+      "id": "W7239638000",
+      "url": "https://openalex.org/W7239638000",
+      "pdf": "",
+      "title": "Assessment of Collision-Related Risks in Collaborative Robotics through Modeling and Machine Learning",
+      "summary": "The proliferation of collaborative robotic systems in industrial and service environments has introduced a fundamental friction between operational efficiency and physical safety. Over the last decade, safety in human–robot collaboration (HRC) has been regulated by conservative constraints derived from international standards such as ISO 10218 and ISO/TS 15066, which limit robot speed and interaction forces to guarantee safe operation under worst-case assumptions. While effective in reducing risk, these approaches rely on very simplified dynamic models and static safety margins that can restri",
+      "authors": [
+        "Alessio Caneschi"
+      ],
+      "published": "2026-12-16",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
       "id": "W7249050286",
       "url": "https://openalex.org/W7249050286",
       "pdf": "",
@@ -105,6 +167,135 @@
         "Elisa Alboni"
       ],
       "published": "2026-12-16",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7249779472",
+      "url": "https://doi.org/10.5281/zenodo.25016762",
+      "pdf": "https://zenodo.org/records/25016763/files/9.%20Rishabh%20Rajeshkumar%20Raval.pdf",
+      "title": "ROBO-PEDAGOGY IN ENGLISH LANGUAGE TEACHING: A CONCEPTUAL STUDY OF TRENDS AND CHALLENGES WITH SPECIAL REFERENCE TO HIGHER EDUCATION IN GUJARAT",
+      "summary": "English language instruction now has more options thanks to the expanding usage of educational technologies. Robo-pedagogy, which investigates how robotic technologies might enhance teaching and learning, is one emerging field. With a focus on Gujarati higher education, this study explores the growing importance of robots in English as a Foreign Language (EFL) and English as a Second Language (ESL) instruction. It talks about how robot-assisted language learning can help with vocabulary growth, speaking practice, listening, and pronunciation. It also takes into account issues including inadequ",
+      "authors": [
+        "R. R. Raval",
+        "A. K. Pathan"
+      ],
+      "published": "2026-12-16",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7252448752",
+      "url": "https://doi.org/10.1007/s11845-026-04711-6",
+      "pdf": "",
+      "title": "Robotic-assisted rehabilitation: integrating wearable sensors and AI-enhanced strategies for personalized treatments in Parkinson’s and Alzheimer’s disease",
+      "summary": "",
+      "authors": [
+        "Soroush Taherkhani",
+        "Mobina Ezzati",
+        "Negin Nami",
+        "Maryam Sohani",
+        "Atousa Janzadeh"
+      ],
+      "published": "2026-12-16",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7203871540",
+      "url": "https://doi.org/10.34133/icomputing.1851",
+      "pdf": "https://spj.science.org/doi/pdf/10.34133/icomputing.1851?download=true",
+      "title": "Vision-Language Models for Egocentric Video: From Hand-Object Interaction to Embodied AI",
+      "summary": "Egocentric video captures activities from the wearer’s perspective, providing a direct view of human attention, hand–object interaction, and goal-directed behavior. This perspective is increasingly important for wearable intelligence, assistive systems, human–robot interaction, and embodied artificial intelligence (AI), yet it introduces distinctive challenges including egomotion, occlusion, small active objects, viewpoint-dependent appearance, and long-range temporal dependencies. Vision-language models (VLMs) offer a promising foundation for addressing these challenges by linking visual obse",
+      "authors": [
+        "Fatemeh Ziaeetabar",
+        "Fatemeh Ziaeetabar"
+      ],
+      "published": "2026-12-13",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7219650986",
+      "url": "https://openalex.org/W7219650986",
+      "pdf": "http://siit.ugatu.su/index.php/journal/article/download/367/456",
+      "title": "Разработка автоматизированной системы интеллектуального управления водоснабжением озеленённых территорий",
+      "summary": "This paper proposes a method for developing an intelligent automated management system for the green areas of a university campus, using Sumgait State University as a case study, based on an electronic map, the Internet of Things (IoT), machine learning, mobile robotics, and an unmanned aerial vehicle (UAV). The research object is the spatially distributed green infrastructure of a university campus, including lawns, trees, shrubs, and flower zones that require continuous monitoring, optimal water supply, and regular maintenance. A matrix-based electronic map model is developed, in which the c",
+      "authors": [
+        "Х. Керимова"
+      ],
+      "published": "2026-12-13",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7235318005",
+      "url": "https://doi.org/10.1145/3857800",
+      "pdf": "https://doi.org/10.1145/3857800",
+      "title": "Overview of Deep Learning-based Visual Localization Methods",
+      "summary": "Visual localization seeks to estimate the six degrees-of-freedom (6-DoF) camera pose from a single-input image and has found extensive applications in augmented reality, mobile robotics, and autonomous driving. This article provides an overview of the current landscape of visual localization. We present a comprehensive review of mainstream deep learning-based visual localization approaches. Organized around the central theme of data association, this review systematically examines three primary technical paradigms: (1) Absolute Pose Regression (APR), which employs a convolutional neural networ",
+      "authors": [
+        "Jintao Zheng",
+        "Jinpu Zhang",
+        "Zhongyan Niu",
+        "Zhen Tan",
+        "Ming Li",
+        "Dewen Hu"
+      ],
+      "published": "2026-12-13",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7250715162",
+      "url": "https://doi.org/10.7897/2277-4343.176198",
+      "pdf": "https://doi.org/10.7897/2277-4343.176198",
+      "title": "INTEGRATING A MULTIMODAL INTERVENTION IN THE CLINICAL MANAGEMENT OF SENSORIMOTOR POLYNEUROPATHY: A CASE REPORT",
+      "summary": "Sensorimotor polyneuropathy, characterized by degeneration of the myelin sheath or axons, causes motor and sensory impairments including weakness, numbness, tingling, fatigue, and balance difficulties. Conventional treatments focus on symptom management, but challenges remain regarding aetiology, severity, and long-term care. This case report evaluates the effectiveness of a multimodal intervention integrating Ayurveda, physiotherapy, robotics, reflexology, and dietary management in a 70-year-old male with a 1.5-year history of progressive bilateral lower limb weakness, distal sensory loss, re",
+      "authors": [
+        "Shirin Kanjirampokkil",
+        "Fathima PV",
+        "Remya CV",
+        "Sakkariya KN",
+        "Safna Hussan KP"
+      ],
+      "published": "2026-12-13",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -256,66 +447,15 @@
       "trending": 0.0
     },
     {
-      "id": "W7252398900",
-      "url": "https://doi.org/10.1007/s11517-026-03734-6",
+      "id": "W7248888952",
+      "url": "https://openalex.org/W7248888952",
       "pdf": "",
-      "title": "Gated sparse attention U-Net transformer with reinforcement learning for 3D intracerebral hemorrhage segmentation in brain CT",
-      "summary": "",
+      "title": "De rol van ruimtelijke herinneringen in stedelijke wederopbouw na een ramp. De casus Ieper.",
+      "summary": "This dissertation examines the role of spatial memories in urban reconstruction after disaster and is positioned at the intersection of memory, place, heritage and reconstruction. Spatial memories are understood as embodied, sensory scenes of an environment that are neither singular nor static, but multi-layered and dynamic. When a familiar environment is destroyed by a disaster, the relationship between place and memory is distorted as the perceived space no longer aligns with the remembered place. This undermines orientation and distorts spatial memories and may produce a sense of alienation",
       "authors": [
-        "Sana Ullah",
-        "Gabin Kim",
-        "Dongwook Lee",
-        "Hafiz Zahid Tufail",
-        "Kangsan Lee",
-        "Sunghyun Park",
-        "Joon-Young Kim",
-        "Tae‐Seong Kim"
+        "Marie Nevejan"
       ],
       "published": "2026-12-16",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7224860084",
-      "url": "https://doi.org/10.1145/3862739.3863369",
-      "pdf": "https://doi.org/10.1145/3862739.3863369",
-      "title": "Aligning Medical Vision Language Models at the Capability Boundary with Entropy Adaptive Rubric Grounding",
-      "summary": "Medical diagnostic reasoning requires verifiable links between visual evidence and clinical knowledge, yet current medical vision language models are aligned with objectives that reward the wrong behavior: supervised fine tuning spreads gradient uniformly across tokens, so easy cases dominate while clinically critical boundary cases saturate prematurely, and sparse verifiable rewards supervise only answer correctness, a single bit that cannot express whether reasoning is anatomically grounded, which invites reward hacking through answer shortcuts. We propose MedCBR, a two stage framework coupl",
-      "authors": [
-        "He Bai",
-        "Jiaqi Zeng",
-        "Chunzheng Zhu"
-      ],
-      "published": "2026-12-13",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7233518869",
-      "url": "https://openalex.org/W7233518869",
-      "pdf": "https://eprints.whiterose.ac.uk/id/eprint/247880/1/Hasaan_Competence_without_Performance.pdf",
-      "title": "Competence without Performance: Representation Without Control on ARC-AGI-3",
-      "summary": "DreamerV3 world models master more than 150 control tasks under a single configuration, from Atari to collecting diamonds in Minecraft from scratch. Tiny Recursive Models of at most 7M parameters report 87% on Sudoku-Extreme, 85% on Maze-Hard and 45% on ARC-AGI-1, above language models orders of magnitude larger. We put both through one Gymnasium-and DreamerV3compatible substrate for ARC-AGI-3, a benchmark of interactive games whose rules and goals must be inferred by playing them, and both collapse: 0.005 and 0.018 against a human-parity 1.0, over six games and two seeds, with cross-game pret",
-      "authors": [
-        "Hasaan Ahmad",
-        "Yuxuan Sun",
-        "Ali Zahin",
-        "Vaibhav Mehra",
-        "Soumya Banerjee"
-      ],
-      "published": "2026-12-13",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -323,152 +463,6 @@
       "score": 3.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
-      "trending": 3.0
-    },
-    {
-      "id": "W7250711715",
-      "url": "https://doi.org/10.1145/3862739.3863223",
-      "pdf": "https://doi.org/10.1145/3862739.3863223",
-      "title": "TieGuard-DPO: Mitigating Preference Overoptimization in Diffusion Models with Tie Feedback",
-      "summary": "DPO-based post-training for text-to-image models typically discards tie pairs. Under proxy rewards, small score differences further hard-rank these ambiguous pairs. This turns unreliable differences into deterministic labels whose induced preference margins are continually amplified by DPO, causing proxy-reward overoptimization and reward hacking. We call the resulting drift of tie-pair preferences relative to the reference model Tie Polarization, and introduce the Tie Polarization Score (TPS) to quantify it. To mitigate this failure, we propose TieGuard-DPO, which incorporates tie feedback to",
-      "authors": [
-        "Jiayi Li",
-        "Kian Ming Lim",
-        "Chin Poo Lee"
-      ],
-      "published": "2026-12-13",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250732059",
-      "url": "https://doi.org/10.1145/3862739.3863319",
-      "pdf": "https://doi.org/10.1145/3862739.3863319",
-      "title": "Beyond Temporal Proximity: Multimodal Content-Aware Boundary Evaluation for Long-Video Chaptering",
-      "summary": "Long-video chaptering supports efficient browsing of lectures, tutorials, and recorded events. A small temporal boundary error can preserve a chapter transition or move important visual, spoken, or on-screen-text content into an adjacent chapter. We introduce MPBM, the Multimodal Preservation-Based Boundary Metric, to quantify content preservation across such boundary displacements. A deterministic time-only ordered matching fixes eligible pairs. Visual, speech, and spatial-OCR adapters estimate crossed-content damage, and product fusion yields interpretable preservation credit. MPBM-F1 combin",
-      "authors": [
-        "YuXiang Wang",
-        "ZhiPing Xu",
-        "Jinghan Tang",
-        "WeiXuan Zhong",
-        "Yan Liu"
-      ],
-      "published": "2026-12-13",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250840128",
-      "url": "https://doi.org/10.31224/8878",
-      "pdf": "https://engrxiv.org/preprint/download/8878/14676/12860",
-      "title": "How Much of a Simulator Gap Is Visual? A Physics-by-Renderer Factorial for Learned Pick-and-Place Policies",
-      "summary": "Policies trained in one simulator often score lower in another. It is unclear whether the cause is how the scene looks, how objects move, or chance between training runs. We study this on one pick-and-place task with two robots (SO-101 and ViperX 300 S) and two main simulators (MuJoCo and Isaac Sim), supported by a third held-out renderer (Newton) for testing generalization. Policies are trained on MuJoCo and tested on Isaac Sim. To separate looks from physics, we also test MuJoCo’s physics with Isaac Sim’s images, and the reverse. On the SO-101, the success of ACT, an imitation-learning polic",
-      "authors": [
-        "Aulia Khilmi Rizgi"
-      ],
-      "published": "2026-12-13",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7222440078",
-      "url": "https://doi.org/10.4253/wjge.127023",
-      "pdf": "https://www.f6publishing.com/Forms/Main/DownloadFile.aspx?type=m&typeid=2&id=127023&filepath=8E31D0401EB18CD6271A9142AB7E05E3005837B6ED0102105BBA6CA4A1900CA468B80EB293BB1911",
-      "title": "From pixels to prevention: Can artificial intelligence transform the endoscopic management of colorectal neoplasia?",
-      "summary": "In this literature narrative review of artificial intelligence (AI) technologies for colorectal endoscopy (PubMed/MEDLINE, EMBASE, and Cochrane Library, January 2015 to June 2026, with supplementary hand-searching), the “pixels-to-prevention” paradigm - image interpretation → detection → characterization → clinical decision → treatment quality → surveillance → prevention - is employed to examine whether the well-evidenced performance characteristics of AI can actually be tied to effective cancer prevention rather than merely listing out the different types of applications of AI that were repor",
-      "authors": [
-        "Muhammad Abdul Haseeb Khan",
-        "Abdullah Saeed",
-        "Hafiz Hanzala Tufail",
-        "Bakhtiar Ameer Tahir",
-        "Ehtezaz Khan Ali Zai"
-      ],
-      "published": "2026-12-16",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7240795658",
-      "url": "https://openalex.org/W7240795658",
-      "pdf": "",
-      "title": "Computationeel ontworpen 3D-geprinte passieve shims voor preklinische in vivo-MRI",
-      "summary": "Magnetic resonance imaging (MRI) is a non-invasive medical imaging technique that is widely used in both clinical practice and research. Unfortunately, MRI data acquisition is inherently slow and signal-to-noise ratio (SNR) starved. Therefore, scanner access is limited and scans are relatively long, costly, and susceptible to motion artefacts. One of the most efficient ways to improve the SNR is by making the receive coils, which are used to pick up the signal, closely fit the subject to be imaged. However, the high cost of such coils prevents a tailored design. Because of the resulting large ",
-      "authors": [
-        "An Vanduffel"
-      ],
-      "published": "2026-12-16",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7245774045",
-      "url": "https://openalex.org/W7245774045",
-      "pdf": "",
-      "title": "Tactile Terrains:Rebalancing Human Agency and Material Literacy in a Screen-Saturated Illustration Studio (Hybrid Fieldcraft)",
-      "summary": "In Ronald Barnett’s framing of the ‘supercomplex’ university, creative arts students face a familiar dilemma: digital tools have made image-making completely frictionless, but that ease often breeds screen fatigue and visually homogenised work. When research and mark-making never leave the screen, students risk losing their material literacy and tactile intuition. To address this, we developed ‘hybrid fieldcraft’ a studio framework tested across our undergraduate illustration modules that introduces deliberate friction into the creative process. Rather than starting at a screen, students take ",
-      "authors": [
-        "Sean Battle"
-      ],
-      "published": "2026-12-16",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7251670364",
-      "url": "https://doi.org/10.1515/jwl-2026-0147",
-      "pdf": "https://doi.org/10.1515/jwl-2026-0147",
-      "title": "Multilingual media languaging as ecological practice in Morocco: water, land, and livelihood in digital media",
-      "summary": "In Morocco, water scarcity, land degradation, and fragile livelihoods have become part of everyday life and are increasingly discussed in digital media. Drawing on naturalised ecolinguistics, this study examines Moroccan media languaging as an ecological practice, a multilingual and multimodal activity unfolding across several timescales through which media display and consolidate a largely implicit vision of water, land, and livelihood. Through a situated construal, an interpretation made explicit and built from within the repertoire that the audience shares, it analyses four YouTube videos v",
-      "authors": [
-        "Mohamed Mliless",
-        "Hicham Laabidi",
-        "Zayneb Saadallah",
-        "El Mehdi El Madani"
-      ],
-      "published": "2026-12-16",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
       "trending": 0.0
     },
     {
@@ -498,43 +492,52 @@
       "trending": 0.0
     },
     {
-      "id": "W7252396767",
-      "url": "https://doi.org/10.2991/978-94-6239-925-9_24",
-      "pdf": "https://doi.org/10.2991/978-94-6239-925-9_24",
-      "title": "Deep Reinforcement Learning for Money Management: A Comparative Study of Discrete and Continuous Control in Forex Markets",
+      "id": "W7252434628",
+      "url": "https://doi.org/10.13140/rg.2.2.29616.60169",
+      "pdf": "",
+      "title": "Topographic Mapping of Policy Vulnerability Surfaces via Systematic Perturbation Probing for Preemptive Manipulation Failure Mitigation",
       "summary": "",
       "authors": [
-        "Ayoub Sabri",
-        "Tariq Rachid"
+        "Haruto Nishikawa",
+        "Mei Takahashi",
+        "Kenta Morishita",
+        "Yui Nakamura",
+        "Daichi Fujimoto",
+        "Seo Nayun"
       ],
       "published": "2026-12-16",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 2.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
       "trending": 0.0
     },
     {
-      "id": "W7252431187",
-      "url": "https://doi.org/10.1007/978-3-032-22648-8_6",
+      "id": "W7252442926",
+      "url": "https://doi.org/10.13140/rg.2.2.26261.15841",
       "pdf": "",
-      "title": "Reinforcement Learning in the Context of Energy System Digital Twins",
+      "title": "Inverse Fault Diagnosis via Trajectory Counterfactuals for Self-Correcting Denoising-Based Manipulation Controllers",
       "summary": "",
       "authors": [
-        "Daniel Bayer",
-        "Marco Pruckner"
+        "Elias H Mäkinen",
+        "Freja L Bergström",
+        "Nikolai Petrovic",
+        "Aino K Lehtonen",
+        "Marcus J Lindqvist",
+        "Sofia E Rantanen",
+        "Sun Yede"
       ],
       "published": "2026-12-16",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 2.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
       "trending": 0.0
     }
   ]
