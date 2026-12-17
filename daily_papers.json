@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 01:14 UTC",
+  "generated_at": "2026-12-17 18:45 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -9,16 +9,15 @@
   "count": 24,
   "papers": [
     {
-      "id": "W7251567931",
-      "url": "https://doi.org/10.5281/zenodo.25179113",
-      "pdf": "https://doi.org/10.5281/zenodo.25179113",
-      "title": "BAS-RL: battery-aware reinforcement learning for monitoring-preserving federated learning on wearable ECG devices",
-      "summary": "Code, trained policies and per-run results for the manuscript \"Battery-aware reinforcement learning for monitoring-preserving federated learning on wearable ECG devices\" (J. Venkatesh and A. Viswanathan, Vellore Institute of Technology). BAS-RL is a masked proximal policy optimisation (PPO) scheduler that decides, in every round of split federated learning, how many wearable ECG devices train, which ones and for how many local epochs. A monitoring reserve (95% predictive quantile of the wait until the next charge plus a 4 h margin) masks every training action that would leave a device unable t",
+      "id": "W7252535533",
+      "url": "https://doi.org/10.5281/zenodo.25309349",
+      "pdf": "https://doi.org/10.5281/zenodo.25309349",
+      "title": "Seq 401_ From Othello to the Abacus (Soroban): Why Physical Infrastructure Demands Exact Positional Arithmetic Rather Than Heuristic Game-Score Optimization (310.15 K)",
+      "summary": "Transitioning in early childhood from Othello to the Japanese abacus (soroban) reveals an irreducible epistemological divide at the foundation of modern computing: arithmetic is not a game, and physical reality admits only an exact, unique solution—never an ambiguous heuristic score. While contemporary frontier AI—originating from board-game minimax heuristics, Monte Carlo Tree Search, Atari pixel score maximization (Seq 395_, 10.5281/zenodo.25275426), and RLHF scalar reward approximation—frames intelligence as expected-value optimization where local errors remain acceptable so long as aggrega",
       "authors": [
-        "J Venkatesh",
-        "Viswanathan A"
+        "Yoko(洋子) Hasebe (長谷部)"
       ],
-      "published": "2026-12-14",
+      "published": "2026-12-17",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -40,6 +39,73 @@
         "Jasper Arnold",
         "Riley Hackett",
         "Om Shah"
+      ],
+      "published": "2026-12-17",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7252537940",
+      "url": "https://doi.org/10.1108/tr-06-2026-0918",
+      "pdf": "",
+      "title": "Employee−robot collaboration in hospitality service delivery",
+      "summary": "Purpose While service robots are rapidly reshaping hotel operations, the optimal service provider type in service delivery remains unclear. Drawing on robotic role theory and the fit between individuals, task and technology framework, this study aims to examine how employee−robot collaboration, as a service delivery mode, interacts with task complexity to influence hotel guests’ continuous usage intention through perceived competence. Design/methodology/approach This study combined two experiments with follow-up interviews involving Chinese hotel guests. ANOVA and the PROCESS macro were used t",
+      "authors": [
+        "Xiaoxiao Song",
+        "Huimin Gu",
+        "Xi Yu Leung",
+        "Yang Zhang",
+        "LING Xiaodie"
+      ],
+      "published": "2026-12-17",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7252581595",
+      "url": "https://doi.org/10.24875/cirue.m26000989",
+      "pdf": "https://doi.org/10.24875/cirue.m26000989",
+      "title": "Technological advances and comparative analyses of robotic surgery in the management of gynecologic cancer: surgical systems, evidence, and clinical outcomes",
+      "summary": "",
+      "authors": [
+        "Andrés A. Santillán-González",
+        "Antonio Santillán-Gómez",
+        "Lucy Salum-Rodríguez",
+        "Maria Fernanda Zalapa-Gómez"
+      ],
+      "published": "2026-12-17",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7252601851",
+      "url": "https://doi.org/10.1108/ir-08-2026-0447",
+      "pdf": "",
+      "title": "Design and experimental evaluation of a hand-inspired compliant robotic hygiene end-effector for wet-contact wiping",
+      "summary": "Purpose This study aims to present a hand-inspired compliant robotic hygiene end-effector for wet-contact wiping in assistive bathing applications. It compares complete rigid and compliant interface configurations in terms of contact coverage, force distribution and temporal contact behavior. Design/methodology/approach Human wiping trials were conducted to establish reference interaction-force ranges. A 25-taxel tactile sensing array was integrated into the end-effector. Rigid and compliant configurations were evaluated using ten matched experimental trial pairs under consistent robot geometr",
+      "authors": [
+        "Arfan Ali Mohammed Qasem",
+        "Liang Han",
+        "Mohammed Ali Abdulrahman AL-Shameri",
+        "Muhammad Sibtain"
       ],
       "published": "2026-12-17",
       "primary_category": "openalex",
@@ -320,71 +386,15 @@
       "trending": 0.0
     },
     {
-      "id": "W7250878929",
-      "url": "https://doi.org/10.1007/s11701-026-04104-y",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/s11701-026-04104-y.pdf",
-      "title": "Robotic management of Morgagni hernias in pediatric and adult populations: a stratified systematic review and descriptive analysis",
-      "summary": "Morgagni hernia is a rare anterior diaphragmatic defect carrying a lifelong risk of incarceration and strangulation, so repair is advised. Robotic repair has gained popularity, but the evidence is confined to isolated case reports and small series and has never been synthesised across the age spectrum. PubMed, CENTRAL, Web of Science and Scopus were searched from inception to 28 August 2026, with citation searching, for robotic-assisted Morgagni hernia repair at any age (PROSPERO CRD420261494221). Screening and individual-patient-data extraction were duplicated, applying an outcome-specific as",
+      "id": "W7252558520",
+      "url": "https://doi.org/10.5281/zenodo.25311079",
+      "pdf": "https://doi.org/10.5281/zenodo.25311079",
+      "title": "The cost of waiting for gradient agreement in online policy learning: replication package",
+      "summary": "Overview This release accompanies the research preprint The Cost of Waiting for Gradient Agreement in Online Policy Learning by Gabe Spound. The study investigates a fundamental question in online reinforcement learning. When policy gradient estimates are noisy, should a learner update immediately or accumulate additional evidence until independent gradient estimates agree? We evaluate whether improved gradient reliability compensates for the opportunity cost of delaying policy improvement. Key findings On the held-out ISOLET task, immediate Adam updates consistently outperformed adaptive grad",
       "authors": [
-        "Ahmed Amgad",
-        "Pasant Salman",
-        "Ranya Nagib Mohamed",
-        "Maan Osman Mohamed",
-        "Shams Wagdy Badwy",
-        "Helen Sadik",
-        "Christine Ezzat",
-        "Karim Elfeqi",
-        "Sara T. Zaki",
-        "Fouad Hanna"
+        "Gabe Spound"
       ],
-      "published": "2026-12-14",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250890195",
-      "url": "https://doi.org/10.1007/s11701-026-04362-w",
-      "pdf": "",
-      "title": "The association of age with clinical outcomes and implant survival after robotic-assisted unicompartmental knee arthroplasty",
-      "summary": "",
-      "authors": [
-        "Tianlong Gao",
-        "Jiaqi Dong",
-        "Kunyi Zhao",
-        "Zheng Tang",
-        "Huimin Yan",
-        "Haining Zhang",
-        "Tao Li"
-      ],
-      "published": "2026-12-14",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7250354346",
-      "url": "https://doi.org/10.1108/aisbe-04-2026-0012",
-      "pdf": "https://doi.org/10.1108/aisbe-04-2026-0012",
-      "title": "Human-in-the-loop reinforcement learning for autonomous crack inspection in construction environments",
-      "summary": "Purpose Quality control and site monitoring are critical for structural safety, efficiency, and project timelines. Traditional inspection relies on manual labour, is time-consuming, and exposes personnel to hazards. This study presents a human-in-the-loop autonomous crack inspection framework combining reinforcement learning with computer vision, enabling human override to ensure safe human–robot collaboration. Design/methodology/approach A mobile robot navigates a simulated construction environment using reward feedback from YOLOv8-based detection. The task is formulated as an Markov decision",
-      "authors": [
-        "Charles Roland Haruna",
-        "Ransford Okpel Tamanja",
-        "Maame G. Asante-Mensah",
-        "Barbie Eghan-Yartel"
-      ],
-      "published": "2026-12-14",
+      "published": "2026-12-17",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -474,6 +484,28 @@
       "trending": 0.0
     },
     {
+      "id": "W7250354346",
+      "url": "https://doi.org/10.1108/aisbe-04-2026-0012",
+      "pdf": "https://doi.org/10.1108/aisbe-04-2026-0012",
+      "title": "Human-in-the-loop reinforcement learning for autonomous crack inspection in construction environments",
+      "summary": "Purpose Quality control and site monitoring are critical for structural safety, efficiency, and project timelines. Traditional inspection relies on manual labour, is time-consuming, and exposes personnel to hazards. This study presents a human-in-the-loop autonomous crack inspection framework combining reinforcement learning with computer vision, enabling human override to ensure safe human–robot collaboration. Design/methodology/approach A mobile robot navigates a simulated construction environment using reward feedback from YOLOv8-based detection. The task is formulated as an Markov decision",
+      "authors": [
+        "Charles Roland Haruna",
+        "Ransford Okpel Tamanja",
+        "Maame G. Asante-Mensah",
+        "Barbie Eghan-Yartel"
+      ],
+      "published": "2026-12-14",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
       "id": "W7222988669",
       "url": "https://openalex.org/W7222988669",
       "pdf": "https://aisel.aisnet.org/context/icis2026/article/1184/viewcontent/3516_doc.pdf",
@@ -497,20 +529,15 @@
       "trending": 0.0
     },
     {
-      "id": "W4410916824",
-      "url": "https://doi.org/10.1162/neco.a.1601",
-      "pdf": "https://arxiv.org/pdf/2510.12259",
-      "title": "Local Background Features Matter in Out-of-Distribution Detection",
-      "summary": "Out-of-distribution (OOD) detection is crucial when deploying deep neural networks in the real world to ensure the reliability and safety of their applications. One main challenge in OOD detection is that neural network models often produce overconfident predictions on OOD data. Existing methods address this issue by using auxiliary OOD data sets, generating fake OOD images, or synthesizing pseudo-OOD features, but these methods often require additional data sources, generation pipelines, or extra training components. In this study, we propose a local background feature fine-tuning framework f",
+      "id": "W7252553845",
+      "url": "https://doi.org/10.5281/zenodo.25291978",
+      "pdf": "https://doi.org/10.5281/zenodo.25291978",
+      "title": "Local Self-Union of Subdivision Surfaces with Sides Determined by Skin Weights, and Per-Pose Joint Replacement Patches",
+      "summary": "When a character modeled as a subdivision surface and skinned to a skeleton is posed, the surface penetrates itself on the inner side of the elbows, knees and hip joints. In applications that fix a pose for fabrication (3D printing, etc.) or for still images, the interpenetration must be resolved, the joint must become a single connected surface, and the result must remain editable. This paper discloses the following method. (1) Each face of the cage (control mesh) is assigned to the bone (side) whose sum of skin weights over the face's vertices is largest, and the intersecting sides are divid",
       "authors": [
-        "Jinlun Ye",
-        "Zhuohao Sun",
-        "Yiqiao Qiu",
-        "Qiu Li",
-        "Zhijun Tan",
-        "Ruixuan Wang"
+        "djinnstack"
       ],
-      "published": "2026-12-14",
+      "published": "2026-12-17",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -518,57 +545,6 @@
       "score": 4.5,
       "pick": "Computer Vision",
       "pick_emoji": "👁",
-      "trending": 2.0
-    },
-    {
-      "id": "W7134907438",
-      "url": "https://doi.org/10.13052/jmm1550-4646.2253",
-      "pdf": "https://journals.riverpublishers.com/index.php/JMM/article/download/33123/24429",
-      "title": "Multi-Model Approach for Autonomous Driving: A Comprehensive Study on Traffic Sign, Vehicle, and Lane Detection and Behavioral Cloning",
-      "summary": "Deep learning and computer vision techniques have become increasingly important in the development of self-driving cars. The study proposes a deep learning-based approach that incorporates pre-trained and custom-made neural networks for four critical challenges in autonomous driving: traffic sign classification, vehicle detection, lane detection, and behavioral cloning. The proposed methodology integrates several innovative techniques, such as geometric and color transformations for data augmentation, image normalization, and transfer learning for improved feature extraction, generalization, a",
-      "authors": [
-        "Kanishkha Jaisankar",
-        "Pranav Mothabhau Pawar",
-        "Diana Susan Joseph",
-        "Raja Muthalagu",
-        "Mithun Mukherjee",
-        "Dnyaneshawar Mantri",
-        "Ramjee Prasad"
-      ],
-      "published": "2026-12-14",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 1.0
-    },
-    {
-      "id": "W7166657661",
-      "url": "https://doi.org/10.1038/s41597-026-08738-3",
-      "pdf": "https://www.nature.com/articles/s41597-026-08738-3_reference.pdf",
-      "title": "Multi-sensor dataset of a tendon-driven continuum robot in dynamic motion",
-      "summary": "We present a multi-sensor dataset of a single-segment tendon-driven continuum robot undergoing quasi-static motions, dynamic trajectories, and contact interactions with a tracked object in the workspace. Six sensing modalities are recorded synchronously: optical motion capture of five disk poses along the backbone, fiber-optic distributed strain sensing (with shape reconstruction), tendon tension and displacement, base force–torque, and an external object pose and contact force. The dataset is organized into three subsets targeting distinct research tasks: quasi-static configurations for mecha",
-      "authors": [
-        "Andrea Gotelli",
-        "Tongjia Zheng",
-        "Angela Peloso",
-        "Spencer Teetaert",
-        "Puspita Triana Dewi",
-        "Greg Zetko",
-        "Chengnan Shentu",
-        "Jessica Burgner-Kahrs"
-      ],
-      "published": "2026-12-14",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
       "trending": 0.0
     }
   ]
