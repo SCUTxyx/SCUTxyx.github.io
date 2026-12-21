@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 22:58 UTC",
+  "generated_at": "2026-12-21 21:55 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -9,17 +9,63 @@
   "count": 24,
   "papers": [
     {
-      "id": "W7252982723",
-      "url": "https://doi.org/10.20965/jrm.2026.p1711",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1711",
-      "title": "Centipede-Inspired Decentralized Control for Multi-Legged Robots Capable of Adaptive Transitions Between Walking and Peristalsis",
-      "summary": "Centipedes can adapt to diverse environments by leveraging qualitatively different locomotor patterns, such as walking, climbing, and swimming. Understanding the underlying mechanisms of this situation-dependent locomotion is crucial for robotics applications, as such adaptability is a key factor in expanding the range of navigable environments. In this study, we investigated centipede locomotion in the narrow aisle, an environment that has remained unexplored. Our observations revealed that centipedes utilize peristalsis (a wave of trunk extension and contraction) for propulsion in the narrow",
+      "id": "W7252707819",
+      "url": "https://doi.org/10.1108/ijpcc-07-2026-0522",
+      "pdf": "",
+      "title": "Margin-ranked implicit Q-learning for offline two-sided task recommendation in crowdsourcing",
+      "summary": "Purpose Task recommendation in crowdsourcing must serve two stakeholders simultaneously: workers seeking tasks aligned with their expertise, and requesters seeking high-quality contributions. Existing RL approaches either rely on online interaction, which is impractical on a production platform, or apply standard offline RL whose Bellman regression objective is misaligned with the ranking-based nature of recommendation. This paper aims to address this mismatch by incorporating a ranking-aware objective into offline reinforcement learning for crowdsourcing task recommendation. Design/methodolog",
       "authors": [
-        "Daisuke AKAI",
-        "Kotaro Yasui",
-        "Akio Ishiguro"
+        "Wen Qiu",
+        "Junqin Hao",
+        "Kou Xuri",
+        "Hiroshi Masui"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-18",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 12.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7130820614",
+      "url": "https://doi.org/10.4271/2026-99-3204",
+      "pdf": "https://doi.org/10.2139/ssrn.6281824",
+      "title": "Vision-and-Speech-Guided Robotic Arm Collaboration via Large Models for Smart Industrial Environments",
+      "summary": "In modern industrial environments with hazardous materials, dense dust, or radiation exposure, collaborative robotic arms require high-precision non-contact grasping. However, dense and unstructured workspaces challenge both speech recognition and visual detection. Existing solutions often lack adaptability and generalization, hindering deployment in resource-constrained systems. To address this, we propose LM-MG, a multimodal grasping strategy that integrates a large language model with lightweight visual recognition. Our approach includes an optimized E-Branchformer acoustic encoder and a co",
+      "authors": [
+        "Haodong Luo",
+        "Mingshan Xie",
+        "Wei Zhang"
+      ],
+      "published": "2026-12-18",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 12.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W4385376871",
+      "url": "https://doi.org/10.3390/s26248014",
+      "pdf": "https://www.mdpi.com/1424-8220/26/24/8014/pdf",
+      "title": "RGB-D Visual SLAM for Indoor Scenarios with Weak Texture and Large Scale",
+      "summary": "Visual Simultaneous Localization and Mapping (SLAM) is a foundational technology for robotics, autonomous navigation, and augmented reality. However, indoor environments with weak texture or long viewing distances that exceed the depth-sensing range of consumer RGB-D cameras frequently cause pose drift and tracking failure. In this paper, we propose a CPU-only direct sparse RGB-D SLAM system to address these challenges. Building upon sliding-window photometric optimization and hybrid 2D–3D Sim(3) loop closure, we introduce adaptive weak-texture gradient point selection, scale-invariant bilater",
+      "authors": [
+        "Dewei Liu",
+        "Wenbin Wang",
+        "Zhelun Ma",
+        "Jianyu Yang",
+        "Lina Hao",
+        "Tianbiao Yu"
+      ],
+      "published": "2026-12-18",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -30,164 +76,132 @@
       "trending": 0.0
     },
     {
-      "id": "W7252996679",
-      "url": "https://doi.org/10.1007/978-3-032-32895-3_27",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32895-3_27.pdf",
-      "title": "Potential of Robotic Automation in Electroplating",
-      "summary": "Robotic automation holds significant potential to transform electroplating by addressing key challenges in handling, process consistency, and environmental impact. This paper explores how robots can alleviate worker exposure to toxic substances, enabling safer operating conditions and higher process reliability. It further examines how inline quality assurance can be achieved by utilizing robotic part handling, allowing real-time defect detection and corrective measures. Another focal point is precision manipulation of workpieces in the plating bath, which can optimize current density distribu",
+      "id": "W7238749124",
+      "url": "https://doi.org/10.1007/s11701-026-04344-y",
+      "pdf": "https://www.researchsquare.com/article/rs-11497893/latest.pdf",
+      "title": "Robotic surgery for congenital ureteral obstruction in adult duplex system: techniques and short-term outcomes",
+      "summary": "We describe the surgical techniques and midterm outcomes of two robot-assisted approaches for adult duplex collecting system (DCS) with ureteral strictures. Between August 2023 and January 2026, 51 adults with DCS and ureteral strictures underwent robot-assisted surgery, assigned to heminephrectomy (resection, n = 23) or upper urinary tract reconstruction (reconstruction, n = 28). Primary outcomes were the 6-month change in affected-side estimated glomerular filtration rate (eGFR) and overall success; secondary outcomes included operative time, estimated blood loss, transfusion, hospital stay,",
       "authors": [
-        "Max Nicolaysen",
-        "Jan-Erik Rath",
-        "Thorsten Schüppstuhl"
+        "Zhi Li",
+        "Chao Gao",
+        "Shujun Yang",
+        "Fang Wang",
+        "Hanfeng Wang",
+        "余飞",
+        "Yundong Xuan",
+        "Kailong Wang",
+        "Xiaohang Li",
+        "Yi Long",
+        "Xu Zhang",
+        "Run Zhu",
+        "Yang Fan"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 9.0,
+      "score": 6.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
       "trending": 0.0
     },
     {
-      "id": "W7253010669",
-      "url": "https://doi.org/10.20965/jrm.2026.p1683",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1683",
-      "title": "Measurement-Guided Transparency Framework and Preliminary Validation for Same-Space Human–Robot Collaborative Echography on EARs",
-      "summary": "Ultrasound image quality is highly influenced by the operators’ embodied skills, which impose chronic physical workload and hinder skill transfer. This paper presents a measurement-guided transparency framework for same-space human–robot collaborative echography, along with a preliminary validation under this framework using echography assisted robotics (EARs). Our focus is not on the superiority of a single sensor or control law, but on a reproducible evaluation procedure that links force sensing, biomeasurements, motion capture, and image metrics across physical, cognitive, and sensory trans",
+      "id": "W7250245185",
+      "url": "https://doi.org/10.1007/s11701-026-04396-0",
+      "pdf": "https://doi.org/10.1007/s11701-026-04396-0",
+      "title": "Robotic versus video-assisted thoracoscopic lobectomy in high-risk patients with non-small cell lung cancer: a multicenter propensity-matched study",
+      "summary": "Background Whether robotic-assisted thoracoscopic surgery (RATS) offers additional perioperative benefits over video-assisted thoracoscopic surgery (VATS) in high-risk patients undergoing lobectomy for non-small cell lung cancer (NSCLC) remains uncertain. Methods Adults undergoing minimally invasive lobectomy for NSCLC (2018–2025) were identified in the TriNetX Research Network. High-risk was defined by age ≥ 75 years or prespecified pulmonary, nutritional, or functional diagnoses. RATS and VATS cohorts underwent 1:1 propensity score matching. The primary outcome was a 90-day acute pulmonary m",
       "authors": [
-        "Yusuke Aoki",
-        "Yuki HATAKEYAMA",
-        "Haruyuki IKENOYA",
-        "Kai Nakamura",
-        "Kai MANABE"
+        "Andrei Gritsiuta",
+        "Margaux Marinelli",
+        "Parsa Radfar",
+        "Joshua Yazditabar",
+        "Jared Zhang",
+        "Abbas Abbas",
+        "Roman V. Petrov"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 9.0,
+      "score": 6.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
       "trending": 0.0
     },
     {
-      "id": "W7253012870",
-      "url": "https://doi.org/10.2991/978-94-6239-907-5_10",
-      "pdf": "https://doi.org/10.2991/978-94-6239-907-5_10",
-      "title": "An AI-Driven Assistive Robotic Wheelchair with Real-Time Obstacle Detection and Adaptive Navigation",
+      "id": "W7253112635",
+      "url": "https://doi.org/10.1007/s11701-026-04398-y",
+      "pdf": "",
+      "title": "Robotic versus laparoscopic surgery for diverticular disease with and without coded perforation or abscess",
       "summary": "",
       "authors": [
-        "M. V. Rama Sundari",
-        "Likhita Varma Penumathsa",
-        "P. Suresh Varma"
+        "Tommaso Violante",
+        "Richard Sassun",
+        "Marco Novelli",
+        "Jyi Cheng Ng",
+        "Amit Merchea",
+        "David A. Etzioni",
+        "William Perry",
+        "David W. Larson"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 9.0,
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.0
+    },
+    {
+      "id": "W7253135357",
+      "url": "https://doi.org/10.1007/s11701-026-04337-x",
+      "pdf": "https://doi.org/10.1007/s11701-026-04337-x",
+      "title": "Pediatric robotic airway surgery: current practices and analogous approaches",
+      "summary": "",
+      "authors": [
+        "Patrick Timothy Kiessling",
+        "Carolyn C. Wu Chang",
+        "Evans Whitaker",
+        "F. Christopher Holsinger",
+        "Brooke Su-Velez",
+        "Natalie S. Lui",
+        "Grant Wells",
+        "Karthik Balakrishnan"
+      ],
+      "published": "2026-12-21",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
       "trending": 0.0
     },
     {
-      "id": "W7253013911",
-      "url": "https://doi.org/10.20965/jrm.2026.p1784",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1784",
-      "title": "Industrial Robots as Physical AI: From Perception to Skill",
-      "summary": "This review surveys recent advances in artificial intelligence for industrial robots and factory automation and discusses a path for incorporating large-scale AI models into Physical AI systems for industrial robots. In this review, Physical AI refers to AI that is connected to the physical world and produces actions through a machine. The first half traces how the focus of research has expanded from perception and grasping to action generation with robot foundation models and vision–language–action models. It then examines the data needed to train these models and deploy them on real robots. ",
-      "authors": [
-        "Yukiyasu Domae"
-      ],
-      "published": "2026-12-20",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 9.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.5
-    },
-    {
-      "id": "W7253048933",
-      "url": "https://doi.org/10.5281/zenodo.25433287",
-      "pdf": "https://doi.org/10.5281/zenodo.25433287",
-      "title": "An Initial Rate Is Not an Onset Time: What Pre-Training Forecasts of Reward Hacking Establish, Why Exposure Names the First Exploit While Recipe and Seed Set When It Dominates, and the Declarations an Onset Forecast Owes",
-      "summary": "(c) 2026 Pranay Mahendrakar. Licensed under CC BY 4.0. Life of Research If the point at which a reinforcement-learning run starts to exploit its reward could be predicted before the run, a lab could choose a safer recipe instead of patching loopholes after the fact. Two 2026 studies reach answers that look opposed. One reports that in coding RL the initial hacking rate does not determine when hacking becomes dominant, that onset varies across recipes and across repeated runs of one recipe, and that a simulator fitted to small reference runs predicts the median onset of larger unseen recipes wi",
-      "authors": [
-        "Pranay M. Mahendrakar"
-      ],
-      "published": "2026-12-20",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 7.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7242576988",
-      "url": "https://doi.org/10.1145/3874195",
-      "pdf": "https://arxiv.org/pdf/2612.05832",
-      "title": "The State of RL4SE: A Task-Oriented Review of Research on Reinforcement Learning for Software Engineering",
-      "summary": "Reinforcement Learning (RL) has emerged as a promising paradigm for addressing complex decision-making challenges in software engineering (SE). As RL is increasingly applied to SE tasks, existing RL4SE studies exhibit substantial diversity in problem formulations, algorithm usage, and MDP modeling. In response, this systematic literature review surveys and synthesizes 146 studies published between 2006 and June 2025 on RL for SE, providing a task-oriented perspective on how RL techniques have been applied across SE domains. We categorize existing work according to core SE tasks and analyze the",
-      "authors": [
-        "Yujia Fan",
-        "Zhengdong Huang",
-        "Jieming Zheng",
-        "Xiangyu Yan",
-        "Sinan Wang",
-        "Jie Zhang",
-        "Yepang Liu"
-      ],
-      "published": "2026-12-17",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 7.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7252535533",
-      "url": "https://doi.org/10.5281/zenodo.25309349",
+      "id": "W7253166392",
+      "url": "https://doi.org/10.1007/s11701-026-04339-9",
       "pdf": "",
-      "title": "Seq 401_ From Othello to the Abacus (Soroban): Why Physical Infrastructure Demands Exact Positional Arithmetic Rather Than Heuristic Game-Score Optimization (310.15 K)",
-      "summary": "Transitioning in early childhood from Othello to the Japanese abacus (soroban) reveals an irreducible epistemological divide at the foundation of modern computing: arithmetic is not a game, and physical reality admits only an exact, unique solution—never an ambiguous heuristic score. While contemporary frontier AI—originating from board-game minimax heuristics, Monte Carlo Tree Search, Atari pixel score maximization (Seq 395_, 10.5281/zenodo.25275426), and RLHF scalar reward approximation—frames intelligence as expected-value optimization where local errors remain acceptable so long as aggrega",
+      "title": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes",
+      "summary": "",
       "authors": [
-        "Yoko(洋子) Hasebe (長谷部)"
+        "Mustafa H. Khazali",
+        "Mina Nasser Rizk Sadek",
+        "Mohammed R. Mohammed",
+        "Ali Soukia",
+        "Ibrahim Moqbel",
+        "Moamel Adnan Amer",
+        "Mohammed Salih Sabah",
+        "Mohab Anwar Ismail",
+        "Antonious Gamil Abdelmalek",
+        "Ameen Abdulhasan Al-Alwany"
       ],
-      "published": "2026-12-17",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 7.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7132545847",
-      "url": "https://doi.org/10.20965/jrm.2026.p1746",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1746",
-      "title": "Passive Self-Stabilizing Electromagnetic Docking for Microsatellites",
-      "summary": "In recent years, space missions have focused on launching multiple small spacecraft and assembling them into large structures in orbit. However, autonomous docking technology between small spacecraft faces numerous challenges, and research is actively underway to achieve practical implementation. This study addresses docking technology for microsatellites and proposes a post-tethered docking method that uses magnetic-field control and a deployable mast. After achieving a relatively stationary state in orbit, docking is performed by extending, grasping, and retracting the telescopic mast. This ",
-      "authors": [
-        "Katsunori Sano",
-        "Yuto HARA",
-        "Katsuyoshi Tsujita"
-      ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -198,17 +212,16 @@
       "trending": 0.0
     },
     {
-      "id": "W7252982432",
-      "url": "https://doi.org/10.20965/jrm.2026.p1479",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1479",
-      "title": "Special Issue on Measurement-Based Mechatronics Systems",
-      "summary": "Measurement has always been a fundamental element of mechatronic systems that supports sensing, state estimation, performance evaluation, feedback control, and autonomous decision-making. Advances in mechatronics have expanded the capabilities of measurement technologies by improving sensing devices, computational methods, and system integration. Consequently, measurement and mechatronics have evolved in a mutually reinforcing manner, thus driving progress in both fields. Recent developments in robotics, artificial intelligence, sensor fusion, and cyber-physical systems have accelerated this t",
+      "id": "W7253252406",
+      "url": "https://doi.org/10.1007/s11701-026-04399-x",
+      "pdf": "",
+      "title": "Timeliness, completeness, and follow-up of adverse-event reports for surgical robotic systems: a cross-platform FDA MAUDE analysis",
+      "summary": "",
       "authors": [
-        "Kazuteru TOBITA",
-        "Tsukasa Watanabe",
-        "Akio Namiki"
+        "Lin Wang",
+        "Chenglu Ruan"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -219,18 +232,20 @@
       "trending": 0.0
     },
     {
-      "id": "W7252983106",
-      "url": "https://doi.org/10.1007/978-3-032-32895-3_24",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32895-3_24.pdf",
-      "title": "Systematic Comparison of Robotic Concepts for Automating Masonry Tasks on Construction Sites",
-      "summary": "Despite the potential of automation on construction sites, labor-intensive construction work like masonry work continues to be carried out predominantly through manual work. Few robots are currently used for masonry tasks, but various types are being investigated for support in masonry tasks. However, it remains unclear which robot is best suited to automate masonry tasks, since no systematic comparison has been made. This paper systematically compares different robot concepts and evaluates their suitability for masonry tasks on construction sites with a utility analysis. The purpose is to ide",
+      "id": "W7253376214",
+      "url": "https://doi.org/10.1007/s11701-026-04292-7",
+      "pdf": "",
+      "title": "Video gaming experience and robotic performance before and after a single practice session in novice medical students: an exploratory pilot study",
+      "summary": "",
       "authors": [
-        "Jakob Hartmann",
-        "Jonas Wälter",
-        "Jörg Franke",
-        "Sebastian Reitelshöfer"
+        "Chen Han Lee",
+        "Yong Chen Chua Clarence Emmanuel",
+        "Lydia Tan",
+        "Man Hon Tang",
+        "Yong Chen",
+        "Kon Voi Tay"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -241,17 +256,16 @@
       "trending": 0.0
     },
     {
-      "id": "W7252989224",
-      "url": "https://doi.org/10.20965/jrm.2026.p1605",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1605",
-      "title": "Stereo Object Detection-Based Visual SLAM Using Event Cameras",
-      "summary": "Event cameras can clearly capture spatial edges in high dynamic range or fast motion scenarios; hence, they serve as effective complements to conventional RGB cameras in robotic applications. However, existing methods for event camera-based visual odometry (VO) or visual simultaneous localization and mapping (visual SLAM) remain insufficient for real-world tasks. This is due to the difficulty of finding pixel correspondences between frames, caused by the unique imaging mechanism of event cameras. We addressed this challenge from a novel perspective by employing a stereo object detector to reco",
+      "id": "W7253405309",
+      "url": "https://doi.org/10.1007/s11701-026-04402-5",
+      "pdf": "",
+      "title": "Real-world outcomes of robotic and laparoscopic simultaneous partial nephrectomy and adrenalectomy for synchronous ipsilateral renal and adrenal neoplasms: a single-centre experience",
+      "summary": "",
       "authors": [
-        "Runqiu Bao",
-        "Qi An",
-        "Atsushi Yamashita"
+        "Gang Chen",
+        "Yao Zhang"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -262,17 +276,21 @@
       "trending": 0.0
     },
     {
-      "id": "W7252993277",
-      "url": "https://doi.org/10.20965/jrm.2026.p1643",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1643",
-      "title": "Ultrasonic Vibration-Assisted Chatter Suppression in Fixed Fine Abrasive Robotic Polishing with a Five-Joint Closed-Link Robot",
-      "summary": "Chatter is a self-excited vibration that occurs in polishing, cutting, and grinding, and is a major cause of force instability in polishing. This study focused on combining fixed-abrasive polishing and ultrasonic vibration (UV) to make the process more stable and eco-friendly. Using a five-joint closed-link robot with a voice coil motor, polishing forces were applied to micro-slide glass using #8000 diamond abrasives. A Z -direction UV was applied through piezoelectric ceramic plates to see its effect on the process. Force signals were measured using a piezoelectric force sensor during one Lis",
+      "id": "W7253612465",
+      "url": "https://doi.org/10.7840/kics.2026.51.12.2475",
+      "pdf": "",
+      "title": "Implementation of a Waypoint Navigation Platform Using Pre-Built Maps for Mobile Robots in Autonomous Manufacturing Sites",
+      "summary": "",
       "authors": [
-        "Yuan Tong",
-        "Masao Nakagawa",
-        "Toshiki HIROGAKI"
+        "Dongkoo Shon",
+        "Bok-Deuk Song",
+        "Tae-Hyun Yoon",
+        "Jongwoo Kim",
+        "Seojin Oh",
+        "Woo-Sung Jung",
+        "Dae-Seung Yoo"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -283,17 +301,20 @@
       "trending": 0.0
     },
     {
-      "id": "W7252993339",
-      "url": "https://doi.org/10.20965/jrm.2026.p1754",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1754",
-      "title": "Fruit Recognition and Position Estimation for an Autonomous Winter Squash Harvesting System Using a Robot Tractor and a Robotic Manipulator",
-      "summary": "We developed an autonomous picking system for winter squash that uses a robot tractor and a robotic manipulator. In a field experiment, the picking of squash fruits was captured by a time of flight-type RGB-D camera. Considering the prospect of automation, a hammer knife mower was used to crush the upper leaves and stems (foliage treatment) before the fruits were imaged. YOLO11n was used for fruit recognition. In addition to normal RGB images, four-channel training from scratch was performed using IR images (RGB-IR) for comparison. To correct the offset of the center point when photographing f",
+      "id": "W7253656143",
+      "url": "https://doi.org/10.1007/s11701-026-04360-y",
+      "pdf": "",
+      "title": "What does cryobiopsy add to robotic-assisted bronchoscopy? A systematic review and meta-analysis of incremental diagnostic yield, molecular testing adequacy, and safety",
+      "summary": "",
       "authors": [
-        "Yoshitomo Yamasaki",
-        "Shintaro Yonehara",
-        "Noboru Noguchi"
+        "Mina Nasser Rizk Sadek",
+        "Mohammed Mohammed",
+        "Mustafa H. Khazali",
+        "Mojtaba Jawad Abed Shatti Alsaedi",
+        "George Yousry Shehata Souryal",
+        "Ibrahim Moqbel"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -304,18 +325,45 @@
       "trending": 0.0
     },
     {
-      "id": "W7252994737",
-      "url": "https://doi.org/10.1007/978-3-032-32895-3_1",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32895-3_1.pdf",
-      "title": "A Hybrid Approach for Automated Screw Head Detection: Integrating Deep Learning and Conventional Computer Vision for Robotic Disassembly Applications",
-      "summary": "The rapid increase in electronic waste (e-waste) has created an urgent need for efficient automated disassembly solutions. A critical challenge in automating e-waste processing is the precise detection and removal of screws, which serve as primary fastening elements in electronic devices. While existing methods can detect screw positions, they often struggle with real-time performance and accurate orientation determination—crucial requirements for successful automated removal. This paper presents a novel approach to automated screw detection and orientation determination for robotic disassembl",
+      "id": "W7253661315",
+      "url": "https://doi.org/10.1007/s11701-026-04388-0",
+      "pdf": "",
+      "title": "Same-calendar-day discharge after unilateral and simultaneous bilateral robotic-assisted total knee arthroplasty in a hospital-based day-care pathway: an interim feasibility study",
+      "summary": "",
       "authors": [
-        "Bsher Karbouj",
-        "Adam Michael Altenbuchner",
-        "Hangtian Zhang",
-        "Jörg Krüger"
+        "Sujoy Kumar Bhattacharjee",
+        "Utkarsh Kumar",
+        "Ali Fuad Farid Abdo",
+        "Nitish Garg",
+        "Srajan Mittal"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-21",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.0
+    },
+    {
+      "id": "W7204567120",
+      "url": "https://doi.org/10.1016/j.xcrp.2026.103713",
+      "pdf": "https://www.cell.com/cell-reports-physical-science/pdf/S2666-3864(26)00619-3.pdf",
+      "title": "A vision-based automated robotic platform for closed-loop sleep deprivation in mice",
+      "summary": "Experimental sleep deprivation (SD) is widely used to investigate the health consequences of disrupted sleep. Conventional rodent sleep-deprivation paradigms require continuous manual intervention or expose animals to non-specific mechanical disturbance, limiting standardization and throughput. To address these limitations, we developed a non-invasive, vision-based automated robotic closed-loop SD (VARCL-SD) system that combines online video classification with compartment-specific robotic intervention across nine individually housed mice. The classifier achieved 96.2% accuracy on a deployment",
+      "authors": [
+        "Wendi Shi",
+        "Haojun Sang",
+        "Qiang An",
+        "Yu Zhou",
+        "Zhuofan Li",
+        "Xueting Sun",
+        "Bing Zhao",
+        "Lei Zhang"
+      ],
+      "published": "2026-12-18",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -326,15 +374,17 @@
       "trending": 0.0
     },
     {
-      "id": "W7253008251",
-      "url": "https://doi.org/10.20965/jrm.2026.p1492",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1492",
-      "title": "A Comprehensive Review of Optical Measurement Technologies: From Light Source Classification to Distance and Angular Metrology",
-      "summary": "Sensors play a crucial role in enabling feedback control for industrial robots and positioning systems. Among various sensing technologies, this review focuses on optical metrology, which is characterized by its non-contact nature. Optical measurement methodologies are highly diverse, spanning from wave-optics-based approaches such as interferometry to geometric beam-tracking techniques that utilize the high directionality of laser light via reflected or scattered signals. To fully grasp the limits of measurement precision and dynamic range in these methods, a deep understanding of their under",
+      "id": "W7204948507",
+      "url": "https://doi.org/10.1038/s41598-026-84713-7",
+      "pdf": "https://www.nature.com/articles/s41598-026-84713-7_reference.pdf",
+      "title": "A lightweight lychee detection network for orchard harvesting robots via ODConv and spatial feature restoration",
+      "summary": "Accurate and real-time lychee detection is a fundamental prerequisite for visual perception in autonomous harvesting and robotic orchard operations. However, complex field environments characterized by dynamic illumination, dense foliage and fruit occlusions, and constrained edge computational resources continue to hinder the performance of existing lightweight detectors. To overcome these challenges, this study proposes ODAF-YOLOv11, a series of lightweight object detectors optimized for high accuracy and computational efficiency. Specifically, an Omni-Dimensional Dynamic Convolutional C3k2 (",
       "authors": [
-        "Hiraku Matsukuma"
+        "Dong Liu",
+        "Jing Chang",
+        "Jixiang Yang"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-18",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -345,15 +395,20 @@
       "trending": 0.0
     },
     {
-      "id": "W7253008271",
-      "url": "https://doi.org/10.20965/jrm.2026.p1480",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1480",
-      "title": "Measurement in Mechatronics: A Broad Survey from Geometric Metrology to Intelligent Metrology",
-      "summary": "Measurement provides a foundation for state observation, model identification, performance evaluation, and feedback control in mechatronic systems. Recent advances in mechatronics have enabled the development of new sensing modalities, and sophisticated measurement technologies have become increasingly essential for achieving high precision, reliability, autonomy, and safety. This review surveys the representative measurement technologies that support modern mechatronics from five perspectives: geometric metrology, optical and image-based measurement, robotic sensing, manufacturing and industr",
+      "id": "W7207868020",
+      "url": "https://doi.org/10.1016/j.jcis.2026.142228",
+      "pdf": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7404324",
+      "title": "Self-powered piezoelectric pressure sensing for robotic hand control via molecular-ferroelectric and liquid-metal coengineering of poly(vinylidene fluoride)",
+      "summary": "",
       "authors": [
-        "Kazuteru TOBITA"
+        "Zhan-Qing Lu",
+        "Yijing Nie",
+        "Yan Han",
+        "Lang Shu",
+        "Jia‐Qi Luo",
+        "Yiyu Cai"
       ],
-      "published": "2026-12-20",
+      "published": "2026-12-18",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -364,149 +419,16 @@
       "trending": 0.0
     },
     {
-      "id": "W7253014655",
-      "url": "https://doi.org/10.20965/jrm.2026.p1539",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1539",
-      "title": "Non-Destructive Optical Measurement of Surface Reflectance and Participating-Media Properties from Eight Calibrated Views",
-      "summary": "Optical inspection in aerosols and turbid liquids, common in robotic inspection, manufacturing monitoring, and enclosed-system maintenance, is hindered by backscatter and attenuation, which distort angular reflectance. We present a non-destructive image-based optical measurement method that retrieves a clear-air reference reflectance model, estimates participating-medium optical properties, and recovers reflectance-consistent linear images from eight calibrated views. The system is trained offline with geometry-matched synthetic scenes and deployed online per measurement with frozen weights, r",
+      "id": "W7168401258",
+      "url": "https://doi.org/10.1088/2632-2153/aed107",
+      "pdf": "https://iopscience.iop.org/article/10.1088/2632-2153/aed107/pdf",
+      "title": "Sparse Hierarchy Integration-Inspired Protocol (SHIP): Hierarchical Exploration of Sparse-Reward Spaces with GFlowNets",
+      "summary": "Generative modeling is a useful methodology for large-scale combinatorial problems involving many possible candidates. Such problems typically suffer from exponential scaling in complexity as the size of the system being studied is increased, and this impedes search space exploration and discovery. This work explores the parallel between the problem of generating high-value samples from a high-dimensional distribution and choosing a sparse set of grid points for high-dimensional integration. The proposed method, called Sparse Hierarchy Integration-Inspired Protocol(SHIP), is a Generative Flow ",
       "authors": [
-        "Ryoichi Yamakoshi",
-        "Guoqing Hao",
-        "Yonghao Yue",
-        "Kazuhiko Sumi"
+        "Jeremy Lackman-Mincoff",
+        "Lena Simine"
       ],
-      "published": "2026-12-20",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7253018106",
-      "url": "https://doi.org/10.20965/jrm.2026.p1653",
-      "pdf": "https://doi.org/10.20965/jrm.2026.p1653",
-      "title": "Motion Generation of Forefoot Rocker in Robotic Physical Gait Simulator for Human Musculoskeletal Analysis",
-      "summary": "In the field of rehabilitation, the explanation of walking motion, known as the “rocker function,” is a practical benchmark for facilitating human walking in clinical settings. If this explanation is valid, it should be possible to reconstruct walking motion using mechanical components. In this study, we developed a musculoskeletal walking simulator, capable of reproducing bipedal walking according to the rocker function. Muscles and tendons, including biarticular arrangements, were represented by springs and cables. Several muscles were actuated by servomotors. The simulator, with its musculo",
-      "authors": [
-        "Nobuo SAKAI",
-        "Shotaro Sonoda",
-        "Daiki Fujita",
-        "Kaori Kaneko",
-        "Katsuki Hayashi",
-        "Yoshinori Sawae"
-      ],
-      "published": "2026-12-20",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.5
-    },
-    {
-      "id": "W7253026923",
-      "url": "https://doi.org/10.1007/978-3-032-32895-3_18",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32895-3_18.pdf",
-      "title": "An Approach Towards Digital Testing Environments in Human-Robot Interaction Using Digital Manufacturing Techniques",
-      "summary": "In recent years, the scientific field of social robotics has gained more and more popularity. Recent advances in related areas like artificial intelligence offer new possibilities for application scenarios in education, elderly care, and manufacturing. Regarding the latter, the social abilities of robots deployed in an industrial setting are unfortunately not considered regularly. Through user studies with real robots or a simulated replica, one can collect feedback on the system’s social competence for future evaluation. As a first step, this paper presents an architecture of a modular digita",
-      "authors": [
-        "Raoul Zebisch",
-        "Khanh Linh Tran",
-        "Johannes Schilp"
-      ],
-      "published": "2026-12-20",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7253029106",
-      "url": "https://doi.org/10.1007/978-3-032-32895-3_19",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32895-3_19.pdf",
-      "title": "Evaluating 5G and Wi-Fi 6 Performance in Production Environments for Robotic Applications",
-      "summary": "This study empirically compares 5G and Wi-Fi 6 performance in an industrial environment under realistic conditions, focusing on autonomous mobile robot (AMR) communication to an edge cloud. As advanced industrial applications depend on reliable high-bandwidth, low-latency wireless connections, understanding the performance differences between these technologies is crucial for end users seeking to optimize AMR operations. The evaluated parameters are latency and throughput between an autonomous mobile robot and an edge cloud in two test setups: (a) a stationary test setup and (b) a dynamic cove",
-      "authors": [
-        "Fabian Tiele",
-        "Ulrich Pixa"
-      ],
-      "published": "2026-12-20",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7253032561",
-      "url": "https://doi.org/10.1007/978-3-032-32895-3_15",
-      "pdf": "https://link.springer.com/content/pdf/10.1007/978-3-032-32895-3_15.pdf",
-      "title": "Automated Data Generation for Measurement of Compliant Mechanisms in Robotic Assembly Tasks",
-      "summary": "To support high-speed mechanical search and self-aligning insertion of parts with tight tolerances and sensitive components, compliance directly proximal to the gripped object has been proposed in previous work, provided by structured compliance in additively manufactured grippers. Physical properties, such as the stiffness values, maximum load, and maximum deflection are needed to determine the optimal parameter combinations for a design for compliance; however, the mechanical properties of structured compliant fingers have been exclusively determined manually. In this work, a fully automatab",
-      "authors": [
-        "Richard Matthias Hartisch",
-        "Christoph Gündel"
-      ],
-      "published": "2026-12-20",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W4410031081",
-      "url": "https://doi.org/10.1016/j.jss.2026.113230",
-      "pdf": "https://www.sciencedirect.com/science/article/pii/S0164121226004632/pdf",
-      "title": "Investigating the correctness of a robotic system via RoboChart: A real-world medication dispensing system",
-      "summary": "The increasing complexity of control systems in autonomous robots demands rigorous methods to ensure conformity between specifications and implementations, especially in critical contexts such as medication dispensing. In this work, we received a Python implementation of a robotic medication dispensing system, designed for integration with a real robotic arm, along with informal requirements describing its expected behaviour. To systematically analyse and verify the system’s correctness, we employed RoboChart, a graphical notation for modelling robotic systems with a formally defined semantics",
-      "authors": [
-        "Felipe Augusto da Silva Mendonça",
-        "Madiel Conserva Filho",
-        "Alexandre Mota"
-      ],
-      "published": "2026-12-17",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W4410579713",
-      "url": "https://doi.org/10.1038/s44172-026-00843-w",
-      "pdf": "https://www.nature.com/articles/s44172-026-00843-w_reference.pdf",
-      "title": "Aligning neural population patterns facilitates motor learning transfer",
-      "summary": "Motor learning transfer—the reuse of skills acquired in one task when learning a related task—is a hallmark of biological motor control, yet it is not well captured by neural decoding models that treat each task as an isolated learning problem. Here, we introduce Clustering Alignment-based Transfer on Kernel Reinforcement Learning (CATKRL), a bio-inspired decoding framework that models learning transfer by aligning action-specific neural clusters in a low-dimensional feature space. CATKRL identifies corresponding clusters across tasks and matches them using a linear alignment estimated by iter",
-      "authors": [
-        "Xiang Zhang",
-        "Zhiwei Song",
-        "Xiang Shen",
-        "Shuhang Chen",
-        "Yifan Huang",
-        "José C. Príncipe",
-        "Yiwen Wang"
-      ],
-      "published": "2026-12-17",
+      "published": "2026-12-18",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -514,6 +436,140 @@
       "score": 5.0,
       "pick": "Reinforcement Learning",
       "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7251615263",
+      "url": "https://doi.org/10.1002/rob.70408",
+      "pdf": "https://arxiv.org/pdf/2612.20025",
+      "title": "DCTM‐RRT: Distributed and Communication‐Aware Temporal Memory‐Based RRT Exploration for Multi‐AGV in Unknown Environments",
+      "summary": "With the increasing need for multi‐robots to explore unknown regions, the integration of efficient collaborative exploration strategies is absolutely essential. One method to address this issue is frontier‐based rapidly‐exploring random tree (RRT), which has been widely deployed in autonomous ground vehicles (AGVs). However, its greedy tendency to select the highest reward often results in suboptimal exploration. Additionally, it is heavily dependent on a fully connected and centralized system, which lacks robustness in exploring communication‐restricted environments. To resolve the aforementi",
+      "authors": [
+        "Billy Pik Lik Lau",
+        "Khattiya Pongsirijinda",
+        "Zhiqiang Cao",
+        "Ran Liu",
+        "Yuen Chau",
+        "U-Xuan Tan"
+      ],
+      "published": "2026-12-18",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7252599592",
+      "url": "https://doi.org/10.5281/zenodo.25302107",
+      "pdf": "https://zenodo.org/records/25302108/files/12.%20Autonomous%20Prompt%20Optimization%20and%20Agentic%20Planning%20in%20M.pdf",
+      "title": "Autonomous Prompt Optimization and Agentic Planning in Multi-Agent Systems Using Q-Learning",
+      "summary": "This research paper presents an architecture that combines multi-agent reinforcement learning (MARL) with token optimization methods such as pruning, merging, distillation and hybrid (auto), together with planning algorithms. The multi-agent system is powered by the Gemini API and the Grok API. For decision-making, Q-learning is used to select the token optimization method on the basis of the Q-values stored in the Q-table. In addition, the concept of speculative decoding is applied to reduce the latency of communication between the agents. The project has been developed on the LangChain frame",
+      "authors": [
+        "Sujit Sawant",
+        "Pratiksha Kolekar",
+        "Sudarshan Lakhdive"
+      ],
+      "published": "2026-12-18",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7252690113",
+      "url": "https://doi.org/10.4271/2026-99-3323",
+      "pdf": "",
+      "title": "Coordinated Optimization of Signal Timing and Eco-Trajectories at Mixed-Traffic Intersections Based on Deep Reinforcement Learning",
+      "summary": "To address the challenge of signal and trajectory coordination in highly saturated mixed traffic stream scenarios, a coordinated optimization method based on proximal perception and trajectory guidance is proposed. At the macroscopic level, a Dueling Double Deep Q-Network (D3QN) adaptive signal control model with variable time steps and a differential discharge reward is constructed. At the microscopic level, connected and automated vehicles (CAVs) are guided to execute either accelerated crossing or eco-coasting, based on calculations of physical reachability and remaining green time. Simulat",
+      "authors": [
+        "Yuqi Dong",
+        "Hongxing Zhao",
+        "Jianglong Nie",
+        "Ruichun He"
+      ],
+      "published": "2026-12-18",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7214905942",
+      "url": "https://doi.org/10.1162/pres.a.465",
+      "pdf": "",
+      "title": "Staying with Contradiction: Embodied Presence as Epistemic Friction in Virtual Reality",
+      "summary": "This paper proposes contradiction as an analytic framework for studying virtual reality (VR). Rather than treating perceptual mismatches or mediation awareness as ``break in presence,'' it argues that contradiction—the lived co-presence of incompatible processes that remain unresolved yet are experienced together—is a structuring condition for VR presence. The argument is developed through a first-person analysis of Plastisapiens (2022), a meditative VR experience that stages bodily permeability and ecological contamination through guided breathing. Drawing on phenomenological description, aut",
+      "authors": [
+        "Jose Hopkins B."
+      ],
+      "published": "2026-12-21",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7251821510",
+      "url": "https://doi.org/10.1515/9783111439303",
+      "pdf": "",
+      "title": "Implicit Manipulation in Public Discourse: Quantitative and Qualitative Approaches",
+      "summary": "",
+      "authors": [
+        "Doriana Cimmino",
+        "Edoardo Lombardi Vallauri",
+        "Giulia Giunta",
+        "Giorgia Mannaioli",
+        "Lombardi Vallauri, Edoardo",
+        "Cimmino, Doriana",
+        "Giunta, Giulia",
+        "Mannaioli, Giorgia"
+      ],
+      "published": "2026-12-21",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7252982607",
+      "url": "https://doi.org/10.1021/acsami.6c14399",
+      "pdf": "",
+      "title": "Dual-Band Biomimetic Optical Tactile Sensing System Based on Triboelectrification-Induced Electroluminescence for Material Recognition",
+      "summary": "Tactile material recognition is important for embodied intelligence, human-machine interaction, and intelligent manufacturing. Yet existing optical tactile sensors remain limited in their ability to directly and reliably resolve material-dependent differences. Here, we report a three-channel, dual-band biomimetic optical tactile sensing system based on triboelectrification-induced electroluminescence (TIEL). The system integrates two material-sensing channels and one pressure-reference channel, enabling material-dependent triboelectric differences generated during sliding contact to be convert",
+      "authors": [
+        "Hui Yu",
+        "Zheng Tan",
+        "Yun Liu",
+        "Wei Bing Peng"
+      ],
+      "published": "2026-12-21",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
       "trending": 0.0
     }
   ]
