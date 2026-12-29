@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 02:43 UTC",
+  "generated_at": "2026-12-29 21:01 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -26,27 +26,6 @@
       "pick": "Embodied AI & Robotics",
       "pick_emoji": "🤖",
       "trending": 1.5
-    },
-    {
-      "id": "W7254780366",
-      "url": "https://doi.org/10.52363/2524-0226-2026-44-9",
-      "pdf": "https://elib.nuczu.edu.ua/nuczu/scientific_magazines/journals/pes/PES_44/09.pdf",
-      "title": "Structural model of a tactical firefighting robot taking into account the physical nature of connections",
-      "summary": "An approach to the systems design of a tactical firefighting robot is proposed, treating it as a complex technical system whose performance is determined not only by the characteristics of its indi vidual components, but also by the presence, type and state of the connections between them. An analy sis of current publications on ground robotic systems for firefighting shows that research mainly focus es on design solutions, sensor suites, methods for detecting the fire source, autonomous navigation and automatic fire suppression. At the same time, the formalized representation of the robot as ",
-      "authors": [
-        "Maksim Ishchuk",
-        "Мурат Маляров",
-        "Oleh Myroshnyk"
-      ],
-      "published": "2026-12-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 9.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
     },
     {
       "id": "W7254773592",
@@ -92,27 +71,25 @@
       "trending": 0.0
     },
     {
-      "id": "W7254781809",
-      "url": "https://doi.org/10.1145/3875582",
-      "pdf": "",
-      "title": "Toward Trustworthy Reinforcement Learning: A Narrative Survey of Foundations, Algorithms, and Deployment Risks",
-      "summary": "Reinforcement learning (RL) supports sequential decisions under uncertainty, but high benchmark return does not establish deployment reliability. This narrative survey examines RL foundations and algorithms through robustness, safety, generalization, and explainability. A layered taxonomy distinguishes these objectives from learning mechanisms and evaluation requirements. Representative methods are compared by data regime, assumptions, guarantee scope, computational cost, and failure modes. The review covers offline and model-based learning, causal evaluation, human guidance, multiagent coordi",
+      "id": "W7254876194",
+      "url": "https://doi.org/10.5281/zenodo.25733550",
+      "pdf": "https://doi.org/10.5281/zenodo.25733550",
+      "title": "Code and data for \"Physics-structured sEMG estimation based on muscle viscoelasticity for out-of-distribution generalization in a single-actuator robotic knee orthosis: A simulation study",
+      "summary": "The deposit contains: (1) the second implementation described in the article (simulator, synthetic sEMG generators, training, evaluation, statistics, trained parameters for 20 seeds and results); (2) the per-seed RMS errors of the main study; and (3) files of an earlier stage of the project (Working Model 2D, MATLAB and Simulink files, and artificial sEMG signals), which were not used to obtain any result of the article.",
       "authors": [
-        "Xiaoxiong Luo",
-        "Chunning Yang",
-        "Jiabin Lu",
-        "M.N.S. Swamy",
-        "Ke-Lin Du"
+        "Erica María Lara Muñoz",
+        "Israel Viveros Torres",
+        "Rogelio Reyna Vargas"
       ],
-      "published": "2026-12-26",
+      "published": "2026-12-29",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 7.5,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 1.5
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
     },
     {
       "id": "W7225558373",
@@ -346,42 +323,24 @@
       "trending": 0.0
     },
     {
-      "id": "W7254780201",
-      "url": "https://doi.org/10.6084/m9.figshare.35495293",
-      "pdf": "https://doi.org/10.6084/m9.figshare.35495293",
-      "title": "Modelling Approval Service Time and Allocation Revalidation in Robotic Mobile Fulfilment Systems",
-      "summary": "This reproduction package supports the study Modelling Approval Service Time and Allocation Revalidation in Robotic Mobile Fulfilment Systems. Using RAWSim-O, the study examines how approval service time affects the number of repeated order-allocation attempts under strict snapshot matching and current-feasibility revalidation. The package covers 288 factorial runs, 24 order-level audit replays and 96 replication runs on 24 newly generated input traces. It includes the input traces, simulator builds and source modifications, run outputs, proposal-level logs, analysis scripts and instructions f",
+      "id": "W7254916468",
+      "url": "https://doi.org/10.5281/zenodo.25728057",
+      "pdf": "https://doi.org/10.5281/zenodo.25728057",
+      "title": "MASOFAVIY TA'LIMDA O'QUV TRAYEKTORIYASINI OPTIMALLASHTIRISH UCHUN MUSTAHKAMLOVCHI O'RGANISH (REINFORCEMENT LEARNING) ASOSIDAGI ADAPTIV KONTENT TIZIMI",
+      "summary": "Maqolada masofaviy ta'limda oʻquv kontentini talabaning bilim holatiga qarab avtomatik tanlaydigan axborot tizimi taklif etilgan. Masala Markov qaror qabul qilish jarayoni (MDP) koʻrinishida rasmiylashtirilgan: holat Bayes bilim kuzatuvi (BKT) modeli asosida baholangan oʻzlashtirish ehtimollaridan, harakat esa \"mavzu × qiyinlik darajasi\" juftligidan iborat. Optimal oʻqitish siyosati Q-learning algoritmi yordamida oʻrganiladi, bilim grafi esa mavzular orasidagi prerekvizit cheklovlarini hisobga oladi. 8 ta mavzu va 3 ta qiyinlik darajasidan iborat simulyatsion muhitda oʻtkazilgan tajribalarda t",
       "authors": [
-        "Klavdij Logožar"
+        "Erkin Dexkanaliyevich Imamnazarov",
+        "Shaxlo Xaydaraliyeva"
       ],
-      "published": "2026-12-26",
+      "published": "2026-12-29",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7254782983",
-      "url": "https://doi.org/10.31181/rfu11202674",
-      "pdf": "https://rfu.journal-publishing.org/index.php/journal/article/download/74/57",
-      "title": "Selection of Optimal Autonomous Charging Systems for Electric Vehicles Using a Complex Intuitionistic Fuzzy Rough Framework",
-      "summary": "With the growing adoption of electric vehicles (EVs), there is a need for smart, efficient, and autonomous charging solutions to enable widespread deployment and ease of use for EV owners. Current charging infrastructure is labor-intensive, not conducive to smart grid applications, and will not meet the needs of future smart mobility systems. Autonomous charging systems enabled by artificial intelligence (AI) technologies, such as robotic arms, wireless charging, and intelligent scheduling, have become important elements in the transition to fully autonomous EV operations. The challenges of in",
-      "authors": [
-        "Ahmad Idrees"
-      ],
-      "published": "2026-12-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 1.5
     },
     {
       "id": "W7254773335",
@@ -429,46 +388,6 @@
       "trending": 0.0
     },
     {
-      "id": "W7254783672",
-      "url": "https://doi.org/10.5281/zenodo.25654670",
-      "pdf": "https://zenodo.org/records/25654671/files/mdp_inverse_reachability_jmlr.pdf",
-      "title": "Exact Geometry and Identifiability of Inverse Reachability Specifications in MEC-Free Undiscounted MDPs",
-      "summary": "Classical inverse reinforcement learning (IRL) relies on strict temporal discounting (gamma < 1) or finite horizons so policy evaluation is a contraction. We study the exact inverse reachability problem at gamma = 1 for finite absorbing MDPs: recovering unknown continuous or Boolean terminal target specifications from an observed optimal policy. First, using Cesaro limiting stochastic matrices, we establish the exact rationalizing cone for arbitrary absorbing undiscounted MDPs (including non-terminal maximal end component (MEC) zero-payoff floors) and prove that non-terminal MEC-freeness is ne",
-      "authors": [
-        "Seungwon An"
-      ],
-      "published": "2026-12-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7171554856",
-      "url": "https://doi.org/10.3390/s0004761558",
-      "pdf": "https://doi.org/10.3390/s0004761558",
-      "title": "Energy Constrained Hierarchical Underwater Monitoring via Local Multi-Agent Retrieval-Augmented Generation",
-      "summary": "Marine life monitoring is limited by strict energy constraints, poor underwater connectivity, and the high cost of transmitting raw multimodal data. This paper proposes a hierarchical underwater monitoring architecture in which ultra-low-power MAX78000/MAX78002 microcontrollers continuously monitor visual and acoustic signals, while an NVIDIA Jetson Orin NX is powered only for scheduled processing, visually triggered analysis, or researcher interaction. Once active, the Jetson runs a fully local pipeline for data ingestion, target localization, Biological Contrastive Language–Image Pre-trainin",
-      "authors": [
-        "Mohamed Amine Janati",
-        "Laurent Gautier",
-        "Stéphane Barbot"
-      ],
-      "published": "2026-12-26",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
       "id": "W7225173319",
       "url": "https://doi.org/10.71086/iajh/v13i4/iajh1325",
       "pdf": "https://iaiest.com/iaj/index.php/IAJH/article/download/IAJH1325/3150",
@@ -489,20 +408,101 @@
       "trending": 0.0
     },
     {
-      "id": "W4416507482",
-      "url": "https://doi.org/10.1016/j.rcim.2026.103495",
-      "pdf": "https://arxiv.org/pdf/2506.22788",
-      "title": "SPI-BoTER: Industrial robot continuous trajectory error compensation via EDM-based spatial prior-informed loss and sparse-masked transformer",
+      "id": "W7254876349",
+      "url": "https://doi.org/10.5909/jbe.2026.31.7.1548",
+      "pdf": "https://doi.org/10.5909/jbe.2026.31.7.1548",
+      "title": "Evaluating the Efficiency of Robot-Based Photography Workflows: A Case Study of Home Appliance Content Production",
       "summary": "",
       "authors": [
-        "Xuao Hou",
-        "Ming Chen",
-        "Yongquan Jia",
-        "Xiulei Wang",
-        "Yuqiang Wu",
-        "Shijin Zhang"
+        "Hyunjin Kwon",
+        "Yangmi Lim"
       ],
-      "published": "2026-12-26",
+      "published": "2026-12-29",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7254896471",
+      "url": "https://doi.org/10.5909/jbe.2026.31.7.1561",
+      "pdf": "https://doi.org/10.5909/jbe.2026.31.7.1561",
+      "title": "Single-Pass Action Chunk Generation for Vision-Language-Action Models Using a Wavelet Neural Operator",
+      "summary": "",
+      "authors": [
+        "Lalith Sai Devireddy",
+        "Oh‐Seol Kwon"
+      ],
+      "published": "2026-12-29",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 1.5
+    },
+    {
+      "id": "W7254897960",
+      "url": "https://doi.org/10.5281/zenodo.25734207",
+      "pdf": "https://doi.org/10.5281/zenodo.25734207",
+      "title": "Beyond the Linguistic–Rationality Dichotomy: Human Reason, Embodied Affective–Survival Systems, the Structural Limits of Large Language Models, and Pathways Across the Biological–Artificial Boundary",
+      "summary": "The rapid rise of large language models (LLMs) capable of fluent discourse, symbolic problem solving, and competition-level mathematics has renewed interest in a neo-Cartesian intuition about the architecture of mind. Rather than attributing a monolithic view to any single theorist, this paper evaluates a hypothetical four-part position—termed here the linguistic–rationality–animality (LRA) thesis—constructed as an analytical foil representing recurring claims in public and interdisciplinary discourse: (1) human rationality is fully executable by a language module; (2) sensory systems merely e",
+      "authors": [
+        "Youngjune Park"
+      ],
+      "published": "2026-12-29",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7254904030",
+      "url": "https://doi.org/10.82901/nemar.nm000875",
+      "pdf": "https://doi.org/10.82901/nemar.nm000875",
+      "title": "Multi-level Dynamics of Brain, Hormone, Mind, and Behavior in Social Human-Robot Interaction",
+      "summary": "This dataset provides raw continuous-wave fNIRS recordings and task markers from a human-robot interaction study of 49 male participants. Participants interacted with social robots in congruent and erroneous conditions across several sessions. It is the BIDS-NIRS conversion of the main-study data and totals 105 SNIRF recordings (about 48 hours). Behavioural, hormone, and questionnaire data remain in the source Zenodo record.",
+      "authors": [
+        "Yigit Topoglu",
+        "Frank Krüeger",
+        "Shawn Joshi",
+        "Nina J. Rothstein",
+        "Adrian A. Franke",
+        "Xingnan Li",
+        "Jonathan S. Gratch",
+        "Ewart J. de Visser",
+        "Hasan Ayaz"
+      ],
+      "published": "2026-12-29",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7254917138",
+      "url": "https://doi.org/10.5281/zenodo.25725779",
+      "pdf": "https://doi.org/10.5281/zenodo.25725779",
+      "title": "Distributed Continuous Online Hierarchical Neuro-Linguistic Embodied Intelligence",
+      "summary": "Distributed Continuous Online Hierarchical Neuro-Linguistic Embodied Intelligence (DC-HNLEI) presents an integrated architecture for distributed, continuously adapting embodied intelligence, combining online neural learning, runtime structural neural growth, hierarchical motor control, collective communication and resource-bounded language-model cognition. The v19 experimental architecture operates within a shared three-dimensional physics environment containing 320 embodied rovers organised into eight independent cognitive districts. Each district maintains an adaptive motor network and an in",
+      "authors": [
+        "Samuel Watson"
+      ],
+      "published": "2026-12-29",
       "primary_category": "openalex",
       "categories": [
         "openalex"
