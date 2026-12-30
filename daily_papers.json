@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 01:01 UTC",
+  "generated_at": "2026-12-30 23:36 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -76,6 +76,120 @@
       "trending": 0.0
     },
     {
+      "id": "W7214061321",
+      "url": "https://doi.org/10.1038/s41597-026-08347-0",
+      "pdf": "https://www.nature.com/articles/s41597-026-08347-0_reference.pdf",
+      "title": "Vineyard RGB-D, LiDAR and GNSS/RTK datasets for grapevine segmentation and localisation to enable autonomous robotic pruning",
+      "summary": "Agricultural robotics is becoming increasingly relevant for executing arduous tasks where human labour is scarce. Grapevine pruning is a seasonal task that, when performed manually, requires a worker to perform selective cutting of the grapevine canes. For a robot to conduct this type of task autonomously, it needs to navigate the vineyard rows without colliding with the grapevines, as well as retain information regarding each grapevine to perform the operation. This work presents datasets collected in a vineyard, comprising RGB and depth images, LiDAR and GNSS/RTK data, acquired using both a ",
+      "authors": [
+        "Francisco Oliveira",
+        "João Tomás Castro",
+        "Daniel Queirós da Silva",
+        "José Boaventura",
+        "Mário Campos Cunha",
+        "Filipe N. Santos"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7214583554",
+      "url": "https://doi.org/10.1038/s40494-026-03009-1",
+      "pdf": "https://www.nature.com/articles/s40494-026-03009-1_reference.pdf",
+      "title": "Conservation-oriented comparison of non-contact robotic survey systems for immovable cultural heritage in constrained environments",
+      "summary": "Non-contact survey of immovable cultural heritage in complex and constrained environments faces challenges from limited accessibility, structural occlusion, GNSS denial, fragile materials, and strict deployment requirements. This review synthesizes evidence on aerial robots, ground mobile robots, special-purpose systems, including cable-driven robots and manipulators, and heterogeneous collaborative systems. Existing studies remain fragmented across individual platforms, algorithms, and application scenarios, limiting conservation-oriented cross-platform comparison. Through systematic literatu",
+      "authors": [
+        "Wei Zhou",
+        "Yanmin Xue",
+        "Shuang Wang",
+        "Kai Qi",
+        "Zhuoya Zhang",
+        "Yuxin Zhang",
+        "Chang Ge"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7215083317",
+      "url": "https://doi.org/10.1038/s41597-026-08268-y",
+      "pdf": "https://www.nature.com/articles/s41597-026-08268-y_reference.pdf",
+      "title": "A multimodal synthetic 3D point cloud dataset of shoe uppers for robotic processing boundary segmentation",
+      "summary": "Robotic processing of shoe uppers requires accurate segmentation of thin processing boundaries in 3D point clouds. However, acquiring and annotating large collections of real-world scans is costly. We present a multimodal synthetic 3D point cloud dataset of shoe uppers for robotic processing boundary segmentation. The dataset contains 1,067 samples, including 1,000 synthetic point clouds and 67 real-world test scans for independent evaluation. The synthetic data generation pipeline includes texture and appearance augmentation, region-aware geometric deformation, and sensor degradation simulati",
+      "authors": [
+        "Xiang Mo",
+        "Song Zheng",
+        "Yeqi Guan",
+        "Zhezhuang Xu",
+        "Ping Huang"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7242634875",
+      "url": "https://doi.org/10.1186/s13636-026-00488-9",
+      "pdf": "https://doi.org/10.1186/s13636-026-00488-9",
+      "title": "Voice-activated pill selection for robotic care assistance using optimized models",
+      "summary": "Elderly and mobility-impaired users often require intuitive and reliable mechanisms for requesting medication and interacting with assistive robotic systems. While recent speech-to-text and Large Language Model technologies enable natural conversations, transcription errors involving medication names may compromise the reliability of safety-critical healthcare tasks. To address this challenge, this paper presents an integrated voice-activated pill-selection framework that combines a dedicated audio classification system with an LLM-based conversational assistant and robotic execution. The prop",
+      "authors": [
+        "Lorena Telembici",
+        "Toma Telembici",
+        "Corneliu Rusu"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7243277893",
+      "url": "https://doi.org/10.1038/s41597-026-08872-y",
+      "pdf": "https://www.nature.com/articles/s41597-026-08872-y_reference.pdf",
+      "title": "A Large-Scale Dataset and Benchmark for Semantic Segmentation of Diffusion-Based Facial Manipulations",
+      "summary": "The development of generative techniques for synthetic image generation has introduced new challenges to digital image forensics, highlighting the need for datasets that support the localization of manipulated facial regions. Existing benchmarks focus on the binary classification of authentic and manipulated images, with limited pixel level annotations for forgery localization. To address this limitation, this paper introduces a facial forgery segmentation dataset comprising 28,245 images across three categories: authentic images, deepfake manipulations, and face swap manipulations. Authentic ",
+      "authors": [
+        "Rodrigo Eduardo Arevalo-Ancona",
+        "Manuel Cedillo-Hernández",
+        "Antonio Cedillo-Hernández"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 1.5
+    },
+    {
       "id": "W7247783313",
       "url": "https://doi.org/10.5281/zenodo.24925641",
       "pdf": "https://zenodo.org/records/24925642/files/D5.2%20Report%20on%20Smart%20Grapple%20Software%20Framework.pdf",
@@ -127,239 +241,6 @@
       "trending": 0.0
     },
     {
-      "id": "W7250743713",
-      "url": "https://doi.org/10.58346/jowua.2026.i4.302",
-      "pdf": "https://doi.org/10.58346/jowua.2026.i4.302",
-      "title": "Adversarially Robust Domain Adaptive Object Detection for Secure Intelligent Vision Services in Edge Computing Networks",
-      "summary": "Language-guided object detection enables object localization in images using language descriptors. It is important for tasks like image retrieval, human-computer interaction, and robotics. Although significant advances have been achieved in this field recently, current solutions usually involve the use of synthetic data synthesis and complex compositional learning methods, which lead to high computational expenses and domain differences. In this work, propose language-guided object detection solution using GroundingDINO, which is a transformer-based visual-language grounding framework capable ",
-      "authors": [
-        "Parves Mohammed",
-        "D. David Neels Ponkumar",
-        "Martin Margala",
-        "Prąsun Chakrabarti",
-        "L. Ramalingam",
-        "Kishore Kumar M"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7252286162",
-      "url": "https://doi.org/10.35429/jtip.2026.10.20.2.1.6",
-      "pdf": "https://doi.org/10.35429/jtip.2026.10.20.2.1.6",
-      "title": "Automated Waste-Sorting Robot using AI and Computer Vision",
-      "summary": "The increase in solid waste is a major environmental challenge in Mexico due to cross-contamination, as mixing organic waste with recyclable materials invalidates its recovery and limits its integration into the circular economy. This article addresses the problem with an automated robotic system to classify waste using artificial intelligence and computer vision. Equipped with a camera, a Jetson Nano processing unit with a microcontroller, and YOLOv8, the system analyzes images in real time to separate materials using a motorized distributor plate into four categories: PET, recyclable, non-re",
-      "authors": [
-        "Leonardo Isai Sanchez-Escamilla",
-        "Andrea Vazquez-Gonzalez",
-        "Gilberto Cuevas-Maldonado",
-        "José Luis Ortiz-Simón"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7253995306",
-      "url": "https://doi.org/10.26803/ijlter.25.12.1",
-      "pdf": "https://ijlter.org/index.php/ijlter/article/download/19420/pdf",
-      "title": "Designing an Imagineering-Based Virtual Creative Learning Community in the Metaverse for Lower-Secondary Robotics Education: An Expert Appraisal of System Quality",
-      "summary": "Metaverse platforms have been widely proposed for collaborative robotics education; however, published studies describe the pedagogical models these platforms support more often than the engineering of the platforms themselves. This study aimed to design a Virtual Creative Learning Community (VCLC) for imagineering-based robotics learning in a persistent three-dimensional environment and to appraise the quality of the resulting system for classroom use. It examined how the six VCLC stages could be structured sustainably, whether the system met classroom quality requirements, and which design p",
-      "authors": [
-        "Numphon Maksorn",
-        "Panita Wannapiroon",
-        "Prachyanun Nilsook"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7254450023",
-      "url": "https://doi.org/10.5281/zenodo.25618655",
-      "pdf": "https://zenodo.org/records/25618656/files/234-244;%20BJSS%20July-Dec,%202026%20Vol.1-2.pdf",
-      "title": "Artificial Intelligence in Agronomy: Applications, Challenges and Future Prospects for Sustainable Crop Production",
-      "summary": "Artificial intelligence (AI) is transforming agricultural research and crop management through the integration of machine learning, deep learning, computer vision, remote sensing, Robotics and Internet of Things technologies. These approaches enable the analysis of large and complex datasets to support crop monitoring, disease diagnosis, weed detection, yield forecasting, soil fertility assessment, irrigation scheduling and precision input management. Previous studies have demonstrated the potential of machine learning for agricultural prediction and classification (Liakos et al., 2018), deep ",
-      "authors": [
-        "Sanju Kumawat",
-        "Pushpa Kumawat"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7254778389",
-      "url": "https://doi.org/10.36287/setsci.27.17.093",
-      "pdf": "https://www.set-science.com/a/43a321ea-68a8-4c96-b66f-f1973ee51d87/pdf",
-      "title": "Honeypots for Protecting Industrial and Robotic Systems: Advantages, Limitations and Deployment Trade-offs",
-      "summary": "Robotic and industrial control systems are increasingly connected to corporate networks and the Internet, although many of their protocols lack authentication. Honeypots, decoy systems whose value lies in being probed or attacked, can observe these threats with almost no false alarms. This paper reviews honeypot technology for industrial and robotic environments. We describe the attack surface of robotic cells, classify honeypots by interaction level, purpose and implementation, and analyse their advantages and limitations using published deployments such as HoneyBot, HoneyPLC, Conpot and a re",
-      "authors": [
-        "Ján Šándor"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7254829915",
-      "url": "https://doi.org/10.21608/jces.2026.548320",
-      "pdf": "",
-      "title": "Digitalisation and the Accounting Profession in Egypt and Jordan: A Descriptive Comparative Study",
-      "summary": "Digitalisation has become one of the most significant forces influencing the development of the accounting profession. Advances in artificial intelligence (AI), accounting analytics, cloud computing, blockchain, electronic invoicing, robotic process automation and integrated accounting information systems are changing the way financial transactions are processed, analysed, reported and audited. These developments have implications not only for accounting systems but also for the nature of professional work, the competencies required of accountants, accounting education and the relationship bet",
-      "authors": [
-        "Rania Mohamed Zohair Bennawy"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7254836302",
-      "url": "https://doi.org/10.70102/afts.2026.1837.371",
-      "pdf": "https://arhivzatehnickenauke.com/article/1484/pdf/download",
-      "title": "GUEST AND EMPLOYEE ACCEPTANCE AND ADOPTION OF ROBOTICS, AI, AND SERVICE AUTOMATION IN FIVE-STAR HOTELS",
-      "summary": "Service automation is the basis of self-service technologies. Self-Service Technologies (SST) may be defined as a method of service delivery that permits the customers or guests to get a service delivered without the mediation of AIRSA (Artificial Intelligence, Robotics and Service Automation). With the help of Self-Service Technologies, the service providers are able to provide better service quality and save time through faster management and execution of guest requests. This can improve the level of satisfaction and service quality if everyone believes in the prime intention of the industry",
-      "authors": [
-        "K. Nazni",
-        "K. Subathra",
-        "J. Jacquline Martina",
-        "Surya Nagarathinam Senthilkumar"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7254842546",
-      "url": "https://doi.org/10.62527/joiv.10.6-2.3140",
-      "pdf": "https://doi.org/10.62527/joiv.10.6-2.3140",
-      "title": "Leveraging Yolov7 for Enhanced Object Detection in Retail Environments",
-      "summary": "This paper presents an automated object detection development system that can detect objects from images or video streams, including previously stored videos and real-time camera inputs. This project involves the latest technologies, such as computer vision and machine learning, to automate the detection and retrieval of objects in a retail environment. Thus, the research aims to enhance the performance of such systems in real-world scenarios. The system utilizes a powerful Python program to leverage YOLO for object detection and robotics for precise identification and location of products, op",
-      "authors": [
-        "M.Najhan M.Shawal",
-        "Aziah Khamis"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7254847124",
-      "url": "https://doi.org/10.62527/joiv.10.6-2.4792",
-      "pdf": "https://doi.org/10.62527/joiv.10.6-2.4792",
-      "title": "Emotion Classification in Special Needs Students using EEG-Based Machine Learning Models",
-      "summary": "The growing population of Special Needs Students (SNS) in Malaysia highlights the urgent need for innovative educational interventions to improve their learning experiences. This study explores the classification of SNS emotions during educational activities using Electroencephalogram (EEG) signals processed through machine learning algorithms. Brainwave data were collected from 30 high-functioning SNS using six Muse 2 wireless mobile EEG headsets during a 15-minute collaborative robotics assembly task. The study aimed to identify emotional states, establish Granger-causality directional flows",
-      "authors": [
-        "Zuraidy Adnan",
-        "Mohd Fahmi Mohamad Amran",
-        "Mohd Rizal Mohd Isa",
-        "Puteri N. E. Nohuddin",
-        "Muhammad Fairuz Abd Rauf",
-        "Azlinda Abdul Aziz"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7254852536",
-      "url": "https://doi.org/10.12731/3033-5965-2026-16-4-492",
-      "pdf": "https://ijournal-as.com/jour/index.php/ijas/article/view/492",
-      "title": "Robotic road construction complex with physical AI",
-      "summary": "Background. Road construction automation runs into an environment that pre-programmed cycles describe poorly: soil density varies, the hydraulics is heavy, and obstacles do not appear on schedule. Rigid algorithms fail, while density is checked selectively and mostly after the pass, so non-uniformity is detected too late. The way out is the transition to physical artificial intelligence, which ties computation to contact mechanics. Purpose. To propose the architecture and algorithmic support of a road construction robotic complex (an autonomous vibratory roller) that integrates physical AI met",
-      "authors": [
-        "O. I. Maksimychev",
-        "Mukhamadjon I. Ismailov",
-        "К.А. Баринов",
-        "Dmitry V. Akselrod",
-        "Vladimir S. Aleksandrov"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 6.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.0
-    },
-    {
-      "id": "W7254875732",
-      "url": "https://doi.org/10.5281/zenodo.25725220",
-      "pdf": "https://doi.org/10.5281/zenodo.25725220",
-      "title": "A Neo-pragmatic Turn in Indian Education: Synthesising Rorty with NEP 2020's Value-Based Education through the Lens of Totto-chan",
-      "summary": "Title: A Neo-pragmatic Turn in Indian Education: Synthesising Rorty with NEP 2020’s Value-Based Education through the Lens of Totto-chanAuthor: Aliya Abstract: The paper analyses Richard Rorty’s neo-pragmatic model of education, articulated through phases of socialization and individuation, providing a philosophical framework in actualising value-based education envisioned by India’s National Education Policy (NEP) 2020, through the lens of a lived narrative Totto-chan: The Little Girl at the Window. The study demonstrates that value-based education requires an integration of Rortyan phases se",
-      "authors": [
-        "Aliya"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
       "id": "W7242435038",
       "url": "https://doi.org/10.58346/jowua.2026.i4.040",
       "pdf": "https://doi.org/10.58346/jowua.2026.i4.040",
@@ -384,34 +265,21 @@
       "trending": 0.0
     },
     {
-      "id": "W7249857901",
-      "url": "https://doi.org/10.58346/jowua.2026.i4.191",
-      "pdf": "https://doi.org/10.58346/jowua.2026.i4.191",
-      "title": "A Big Data Driven AI Smart Integrated Enhanced Carbon Emission Prediction Using Optimized Feature Engineering with Deep Capsuled Reinforcement Learning",
-      "summary": "Background: Proper prediction of CO2 emissions is essential for both environmental observation and sustainable policymaking. Unfortunately, current predictive models suffer from such challenges as heterogeneity of data, high dimensionality, volatility, non-linearity, and lack of dynamic adaption to changes in the CO2 emission process. Methods: The proposed work develops an intelligent prediction framework based on big data that comprises three main building blocks. The first block is an adapted Z-Score–Min–Max Normalization (Z-SMMN) process to transform heterogenous input data and mitigate noi",
+      "id": "W4417449900",
+      "url": "https://doi.org/10.1038/s41597-026-08776-x",
+      "pdf": "https://www.nature.com/articles/s41597-026-08776-x_reference.pdf",
+      "title": "A Dataset of Human Sperm Microscopy Videos for Detection, Tracking, and Motility Parameter Analysis",
+      "summary": "We present HSMV, a dataset of H uman S perm M icroscopy V ideos acquired using two imaging systems. These were (i) a commercial Computer-Assisted Semen Analysis (CASA) system, and (ii) an optical microscope. The dataset contains samples from 51 healthy male participants and includes 3,161 video clips (approximately 26 hours of imagery). A subset of the clips from both systems was manually annotated with bounding boxes around each visible sperm head, linked across frames into trajectories, thereby establishing ground truth for detection, tracking, and motility analysis. Specifically, 14 CASA cl",
       "authors": [
-        "D. Deva Nishali",
-        "R.Renuka Devi"
-      ],
-      "published": "2026-12-30",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 5.0,
-      "pick": "Reinforcement Learning",
-      "pick_emoji": "🎮",
-      "trending": 0.0
-    },
-    {
-      "id": "W7252425603",
-      "url": "https://doi.org/10.58346/jowua.2026.i4.332",
-      "pdf": "https://doi.org/10.58346/jowua.2026.i4.332",
-      "title": "Adaptive Multi-Agent Artificial Intelligence Framework for Distributed Intrusion Detection and Coordinated Cyberattack Mitigation in 6G Wireless Networks",
-      "summary": "Sixth-generation (6G) networks are envisioned to merge ultra-dense heterogeneous access, network slicing, edge computing and AI-native control. These capabilities expand the network attack surface and can help to launch multi-cell and multi-service slice attacks. Traditional intrusion detection systems (IDSs) that support point-in-time monitoring or rely on a closed set of traffic classification might not be sufficient to detect distributed attack patterns, or to enable coordinated response actions. This paper proposes an adaptive multi-agent artificial intelligence (AMAF-6G) framework to addr",
-      "authors": [
-        "Madhavan Babu",
-        "Prashant Kumar Yadav"
+        "Atilla Sivri",
+        "Jiwon Choi",
+        "Justin Bopp",
+        "Albert Anouna",
+        "Matthew David VerMilyea",
+        "Gustave Alkhoury",
+        "Omer Onder Hocaoglu",
+        "Moshe Kam",
+        "Ludvik Alkhoury"
       ],
       "published": "2026-12-30",
       "primary_category": "openalex",
@@ -424,13 +292,18 @@
       "trending": 0.0
     },
     {
-      "id": "W7225458931",
-      "url": "https://doi.org/10.62486/978-9915-9966-5-3",
-      "pdf": "https://southam.pub/book-catalog/2026/978-9915-9966-5-3/978-9915-9966-5-3.pdf",
-      "title": "Superintelligence Series Volume 5: Intelligent Visual Arts and Audiovisual Engineering: Generative AI, Computational Creativity and Superintelligence",
-      "summary": "Visual production is being reshaped by systems that can synthesize images, generate video, reconstruct three-dimensional environments and assist with work after filming. These capabilities raise questions that technical",
+      "id": "W7133836626",
+      "url": "https://doi.org/10.1038/s41597-026-08337-2",
+      "pdf": "https://www.nature.com/articles/s41597-026-08337-2_reference.pdf",
+      "title": "A visible light-thermal infrared multimodal image dataset collected from a real greenhouse tomato cultivation scene for flower and fruit detection",
+      "summary": "The rapid development of machine vision has promoted the automation of crop monitoring, providing technical support for planting management. For this purpose, this paper constructs a visible light-thermal infrared multimodal image dataset for the detection of flowers and fruits of facility tomatoes: it includes 300 images of the flowering period and 343 images of the fruiting period collected by the H982 visible light camera, as well as 145 images of the fruiting period collected by the HIKMIC thermal infrared camera. The LabelImg tool is used to complete the bounding box annotation of tomato ",
       "authors": [
-        "E. Maldonado"
+        "Xinyue Lv",
+        "Youli Li",
+        "Yuan Huang",
+        "Guangwei Li",
+        "Qian Zhao",
+        "Lili Zhangzhong"
       ],
       "published": "2026-12-30",
       "primary_category": "openalex",
@@ -443,16 +316,18 @@
       "trending": 0.0
     },
     {
-      "id": "W7242399131",
-      "url": "https://doi.org/10.58346/jowua.2026.i4.016",
-      "pdf": "https://doi.org/10.58346/jowua.2026.i4.016",
-      "title": "Combining Traditional Image Processing and Deep Learning for Accurate Lung Tumor Detection and Segmentation",
-      "summary": "Computer-Aided Diagnosis (CAD), treatment, and disease monitoring all utilize lung tumor segmentation from Computed Tomography (CT) images. Accurate segmentation is difficult because of the varying sizes and shapes of lung tumors, their intensities, and the indistinct boundaries of the tumors. In this study, a segmentation framework for lung tumors is proposed, which is a combination of a method based on EfficientNet-B0 deep learning and traditional image processing techniques. This method incorporates image preprocessing, binary thresholding, connected component analysis, morphological operat",
+      "id": "W7169026034",
+      "url": "https://doi.org/10.1038/s41597-026-08503-6",
+      "pdf": "https://www.nature.com/articles/s41597-026-08503-6_reference.pdf",
+      "title": "An Annotated Rip Current Image Dataset for Benchmarking Rip Current Detection",
+      "summary": "Rip currents are a common coastal hazard and the leading cause of beach-related drownings worldwide. However, their dynamic and variable appearance makes them difficult for beachgoers to identify, highlighting the potential of automated rip current detection tools for operational beach safety. To support the development and evaluation of rip current detection algorithms, we present a comprehensive dataset comprising 7,541 finely annotated images for training and validation, together with 24 annotated test videos containing 16,212 frames, resulting in a total of 23,753 annotated images. The ima",
       "authors": [
-        "Mohammed Sabbih Hamoud Al-Tamimi",
-        "Maryam A. Yasir",
-        "Fatima Hassan Fadel",
-        "Zahraa H. Abed"
+        "Shenyang Qian",
+        "Mitchell D. Harley",
+        "Imran Razzak",
+        "Robert W. Brander",
+        "Jaz Lawes",
+        "Yang Song"
       ],
       "published": "2026-12-30",
       "primary_category": "openalex",
@@ -462,6 +337,54 @@
       "score": 4.5,
       "pick": "Computer Vision",
       "pick_emoji": "👁",
+      "trending": 2.5
+    },
+    {
+      "id": "W7172378096",
+      "url": "https://doi.org/10.1038/s40494-026-03094-2",
+      "pdf": "https://www.nature.com/articles/s40494-026-03094-2_reference.pdf",
+      "title": "Artificial intelligence for the characterization of particles and fibers by optical microscopy",
+      "summary": "Optical microscopy of particle and fiber dispersions requires interpreting subtle visual cues shaped by specimen morphology, chemical composition, magnification, and illumination conditions. These cues are typically interpreted by a well-trained microscopist. Here we introduce an artificial intelligence (AI) distillation framework that automates material characterization. A multimodal teacher combines each image’s visual embedding with text embeddings representing illumination modality, specimen identity, and morphology, through an approach which we call semantic anchoring. A student vision tr",
+      "authors": [
+        "Simiao Sun",
+        "Kenneth Ng",
+        "Lynn Lee",
+        "Astrid Harth",
+        "Asami Odate",
+        "Aggelos K. Katsaggelos",
+        "Manuel Ballester Matito",
+        "Nicholas Eastaugh",
+        "Marc Sebastian Walton"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 4.5,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W4416603219",
+      "url": "https://doi.org/10.1057/s41599-026-09874-2",
+      "pdf": "https://www.nature.com/articles/s41599-026-09874-2_reference.pdf",
+      "title": "When competition deceives: the fragility of manipulation",
+      "summary": "Competition can potentially slow the discovery of low-quality goods through the consumer learning process. This research introduces an episode-based monopoly–duopoly model with private product choice, temporary information blocking, learning via Bayes’ method, and prices that equal the expected quality computed through posterior information. The study establishes how the division of purchases between the two platforms reduces exposure to negative signals such that each product generates negative information less frequently. An analytical approach identifies circumstances under which the monopo",
+      "authors": [
+        "Sami Küçükoğlu",
+        "Melek CEYLAN",
+        "Gencay Karakaya"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
       "trending": 0.0
     },
     {
@@ -474,6 +397,53 @@
         "Ilka Hein",
         "Daniel Ullrich",
         "Sarah Diefenbach"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7165455943",
+      "url": "https://doi.org/10.1057/s41599-026-07744-5",
+      "pdf": "https://www.nature.com/articles/s41599-026-07744-5_reference.pdf",
+      "title": "Carbon footprint and embodied carbon transfer in industrial cities: an analysis of Chongqing based on the SRIO and GM (1,1) models",
+      "summary": "Against the backdrop of global carbon neutrality, industrial cities, being major sources of carbon emissions, require a comprehensive analysis of their economy-wide embodied carbon-transfer mechanisms. This study focuses on Chongqing, a representative industrial city, and constructs an embodied carbon-transfer prediction and analysis by integrating a single-region, import-adjusted, non-competitive input–output model with a gray forecasting model. This approach establishes an inter-sectoral embodied carbon-transfer analytical framework encompassing three components: historical accounting, dynam",
+      "authors": [
+        "Zhengai Dong",
+        "Kai Wang",
+        "Lichen Zhang"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7166657661",
+      "url": "https://doi.org/10.1038/s41597-026-08738-3",
+      "pdf": "https://www.nature.com/articles/s41597-026-08738-3_reference.pdf",
+      "title": "Multi-sensor dataset of a tendon-driven continuum robot in dynamic motion",
+      "summary": "We present a multi-sensor dataset of a single-segment tendon-driven continuum robot undergoing quasi-static motions, dynamic trajectories, and contact interactions with a tracked object in the workspace. Six sensing modalities are recorded synchronously: optical motion capture of five disk poses along the backbone, fiber-optic distributed strain sensing (with shape reconstruction), tendon tension and displacement, base force–torque, and an external object pose and contact force. The dataset is organized into three subsets targeting distinct research tasks: quasi-static configurations for mecha",
+      "authors": [
+        "Andrea Gotelli",
+        "Tongjia Zheng",
+        "Angela Peloso",
+        "Spencer Teetaert",
+        "Puspita Triana Dewi",
+        "Greg Zetko",
+        "Chengnan Shentu",
+        "Jessica Burgner-Kahrs"
       ],
       "published": "2026-12-30",
       "primary_category": "openalex",
@@ -506,13 +476,77 @@
       "trending": 0.0
     },
     {
-      "id": "W7236740208",
-      "url": "https://doi.org/10.1007/978-1-80993-010-1_1",
-      "pdf": "",
-      "title": "Introduction: Imagining Magic Bullets",
-      "summary": "Few metaphors have resonated as deeply within modern medicine, and far beyond, as the ‘magic bulletMagic bullet.’ Its allure has woven itself into the fabric of public imagination and symbolizes the quest for precise and transformative solutions. Rooted in the early twentieth century and the pioneering immunologyImmunology and chemotherapyChemotherapy research work of Paul EhrlichEhrlich, Paul, the embodied metaphor of the magic bullet or ZauberkugelZauberkugel represents the ideal of a precise intervention capable of eradicating disease without harming the patient. This introductory chapter e",
+      "id": "W7220714298",
+      "url": "https://doi.org/10.1038/s41597-026-08407-5",
+      "pdf": "https://www.nature.com/articles/s41597-026-08407-5_reference.pdf",
+      "title": "A Scalable Framework for High-Resolution U.S. Building-Stock Data: Archetypes, Material Quantities, Embodied Impacts, and Energy Baselines for Indianapolis",
+      "summary": "We present a high-resolution, building-level data framework for the United States that integrates structure, foundation, envelope materials, archetypes, embodied-carbon factors, material quantities, and operational energy baselines with Indianapolis as a case study. Baseline attributes are drawn from the National Structure Inventory and georeferenced to individual buildings; missing envelope data are added using a bearing-based panorama–building matching of Google Street View and satellite-image segmentation. Buildings are grouped by a standardized archetype code (structure–foundation–wall–roo",
       "authors": [
-        "Toine Pieters"
+        "Siavash Ghorbany",
+        "Ming Hu",
+        "Siyuan Yao",
+        "Matthew L. Sisk",
+        "Chaoli Wang"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7221559058",
+      "url": "https://doi.org/10.1057/s41599-026-09318-x",
+      "pdf": "https://www.nature.com/articles/s41599-026-09318-x_reference.pdf",
+      "title": "Fostering sustainable engagement with intangible cultural heritage: a flow theory perspective on Chaohua Wind and Percussion Music",
+      "summary": "This study integrates Flow Theory and Embodied Cognition to examine the transmission of Intangible Cultural Heritage (ICH), addressing the psychological distance between contemporary audiences and traditional cultural practices. A randomized experiment ( N = 150) compared text-image, audiovisual, and interactive instrumental-performance conditions. The interactive condition produced the highest Flow Experience and Experience Satisfaction, followed by the audiovisual and text-image conditions; Welch tests and Games-Howell comparisons confirmed this ordered pattern under unequal variances. Flow ",
+      "authors": [
+        "Wei Li",
+        "Ming Ma",
+        "Li Song"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7222267588",
+      "url": "https://doi.org/10.1057/s41599-026-09423-x",
+      "pdf": "https://www.nature.com/articles/s41599-026-09423-x_reference.pdf",
+      "title": "Being recognized as human by AI: algorithmic disrespect and the crisis of recognition in the digital age",
+      "summary": "Artificial intelligence increasingly does more than identify individuals; in many institutional contexts, it helps determine who is seen, trusted, and included. This paper argues that algorithmic systems increasingly participate in practices of social recognition, and that their failures can become forms of structural disrespect when classifications acquire institutional authority and shape how persons are treated. Drawing from Hegelian and Honnethian recognition theory, the paper introduces the concept of algorithmic disrespect, manifesting across three dimensions: embodied (when certain bodi",
+      "authors": [
+        "Min Tang",
+        "Jinqi Yan"
+      ],
+      "published": "2026-12-30",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 3.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7225046127",
+      "url": "https://doi.org/10.1057/s41599-026-09617-3",
+      "pdf": "https://www.nature.com/articles/s41599-026-09617-3_reference.pdf",
+      "title": "Queer masculinities with pain and love: embodied experiences from Black Myth: Wukong to its danmei fanfiction",
+      "summary": "Previous scholarship has established that videogames and fan communities serve as sites where queer representations are reproduced, altered, and challenged. Employing critical discourse analysis, this article examines the embodied experience of masculinity in the Chinese role-playing game Black Myth: Wukong , and how the game’s fanfiction reconfigures this experience. While the game compels players to enact a complex form of Chinese hegemonic masculinity characterized by implicit homosexuality and the downplaying of pain, fanfiction reconceptualizes this ideal. This new form is defined by a vu",
+      "authors": [
+        "Yuhua Hanna Wu"
       ],
       "published": "2026-12-30",
       "primary_category": "openalex",
