@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 20:45 UTC",
+  "generated_at": "2027-01-01 01:02 UTC",
   "query_categories": [
     "cs.RO",
     "cs.CV",
@@ -9,132 +9,40 @@
   "count": 24,
   "papers": [
     {
-      "id": "W7252907324",
-      "url": "https://doi.org/10.22306/atec.v12i4.368",
-      "pdf": "https://doi.org/10.22306/atec.v12i4.368",
-      "title": "CAD-based design of manipulation tools for the WLKATA Mirobot educational robot intended for additive manufacturing",
-      "summary": "This study presents the development of customized CAD-based manipulation tools and supporting structures for the WLKATA Mirobot educational robotic platform. The objective is to extend the task-specific functionality of the robotic system through the design of components intended for additive manufacturing. The proposed methodological framework integrates mechanical design, CAD modelling, manufacturing preparation, mechanical integration and subsequent experimental validation. Three complementary design solutions were developed: a special-shaped gripper for shape-adapted grasping, a fork-type ",
+      "id": "W7222482852",
+      "url": "https://doi.org/10.32604/cmc.2026.088246",
+      "pdf": "https://www.techscience.com/files/onlinefirst/2026/10.16/TSP_CMC_88246/TSP_CMC_88246.pdf",
+      "title": "Transformer-Enhanced Actor-Critic Reinforcement Learning for Simulation-Based Autonomous Spot-Welding Control of Robotic Manipulators",
+      "summary": "This study presents a Transformer-Enhanced Actor-Critic Reinforcement Learning framework for simulation-based control of sequential robotic spot-welding tasks. The method couples a shared temporal encoder with deterministic actor-critic learning, auxiliary safety and process-quality outputs, and a multi-objective reward for position, force, smoothness, energy, time, collision, and safety objectives. In the reported simulations against Proximal Policy Optimization (PPO), Deep Deterministic Policy Gradient (DDPG), and Twin Delayed Deep Deterministic Policy Gradient (TD3), the proposed configurat",
       "authors": [
-        "Jakub Kovalčík"
+        "Amandyk Tuleshov",
+        "Balnur Kenjayeva",
+        "Akniyet Shaimardanov"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 15.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 10.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
-      "id": "W7252333154",
-      "url": "https://openalex.org/W7252333154",
-      "pdf": "https://seriesofconference.com/index.php/SCJ/article/view/830",
-      "title": "Integrating World Models with Vision-Language-Action Models: A Survey on Methods, Performance, and Deployment Challenges",
-      "summary": "World Models (WMs) predict future states through learned transition functions, enabling foresight in decision-making. Vision-Language-Action Models (VLAs) map visual and linguistic inputs directly to actions, excelling in semantic generalization. However, when used independently, VLAs lack physical reasoning and fail in long-horizon tasks due to compounding errors, while WMs cannot generate executable actions despite their predictive capacity. These complementary limitations drive the integration of WMs with VLAs, shifting embodied intelligence from reactive to predictive control. This survey ",
+      "id": "W7221769406",
+      "url": "https://doi.org/10.32604/cmc.2026.089295",
+      "pdf": "https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_CMC_89295/TSP_CMC_89295.pdf",
+      "title": "Knowledge Graph-Enhanced Deep Reinforcement Learning for Optimal Dispatch of Microgrids",
+      "summary": "To address the challenges of incomplete state representation, hard-to-guarantee safety constraints, and slow convergence driven by sparse rewards in microgrid dispatch, a knowledge graph-enhanced deep reinforcement learning (DRL) optimization method is proposed. Based on the Soft Actor-Critic (SAC) framework, the approach integrates both static dispatch regulation and event knowledge graphs. Specifically, a Relational Graph Convolutional Network (R-GCN) is deployed to encode the static graph into the state space, thereby enhancing structural and semantic awareness of the system. To enhance ope",
       "authors": [
-        "Yuyang Cheng"
+        "張基玉",
+        "Kehe Wu",
+        "Wenchao Cui",
+        "Fangfang Dang",
+        "Xiaoliang Zhang"
       ],
-      "published": "2026-12-31",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 12.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 4.5
-    },
-    {
-      "id": "W7252363046",
-      "url": "https://openalex.org/W7252363046",
-      "pdf": "https://seriesofconference.com/index.php/SCJ/article/view/853",
-      "title": "Cross-Platform Generalisation of the Vision-Language-Action Model: A Review of Research on Stability in Closed-Loop Control",
-      "summary": "Vision-Language-Action (VLA) models have already demonstrated the ability to link visual observations, language commands and robotic actions; however, the transition from laboratory models to transferable, long-term operational robotic systems remains constrained by two key issues: how to transfer policies across different robots, and how to maintain closed-loop execution robustness in the face of varying observations and execution errors. Against the backdrop of foundational work such as RT-1, RT-2, Open X-Embodiment, Octo, OpenVLA and π₀, this paper reviews targeted research including MIRAGE",
-      "authors": [
-        "Li Zihang"
-      ],
-      "published": "2026-12-31",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 12.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 3.0
-    },
-    {
-      "id": "W7252340270",
-      "url": "https://openalex.org/W7252340270",
-      "pdf": "https://seriesofconference.com/index.php/SCJ/article/view/792",
-      "title": "Review On Loco-Manipulation Technology of Quadruped Robots",
-      "summary": "Quadruped robots have outstanding traffic capacity in complex terrain, but the traditional control schemes only focus on the movement of the body and lack the ability to interact with the environment. Therefore, loco-manipulation has become a key research direction in the industry. Firstly, this paper sorts out the three major control paradigms of quadruped pure locomotion control, and clarifies that they coexist rather than strictly replacing one another, and compares the mainstream control framework, applicable scenarios and inherent defects of three loco-manipulation technical routes: body-",
-      "authors": [
-        "Zhaohui Wang"
-      ],
-      "published": "2026-12-31",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 9.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7252382973",
-      "url": "https://openalex.org/W7252382973",
-      "pdf": "https://seriesofconference.com/index.php/SCJ/article/view/827",
-      "title": "A Review on Visual Generalization for Embodied Intelligence",
-      "summary": "A robot may work quite well in the lab, only to struggle in a real room. The light changes, an object sits somewhere else, or the instruction is new. In each case, the visual information still has to help the robot finish the job. This review examines visual generalization in embodied intelligence, focusing on unfamiliar scenes, unseen objects and tasks, the gap between simulation and hardware, and errors that build up during longer activities. The research takes several routes. Training data can be made more varied; visual features can be learned from large collections; world models can predi",
-      "authors": [
-        "Yunqi Zheng"
-      ],
-      "published": "2026-12-31",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 9.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 1.5
-    },
-    {
-      "id": "W7243424020",
-      "url": "https://doi.org/10.22214/ijraset.2026.86008",
-      "pdf": "https://doi.org/10.22214/ijraset.2026.86008",
-      "title": "Deepfake Identification using Hybrid Algorithmic Intelligence for Detecting Visual Deception",
-      "summary": "DeepFake technology enables the generation of highly realistic manipulated images and videos, posing significant threats to digital authenticity, privacy, and information security. Detecting such content is challenging due to subtle facial inconsistencies that are often overlooked by conventional deep learning models. This paper presents a DeepFake detection framework based on the EfficientNet-B7 architecture integrated with a soft spatial attention mechanism that guides the model to focus on facial regions most susceptible to manipulation artifacts. The proposed approach is evaluated against ",
-      "authors": [
-        "Tanaya Sawant",
-        "Suhana Gupta",
-        "Mansi Bari",
-        "Sneha Sankhe"
-      ],
-      "published": "2026-12-31",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 7.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
-      "trending": 0.0
-    },
-    {
-      "id": "W7235429979",
-      "url": "https://doi.org/10.22266/ijies2026.1231.74",
-      "pdf": "https://doi.org/10.22266/ijies2026.1231.74",
-      "title": "A Hybrid Federated Reinforcement Learning and Game-theoretic Framework for Energy-aware Clustering and Fault Diagnosis in IoT-enabled Wireless Sensor Networks",
-      "summary": "Wireless Sensor Networks (WSNs) are essential for IoT applications, yet conventional clustering protocols suffer from suboptimal cluster-head selection, ignoring node cooperation, privacy, and fault diagnosis. This study proposes a hybrid framework integrating Federated Learning (FL), Reinforcement Learning (RL), and Game Theory (GT) for cluster-head selection and fault diagnosis. The results show that FL, RL and GT are suitable for an effective, scalable and communication-efficient clustering solution for IoT-enabled WSNs.The energy saving results show that the energy saving can reach 9.1% wi",
-      "authors": [
-        "Lateef Abd Zaid Qudr"
-      ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -145,20 +53,57 @@
       "trending": 0.0
     },
     {
-      "id": "W7224186027",
-      "url": "https://doi.org/10.30892/gtg.68438-1919",
-      "pdf": "https://doi.org/10.30892/gtg.68438-1919",
-      "title": "THE ROBOTIC SERVER PARADOX: UNPACKING THE MEDIATING ROLES OF NOVELTY AND PERCEIVED EFFICIENCY ON CUSTOMER SATISFACTION IN SAUDI RESTAURANTS AND EWOM",
-      "summary": "Integrating robotic servers in Saudi Arabia's rapidly evolving hospitality sector presents a paradoxical challenge: while robotic assistance enhances operational efficiency and adds experiential novelty, its impact on customer satisfaction and electronic word-of-mouth (eWOM) remains complex and underexplored. Anchored in the Stimulus-Organism-Response (S-O-R), Expectation Confirmation Theory (ECT), and Technology Acceptance Model (TAM) framework, this study investigates the mediating impact of perceived novelty (PN) and perceived efficiency (PE) on the relationship between the use of robotic a",
+      "id": "W7225252800",
+      "url": "https://doi.org/10.32604/cmc.2026.090202",
+      "pdf": "https://www.techscience.com/cmc/online/detail/28926/TSP_CMC_90202.pdf",
+      "title": "JIT-APFRL: Coupled Privacy-Safety-Aware Asynchronous Federated Reinforcement Learning for Industrial Edge Scheduling",
+      "summary": "Industrial Internet of Things scheduling requires timely decisions under privacy-sensitive and dynamically changing production conditions. Federated reinforcement learning enables distributed policy learning without centralizing raw operational data, but privacy perturbation and asynchronous client updates may cause learned policies to deviate from current just-in-time scheduling windows. This paper proposes Just-in-Time Asynchronous Privacy-Preserving Federated Reinforcement Learning (JIT-APFRL), an edge scheduling framework for industrial Internet of Things environments. JIT-APFRL formulates",
       "authors": [
-        "Raed A. M. Iriqat",
-        "Osama Mohammad Al-Rawashdeh",
-        "Ahmed K. Elnagar",
-        "Ahmad Mohammad Herzallah",
-        "Mohammad Husni Hamed",
-        "Siham Abotaleb"
+        "Kaile Xiao",
+        "Yan Ma"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 7.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7225859712",
+      "url": "https://doi.org/10.32604/cmc.2026.089351",
+      "pdf": "https://www.techscience.com/cmc/online/detail/29040/TSP_CMC_89351.pdf",
+      "title": "DRLAR: A Q-Learning-Based Adaptive Routing Protocol Assisted by Deep Q-Network for Mobile Ad Hoc Networks",
+      "summary": "Mobile Ad Hoc Networks (MANETs) are characterized by dynamic topologies caused by node mobility, making routing a challenging task. Nevertheless, most existing RL-based routing protocols suffer from two important limitations. First, routing Q-tables are initialized with default values, resulting in a long convergence period. Second, data packets are forwarded during both exploitation and exploration phases, which may increase packet loss and end-to-end delay. To address these limitations, this study proposes a DRL-Assisted Adaptive Routing (DRLAR) for MANETs. First, a Deep Q-Network (DQN) is t",
+      "authors": [
+        "Nguyen Quoc Cuong",
+        "Lê Hữu Bình",
+        "Võ Thanh Tú",
+        "Le Duc Huy"
+      ],
+      "published": "2027-01-01",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 7.5,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
+      "trending": 0.0
+    },
+    {
+      "id": "W7125732484",
+      "url": "https://doi.org/10.7273/000007839",
+      "pdf": "https://doi.org/10.7273/000007839",
+      "title": "THE DEVELOPMENT OF TEXTILE-BASED CONDUCTIVE WEARABLES VIA DIRECT INK WRITING (DIW) 3D PRINTING TECHNOLOGY",
+      "summary": "The integration of smart sensing materials into textile products presents transformative opportunities in healthcare, sports, robotics, and human–computer interaction. Although textile-based smart wearables offer inherent advantages such as comfort, flexibility, and seamless integration into everyday life, making them ideal for continuous monitoring, their development is often limited by the complexity of current manufacturing methods and the intricate interplay between functional materials and the anisotropic, hierarchical structures of textile substrates. Existing fabrication approaches prim",
+      "authors": [
+        "Zihui Zhao"
+      ],
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -169,22 +114,21 @@
       "trending": 0.0
     },
     {
-      "id": "W7225005343",
-      "url": "https://doi.org/10.64820/aepjrr.32.8.33.122026",
-      "pdf": "https://doi.org/10.64820/aepjrr.32.8.33.122026",
-      "title": "EFM2: An Enhanced Sensor Fusion and Path-Tracking Control Framework for Omnidirectional Automated Guided Vehicles",
-      "summary": "Omni-directional robot platforms offer enhanced flexibility, maneuverability, and adaptability, making them suitable for diverse applications. This study introduces and evaluates a novel sensor fusion algorithm, Extended Fusion Method 2 (EFM2), designed to integrate inputs from a Magnetometer, Camera (with SURF/SIFT object detection), and Lidar (SLAM-based) to achieve fast, accurate, and reliable navigation. The EFM2 algorithm was assessed through both simulation and real-world experiments across multiple path geometries, including continuous and cut paths, as well as industrial-like rectangul",
+      "id": "W7138069879",
+      "url": "https://doi.org/10.1039/d6py00828c",
+      "pdf": "https://doi.org/10.2139/ssrn.6433372",
+      "title": "A bimodal-network polyurethane dielectric elastomer combining superior mechanical strength, electromechanical conversion performance, and self-healing capability",
+      "summary": "Folding-fan-inspired bimodal polyurethane dielectric elastomers via thiol–ene click chemistry combine low-modulus actuation, high dielectric polarization, stability, and self-healing for e-skins and soft robotics.",
       "authors": [
-        "Ata Jahangir Moshayedi",
-        "Arash Sioofy Khoojine",
-        "Amir Sohail Khan",
-        "Atany Shuvam Roy",
-        "Dangling Xu",
-        "Yibin Xie",
-        "Zeashan Hameed Khan",
-        "Mehran Emadi Andani"
+        "Wenyu Pan",
+        "Yuxiao Zhou",
+        "Yunchao Yang",
+        "Yanshai Wang",
+        "Yang Li",
+        "Kefeng Wang",
+        "Xuefei Leng"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -195,19 +139,19 @@
       "trending": 0.0
     },
     {
-      "id": "W7250235442",
-      "url": "https://doi.org/10.22214/ijraset.2026.86190",
-      "pdf": "https://doi.org/10.22214/ijraset.2026.86190",
-      "title": "Solar-Powered IoT-Based Multi-Purpose Agricultural Robot",
-      "summary": "The increasing demand for automation in agriculture, coupled with labor shortages and the need for precision farming, has created a ignificant opportunity for intelligent agricultural machinery. This project presents an IoT-based multifunction agricultural robot controlled through Firebase Realtime Database using an ESP8266 microcontroller. The proposed system uniquely combines seeding, spraying, and grass cutting into a single IoT-enabled solar-powered robotic platform. The robot features cloud-based directional control, relaycontrolled agricultural implements, a servo-assisted seeding mechan",
+      "id": "W7167364187",
+      "url": "https://openalex.org/W7167364187",
+      "pdf": "",
+      "title": "Extraperitoneal Single-Port Robotic-Assisted Radical Cystectomy with Orthotopic Ne-obladder: Technique and Surgical Considerations.",
+      "summary": "INTRODUCTION: Radical cystectomy (RC) is the standard therapy for muscle-invasive bladder cancer (MIBC) and refractory high-risk non-muscle-invasive bladder cancer (1-3). Single-port robot-assisted radical cystectomy (RARC) offers notable minimally invasive advantages (4-6), whereas conventional transperitoneal approaches are associated with intestinal and gastrointestinal complications (7). This study evaluated an optimized extraperitoneal single-port RARC with orthotopic neobladder reconstruction for improved surgical safety and clinical outcomes. MATERIALS AND METHODS: A 57-year-old male pr",
       "authors": [
-        "Somashekhar Javooru",
-        "Krutika S K",
-        "Laxmi S P",
-        "Sanmatikumar P Bhosage",
-        "Mrs. Radhika Priya Y R"
+        "Naiwen Chen",
+        "陈丽晨",
+        "Jinming Cai",
+        "Mingyue Tan",
+        "Dongliang Xu"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -218,18 +162,36 @@
       "trending": 0.0
     },
     {
-      "id": "W7250275688",
-      "url": "https://doi.org/10.22214/ijraset.2026.86011",
-      "pdf": "https://doi.org/10.22214/ijraset.2026.86011",
-      "title": "Adaptive Quadruped Robot for Multi-Terrain Operation",
-      "summary": "Agricultural field management requires repeated observation of soil conditions, environmental parameters and crop threats. This paper presents an integrated mobile robotic platform intended to support these activities, with a particular emphasis on operation in agricultural environments. The proposed system combines a four-legged robot concept with a Raspberry Pifamily controller, soil-moisture sensing, DHT11 temperature and humidity measurement, ultrasonic obstacle sensing, camerabased field observation, Bluetooth command communication and a pump-based spraying unit. The controller acquires s",
+      "id": "W7167457276",
+      "url": "https://doi.org/10.1039/d6el00156d",
+      "pdf": "https://doi.org/10.1039/d6el00156d",
+      "title": "Robotic data management for trustworthy AI: A perspective from the perovskite semiconductor community",
+      "summary": "Autonomous laboratories are transforming materials research by combining robotic experimentation with artificial intelligence (AI) guided discovery. As these platforms generate increasingly large and complex datasets, effective data management has become...",
       "authors": [
-        "Manasa",
-        "Mansi",
-        "Sakshi Y",
-        "Sakshi R"
+        "Carolin M. Sutter‐Fella",
+        "Mahshid Ahmadi",
+        "Edward S. Barnard",
+        "Christoph Josef Brabec",
+        "Tonio Buonassisi",
+        "Basita Das",
+        "Bruno Ehrler",
+        "Matthew L. Evans",
+        "David P. Fenning",
+        "Michael Goette",
+        "Jesper Jacobsson",
+        "Tim Kodalle",
+        "Hemanth Neelgund Ramesh",
+        "Fabrice Roncoroni",
+        "Lars Sonneveld",
+        "Clara Tamura",
+        "Eva Lisa Unger",
+        "Morgan K. Wall",
+        "Charles Yang",
+        "Haitao Zhao",
+        "Yuanyuan Zhou",
+        "Shijing Sun"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -240,19 +202,19 @@
       "trending": 0.0
     },
     {
-      "id": "W7250355188",
-      "url": "https://doi.org/10.22214/ijraset.2026.86213",
-      "pdf": "https://doi.org/10.22214/ijraset.2026.86213",
-      "title": "Semi-Autonomous Firefighter Robot Using SLAM for 2D Mapping, Obstacle Avoidance and Fire/Person Detection",
-      "summary": "Deploying human responders into active structural fires carries severe risks caused by dense smoke, extreme radiant heat, compromised visibility, and unmapped floor plans. Dispatching an exploratory robotic scout prior to human entry can yield actionable intelligence while keeping personnel out of immediate danger. This study presents the design and implementtation of an economical, semi-autonomous reconnaissance robot engineered to traverse unfamiliar indoor spaces, identify physical barriers, construct an approximate two-dimensional spatial layout, and transmit real-time visual telemetry to ",
+      "id": "W7172348995",
+      "url": "https://doi.org/10.3802/jgo.2027.38.e6",
+      "pdf": "https://ejgo.org/Synapse/Data/PDFData/1114JGO/jgo-38-e6.pdf",
+      "title": "Robotic versus conventional laparoscopic total hysterectomy in patients with endometrial cancer and frailty: analysis of the National Readmission Database, 2016–2020",
+      "summary": "OBJECTIVE: To compare perioperative outcomes after robotic-assisted vs. conventional laparoscopic total hysterectomy in frail women with endometrial cancer. METHODS: This retrospective study included female patients aged ≥50 years with endometrial cancer and frailty who received either robotic-assisted or conventional laparoscopic total hysterectomy, extracting data from the Nationwide Readmissions Database from 2016 to 2020. Frailty was defined using the Hospital Frailty Risk Score. Patients with lymph node invasion, metastatic disease, missing key variables, or sample weight were excluded. O",
       "authors": [
-        "Vidyarani H J",
-        "Ranjan A",
-        "Rajath K",
-        "Rohit Prashant Bhat",
-        "Puneet Mulgund"
+        "Huang‐Pin Shen",
+        "C S Chou",
+        "Hao‐Jung Chang",
+        "P -H Wang",
+        "Chih‐Jen Tseng"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -263,15 +225,17 @@
       "trending": 0.0
     },
     {
-      "id": "W7252356869",
-      "url": "https://openalex.org/W7252356869",
-      "pdf": "https://seriesofconference.com/index.php/SCJ/article/view/868",
-      "title": "Gait-Phase-Guided Human-Robot Cooperative Control of Lower- Limb Exoskeletons: Technological Evolution from Perception through Decision-Making to Control",
-      "summary": "Population ageing and shifts in the disease spectrum keep enlarging the population with lower-limb movement disorders, which makes walking-assist lower-limb exoskeletons a focus of rehabilitation engineering. This review follows the chain from perception to decision-making to control. After outlining how gait phases are defined from the physiology of locomotion, it discusses gait-phase recognition, intent understanding and phase-guided torque generation in turn. Its main argument is that the role of the gait phase has changed: in traditional controllers it triggered discrete mode switching, wh",
+      "id": "W7212315989",
+      "url": "https://doi.org/10.1039/d6np00061d",
+      "pdf": "https://pubs.rsc.org/NP/article-pdf/doi/10.1039/D6NP00061D/0/D6NP00061D.pdf",
+      "title": "Accelerating natural product discovery, characterization and engineering by biofoundries",
+      "summary": "Covering: From early developments to the presentNatural product (NP) discovery is increasingly constrained by low-throughput screening, repeated rediscovery, and challenges in scaling genome mining-guided validation workflows. This highlight examines how automated biofoundries are accelerating NP discovery, characterization, and engineering through integrated design-build-test-learn (DBTL) cycles. We discuss recent advances in phenotype-first and genome-first discovery strategies enabled by robotics, high-throughput pathway reconstitution, and automated screening platforms. We further highligh",
       "authors": [
-        "Sichen Guo"
+        "Ling Hu",
+        "Yuwei Pan",
+        "Huimin Zhao"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -282,20 +246,18 @@
       "trending": 0.0
     },
     {
-      "id": "W7252697967",
-      "url": "https://doi.org/10.35633/inmateh-80-55",
-      "pdf": "https://doi.org/10.35633/inmateh-80-55",
-      "title": "UNIVERSAL ROBOTIC PLATFORM FOR AGRICULTURE",
-      "summary": "This study presented the development of a universal tracked robotic platform for agricultural applications. Unlike existing robots designed for specific tasks, the proposed platform could perform a wide range of agricultural operations through the installation of interchangeable implements. Its implementation addressed labor shortages while reducing the environmental impact of conventional farming. A tracked running gear was selected to minimize soil compaction and improve mobility under varying field conditions. The platform was designed using SolidWorks 2022 and fabricated as an experimental",
+      "id": "W7218450793",
+      "url": "https://doi.org/10.32604/cmc.2026.087334",
+      "pdf": "https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_87334/TSP_CMC_87334.pdf",
+      "title": "Enhancing Visual SLAM in High-Dynamic Scenes via Adaptive Semantic-Geometric Fusion",
+      "summary": "Visual Simultaneous Localization and Mapping (SLAM) is a cornerstone capability for intelligent robotics and autonomous systems, with applications spanning service robots, self-driving vehicles, and unmanned aerial vehicles. Conventional SLAM algorithms, however, operate under the strong assumption of a static environment—a premise routinely violated in real-world scenarios involving pedestrians, vehicles, and other moving objects. To address this limitation, we propose YOLO-based Geometric-Adaptive SLAM (YGA-SLAM), a robust visual SLAM framework that extends ORB-SLAM3 with a semantically awar",
       "authors": [
-        "Oleh NALOBINA",
-        "Олег Зіновійович Бундза",
-        "Микола Віталійович Голотюк",
-        "А. О. Михайлов",
-        "Nadiia YUVCHYK",
-        "Tetyana VOLINA"
+        "Jing Hao",
+        "Gaochao Yang",
+        "Baoguo Yu",
+        "Pengfei Liu"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -306,17 +268,19 @@
       "trending": 0.0
     },
     {
-      "id": "W7252700553",
-      "url": "https://doi.org/10.35633/inmateh-80-43",
-      "pdf": "https://doi.org/10.35633/inmateh-80-43",
-      "title": "DESIGN AND EXPERIMENTAL EVALUATION OF AN AUTONOMOUS NAVIGATION AND CONTROL SYSTEM FOR A CHICKEN-HOUSE CLEANING ROBOT",
-      "summary": "An autonomous navigation and hierarchical control system was developed for a chicken-house cleaning robot to address the limited flexibility of fixed-path navigation in narrow aisles. The upper-level controller, a Jetson TX2 running the Robot Operating System (ROS), performed environmental mapping using Cartographer, global path planning using A*, and local obstacle avoidance using the dynamic window approach (DWA). The lower-level controller, an STM32F407 microcontroller running FreeRTOS, controlled the chassis and cleaning mechanisms. On a 65 × 75-cell grid map, A* expanded 287 nodes in 1.24",
+      "id": "W7222734455",
+      "url": "https://doi.org/10.32604/cmc.2026.087423",
+      "pdf": "https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_87423/TSP_CMC_87423.pdf",
+      "title": "Research on Adaptive Multi-Objective Optimization for Hybrid Path Planning-Based Bidirectional ACO Algorithm",
+      "summary": "Path planning constitutes a critical element in the control and autonomous navigation of mobile robots operating in complex, dynamic environments. Beyond merely determining a fundamentally feasible route to a target destination, these systems must continuously reconcile multiple conflicting operational metrics such as path length, trajectory smoothness, and collision-free clearance while executing real-time dynamic obstacle avoidance. To address these multidimensional challenges, this study proposes a novel hybrid path planning framework integrating a Bidirectional Ant Colony Optimization (BAC",
       "authors": [
-        "Qiang Zhang",
-        "Haijun LI",
-        "Linfan Guo"
+        "Thai-Viet Dang",
+        "Xuan-Manh Tran",
+        "Hoang-Long Pham",
+        "Sy-Thong Dinh",
+        "Dinh Quy Vu"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -327,19 +291,16 @@
       "trending": 0.0
     },
     {
-      "id": "W7252834793",
-      "url": "https://doi.org/10.22214/ijraset.2026.86284",
-      "pdf": "https://doi.org/10.22214/ijraset.2026.86284",
-      "title": "Dry and Wet Floor Cleaning Robot Using STM32",
-      "summary": "Automated floor cleaning using embedded robotic systems is widely studied, but many existing solutions focus on either dry vacuum cleaning or wet mopping, and few describe an integrated system combining both cleaning methods with an STM32-based controller and obstacle detection. This paper presents the proposed design of a floorcleaning robot in which an STM32 microcontroller controls robot movement, dry-cleaning and wet-mopping mechanisms, and obstacle-detection sensors. The system integrates a motor driver, DC geared motors, a brush-based or suction-based dry-cleaning unit, and a controlled ",
+      "id": "W7223671446",
+      "url": "https://doi.org/10.1037/rmh0000347",
+      "pdf": "",
+      "title": "Transforming the culture of telepsychiatry in ethnic minority and underserved populations: Ethical and clinical challenges.",
+      "summary": "Telepsychiatry, including video conferencing, robotic interfaces, and remote-access technologies, has emerged as a modality to expand psychiatric care for vulnerable populations and individuals living in remote or underserved areas. Its development accelerated during the COVID-19 pandemic as distance-based technologies became more widely used. This article discusses clinical and ethical challenges that must be addressed to ensure equitable care in this expanding field. These include the following: (a) availability of and access to appropriate technology in remote and low-income communities, in",
       "authors": [
-        "Prashant Sudhakar Bibave",
-        "Porje Shruti",
-        "Udawant Omkar",
-        "Sanap Tanuja",
-        "Ritesh Darade"
+        "Sharon M. Holder",
+        "Lee A. Crandall"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -350,15 +311,15 @@
       "trending": 0.0
     },
     {
-      "id": "W7252994567",
-      "url": "https://doi.org/10.5281/zenodo.25415555",
-      "pdf": "https://zenodo.org/records/25415556/files/030618.pdf",
-      "title": "Artificial Intelligence in Digital Banking: Opportunities and Challenges",
-      "summary": "Artificial Intelligence (AI), a transformative technology, is among the most impacting in the banking sector. Financial institutions are increasingly turning to AI-driven systems to streamline operations, boost customer service, and fortify risk management strategies due to the swift advancement of digital banking platforms. In today's banking landscape, AI technologies like machine learning, natural language processing, predictive analytics, and robotic process automation are becoming a common sight. The technologies offer banks the ability to process massive amounts of information, identify ",
+      "id": "W7225083500",
+      "url": "https://doi.org/10.1039/d6fd00142d",
+      "pdf": "https://pubs.rsc.org/fd/article-pdf/doi/10.1039/D6FD00142D/14982151/d6fd00142d.pdf",
+      "title": "Spiers Memorial Lecture: Bridging electrochemical devices across Earth and space: a planetary perspective",
+      "summary": "This introductory talk will focus on the process of \"bridging\", transitioning terrestrial electrochemical technology to applications in planetary exploration, drawing heavily from the author's practical experiences. The goal is to provide context and perspective on mission and system considerations, including the constraints of remote operations, and process is emphasized over outcome. The narrative will draw heavily on robotic planetary missions, particularly the MOXIE electrolysis demonstration on NASA's Perseverance mission.",
       "authors": [
-        "Ramesh Nagnath Dhotre"
+        "Michael Hecht"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -369,21 +330,126 @@
       "trending": 0.0
     },
     {
-      "id": "W7248764501",
-      "url": "https://doi.org/10.22214/ijraset.2026.86138",
-      "pdf": "https://doi.org/10.22214/ijraset.2026.86138",
-      "title": "Deep Reinforcement Learning for Intraday Cryptocurrency Scalping: A PPO-Based Pipeline on Binance Market Data",
-      "summary": "Manual intraday trading of cryptocurrency pairs is fast, stressful, and hard to carry out consistently. This paper presents the design of an intraday crypto scalping pipeline that treats short-horizon trade decisions as a sequential decision problem and trains a Proximal Policy Optimization (PPO) agent to make them, instead of hand-coding a fixed rule-based strategy. The pipeline has five stages: collecting historical and streaming market data from Binance; engineering features from standard technical indicators (RSI, EMA, MACD, VWAP, and ATR); building a custom OpenAI Gym-compatible trading e",
+      "id": "W7225403937",
+      "url": "https://doi.org/10.1039/d6nh00299d",
+      "pdf": "",
+      "title": "Recent advances in flexible tactile sensors through four-dimensional co-design of materials, structures, fabrication processes, and algorithms",
+      "summary": "Flexible tactile sensors have emerged as a foundational technology for next-generation electronic skin, wearable systems, intelligent robotics, healthcare monitoring, and human-machine interfaces because of their mechanical compliance, stretchability, and conformability to curved surfaces. However, as tactile systems become increasingly intelligent and multifunctional, their performance is no longer determined solely by individual device components, but by the coordinated optimization of material platforms, structural design, fabrication methods, and data processing. In this Review, we summari",
       "authors": [
-        "Soham Raut",
-        "Suryanshu Zilpe",
-        "Shubham Rangari",
-        "Tarul Borkar",
-        "Tushar Manerao",
-        "Taniya Sarate",
-        "Binay Kumar"
+        "Wenjie Li",
+        "Yin Long",
+        "Xiaosong Du",
+        "Huiling Tai"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7225879702",
+      "url": "https://doi.org/10.1039/d6dd00634e",
+      "pdf": "https://pubs.rsc.org/dd/article-pdf/doi/10.1039/D6DD00634E/15080763/d6dd00634e.pdf",
+      "title": "Closed-loop robotic optimization of ligand, base, and solvent for the selective mono-functionalization of a symmetric dibromofluorene via Suzuki–Miyaura coupling",
+      "summary": "Robotic synthesis–analysis feedback drives autonomous Bayesian optimization of ligand, base and solvent, reaching a highest observed mono-product analytical yield of 49% within a defined Suzuki–Miyaura reaction space.",
+      "authors": [
+        "Seiji Akiyama",
+        "Hayaka Akitsu",
+        "Ryo Tamura",
+        "Wataru Matsuoka",
+        "Satoshi Maeda",
+        "Koji Tsuda",
+        "Yuuya Nagata"
+      ],
+      "published": "2027-01-01",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W7226005267",
+      "url": "https://doi.org/10.32604/cmc.2026.092045",
+      "pdf": "https://cdn.techscience.cn/files/onlinefirst/2026/11.13/TSP_CMC_92045/TSP_CMC_92045.pdf",
+      "title": "A Low-Cost Integrated Mobile Robot Navigation Pipeline for a Small-Scale Warehouse-Like Indoor Testbed",
+      "summary": "This paper presents and experimentally characterizes an integrated, low-cost navigation pipeline for a differential-drive mobile robot operating in a small-scale, warehouse-like indoor testbed. The system combines vision-based workspace modelling, Rapidly-exploring Random Tree (RRT) global planning, Pure Pursuit tracking, and onboard pose estimation using wheel odometry and MPU6050 gyroscope measurements through a fixed-weight incremental fusion rule. A calibrated ceiling-mounted RGB camera was used to construct a two-dimensional occupancy grid and provide an external reference for trajectory ",
+      "authors": [
+        "Thanh Quang Duc Le",
+        "Trọng Hiếu Lưu",
+        "Tan Kiet Le",
+        "Hoai Nam Nguyen"
+      ],
+      "published": "2027-01-01",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Embodied AI & Robotics",
+      "pick_emoji": "🤖",
+      "trending": 0.0
+    },
+    {
+      "id": "W4415110218",
+      "url": "https://doi.org/10.32604/cmc.2026.091637",
+      "pdf": "https://www.techscience.com/cmc/online/detail/29020/TSP_CMC_91637.pdf",
+      "title": "A Survey of Generative Categories and Techniques in Multimodal Generative Models",
+      "summary": "Multimodal generative models (MGMs) have rapidly expanded beyond text generation to encompass images, music, video, human motion, and 3D objects. This survey categorises six primary text-conditioned generative modalities and examines how four techniques, namely self-supervised learning, mixture of experts, reinforcement learning from human feedback, and chain-of-thought prompting, are adapted across them, distinguishing shared mechanisms from experimentally supported benefits. We organise evaluation around faithfulness, compositionality, and robustness, and interpret evidence within each study",
+      "authors": [
+        "Longzhen Han",
+        "Awes Mubarak",
+        "Almas Baimagambetov",
+        "Nikolaos Polatidis",
+        "Thar Baker"
+      ],
+      "published": "2027-01-01",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7128090912",
+      "url": "https://doi.org/10.17638/03195330",
+      "pdf": "https://doi.org/10.17638/03195330",
+      "title": "From Sparse to Dense: Label-Efficient Weakly Supervised Segmentation for Images and Videos",
+      "summary": "Obtaining high-quality annotated data has become a primary bottleneck for training deep learning models, particularly for dense prediction tasks like semantic segmentation and video salient object segmentation. The demand for meticulous, pixel-level labeling makes fully-supervised approaches prohibitively expensive and limits their scalability. This thesis directly confronts this issue by proposing and systematically investigating a label-efficient \"sparse-to-dense'' paradigm. The core objective is to develop innovative frameworks that can learn from sparse, inexpensive weak supervision—such a",
+      "authors": [
+        "Jian Wang"
+      ],
+      "published": "2027-01-01",
+      "primary_category": "openalex",
+      "categories": [
+        "openalex"
+      ],
+      "score": 6.0,
+      "pick": "Computer Vision",
+      "pick_emoji": "👁",
+      "trending": 0.0
+    },
+    {
+      "id": "W7163185480",
+      "url": "https://doi.org/10.17632/smbzhvhs3k",
+      "pdf": "",
+      "title": "An Interpretable State-Conditioned Multi-Criteria Decision-Making Layer for Reward Shaping in Deep Reinforcement Learning: Dynamic TOPSIS Weighting Applied to Disaster Response",
+      "summary": "",
+      "authors": [
+        "Ahmed İhsan Şimşek"
+      ],
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
@@ -394,127 +460,91 @@
       "trending": 0.0
     },
     {
-      "id": "W7250394501",
-      "url": "https://doi.org/10.35633/inmateh-80-13",
-      "pdf": "https://doi.org/10.35633/inmateh-80-13",
-      "title": "HWA-UNET-BASED IMAGE SEGMENTATION OF CAPS AND STEMS OF SHELF-CULTIVATED SHIITAKE MUSHROOMS",
-      "summary": "Automated shiitake mushroom harvesting is an important step toward intelligent and precision agriculture and requires robust visual segmentation. However, existing models face significant challenges in practical applications because of complex growing environments, severe target occlusion, and poorly defined object boundaries. To address these challenges, this study proposes HWA-UNet, a wavelet-guided network for shiitake mushroom segmentation. A high-frequency wavelet decomposition residual downsampling module (HWDRes) was developed to mitigate the loss of edge information associated with con",
+      "id": "W7204785996",
+      "url": "https://doi.org/10.5829/ije.2027.40.03c.17",
+      "pdf": "https://www.ije.ir/article_244843_5b6e22532af7c5bb9b301d8bdf809e31.pdf",
+      "title": "Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review",
+      "summary": "Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, their adaptability to dynamic and complex network environments remains limited. Reinforcement learning (RL) offers a promising solution due to its adaptive, data-driven nature and ability to optimize performance through interaction with the environment. This study presents a comprehensive survey of RL-based congestion control algorithms, categorizing and compari",
       "authors": [
-        "Gongjun Zeng",
-        "Jun YE",
-        "Mingrui Xue",
-        "Ying Wang",
-        "Zhaopeng Wang"
+        "Ehsan Abedini",
+        "Mohsen Nickray",
+        "Amir Jalaly Bidgoly"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
-      "id": "W7235038793",
-      "url": "https://doi.org/10.22266/ijies2026.1231.07",
-      "pdf": "https://doi.org/10.22266/ijies2026.1231.07",
-      "title": "Adversarial Graph Neural Diffusion for Zero-Day Network Anomaly Detection: A Controlled Evaluation",
-      "summary": "Zero-day intrusions cannot be matched against signatures, so a detector must judge whether a host is behaving abnormally rather than whether it matches a known attack. Continuous-depth graph neural networks that treat message passing as a diffusion process have advanced node classification, and this paper asks whether they transfer to host-level anomaly detection. We present AGND, which combines graph neural diffusion with a time-aware attention operator whose diffusivity decays with the time since two hosts last communicated, and with an adversarial generator that synthesises pseudo-anomalous",
+      "id": "W7220729765",
+      "url": "https://doi.org/10.32604/cmc.2026.088449",
+      "pdf": "https://cdn.techscience.cn/files/cmc/2027/TSP_CMC-90-1/TSP_CMC_88449/TSP_CMC_88449.pdf",
+      "title": "Dynamic Multi-Step A*-Guided DDQN for Efficient Path Planning in 2D Static Grid Environments",
+      "summary": "To address inefficient random exploration, path redundancy, and excessive turns in two-dimensional static grid-based path planning, this paper proposes a path planning method based on multi-step A*-guided Double Deep Q-Network (DDQN). The proposed method uses DDQN as the main framework and introduces finite-step A* local search during the ε-greedy exploration stage to provide short-range feasible action references for the agent. Meanwhile, the A* guidance ratio is dynamically adjusted according to local obstacle density and training failure feedback. A composite reward function is also designe",
       "authors": [
-        "Hayder Kareem Algabri",
-        "Zaid Ibrahim Rasool",
-        "Wafaa Sallal Abbood"
+        "Chang Su",
+        "Jiaqing meng",
+        "Jian Lu"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 4.5,
-      "pick": "Computer Vision",
-      "pick_emoji": "👁",
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
-      "id": "W7203463904",
-      "url": "https://doi.org/10.17605/osf.io/a74kr",
-      "pdf": "https://osf.io/a74kr",
-      "title": "Effects of Relational Mobility Manipulation on Approach and Avoidance Tendencies",
-      "summary": "The study examines the effects of relational mobility manipulation on approach and avoidance tendencies.",
+      "id": "W7222400601",
+      "url": "https://doi.org/10.32604/cmc.2026.087078",
+      "pdf": "https://www.techscience.com/files/onlinefirst/2026/10.16/TSP_CMC_87078/TSP_CMC_87078.pdf",
+      "title": "Congestion-Aware Adaptive Algorithm Switching Based on Multi-Agent Reinforcement Learning in Autonomous Vehicle Networks",
+      "summary": "Traffic signal control based on multi-agent reinforcement learning (MARL) typically relies on a single learning algorithm throughout a network, although distinct algorithms may exhibit varying strengths under different congestion conditions. To address this limitation, this paper proposes a Congestion-Aware Hybrid Controller (CAHC) that dynamically selects, at each intersection, among three structurally distinct candidate policies based on a smoothed local congestion score, namely an independent value-based policy (DDQN-inspired), a value-mixing policy (QMIX-inspired), and an actor–critic poli",
       "authors": [
-        "Kuan-Ju Huang"
+        "Muhammad Kashif Ghumman",
+        "Irfan Ul Haq",
+        "Navid Ali Khan",
+        "Noor Zaman Jhanjhi"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     },
     {
-      "id": "W7203485981",
-      "url": "https://doi.org/10.17605/osf.io/4uym6",
-      "pdf": "https://osf.io/4uym6",
-      "title": "Effects of Societal Competition Manipulation on Approach and Avoidance Tendencies",
-      "summary": "The study examines the effects of societal competition manipulation on approach and avoidance tendencies.",
+      "id": "W7223698975",
+      "url": "https://doi.org/10.32604/cmc.2026.089753",
+      "pdf": "https://www.techscience.com/cmc/online/detail/28768/TSP_CMC_89753.pdf",
+      "title": "VSRL: A Unified Reinforcement Learning Framework for Autonomous Search in Vertical Domains",
+      "summary": "Retrieval-augmented large language models (LLMs) are widely used for knowledge-intensive question answering (QA), yet their adaptation to specialized vertical domains presents a cost–reliability dilemma. Simulated search, exemplified by Self-Search Reinforcement Learning (SSRL), reduces retrieval cost but depends on the model’s parametric knowledge. On the Earthquake Dataset, the base model achieves only 1.62% Pass@1. Real-search training, exemplified by Search-R1, supplies external evidence but incurs substantial latency and exhibits reward collapse in representative Earthquake Dataset and Wi",
       "authors": [
-        "Kuan-Ju Huang"
+        "Songjie Li",
+        "Zhiqiang Gao",
+        "Wenting Cheng",
+        "Weitong Ji",
+        "Chen Yuan",
+        "Xinli Zhu"
       ],
-      "published": "2026-12-31",
+      "published": "2027-01-01",
       "primary_category": "openalex",
       "categories": [
         "openalex"
       ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7213284519",
-      "url": "https://doi.org/10.14417/ap.2269",
-      "pdf": "https://doi.org/10.14417/ap.2269",
-      "title": "Selective corrugator activity indexes embodied processes during decisions about when to act",
-      "summary": "The temporal lead of electromyographic activity relative to overt movement suggests that these signals can capture decisional processes of when to act. Drawing on the feelings-as-information theory, we examined whether individuals’ momentary affective experiences shape their behavioral decisions through the activation of facial muscles typically associated with affective states (zygomatic and corrugator). Twenty-four participants completed a hand-adjustment task in a dynamic environment that required precise coordination between hand movements and a continuously changing space. Active perceptu",
-      "authors": [
-        "Cristina Fonseca",
-        "Gonçalo A. Oliveira",
-        "Alexandre Fernandes",
-        "Teresa Garcia‐Marques"
-      ],
-      "published": "2026-12-31",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
-      "trending": 0.0
-    },
-    {
-      "id": "W7235341947",
-      "url": "https://doi.org/10.22266/ijies2026.1231.25",
-      "pdf": "https://doi.org/10.22266/ijies2026.1231.25",
-      "title": "A Blockchain-based Decentralized Deep Matrix Factorization Recommender System",
-      "summary": "Recommender systems are widely used to support personalized item discovery; however, conventional centralized architectures still raise important concerns related to privacy exposure, reliance on a central authority, limited verifiability, data manipulation risks, and single-point-of-failure limitations. To address these issues, this research proposes a privacy-aware, blockchain-supported decentralized recommendation framework with off-chain recommendation computation and blockchain-based authorization and integrity verification, connecting Decentralized Communities-Deep Matrix Factorization (",
-      "authors": [
-        "Ahmed M. Saheb",
-        "Huda Naji Nawaf"
-      ],
-      "published": "2026-12-31",
-      "primary_category": "openalex",
-      "categories": [
-        "openalex"
-      ],
-      "score": 3.0,
-      "pick": "Embodied AI & Robotics",
-      "pick_emoji": "🤖",
+      "score": 5.0,
+      "pick": "Reinforcement Learning",
+      "pick_emoji": "🎮",
       "trending": 0.0
     }
   ]
